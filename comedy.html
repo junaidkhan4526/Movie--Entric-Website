@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>comedy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+        }
+        header {
+            background-color:black;
+            color: white;
+            text-align: center;
+            padding: 05px 0;
+        }
+        header h1 {
+                color: whitesmoke;
+                font-size: 3rem;
+            }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            margin: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 10px red;
+            transition: 0.3s;
+            width: 380px;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px red;
+        }
+        .card img {
+            width: 100%;
+        }
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        @media (max-width: 600px) {
+            .navigation ul {
+                flex-direction: column;
+            }
+            .navigation li {
+                margin: 0;
+            }
+            .navigation a {
+                text-align: center;
+            }
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<header>
+    <h1></h1>
+</header>
+<div class="container">
+    <div class="card">
+        <h2>This page will be uploaded soon</h2>
+        <P>please check your internet connection<br>
+            Try after sometime</P>
+    </div>

@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ZEE</title>
+    <link rel="stylesheet"href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            background-image: url('https://i0.wp.com/s3.ap-south-1.amazonaws.com/img.paisawapas/images/2022/05/08112934/zee-5-membership.jpg?fit=1200%2C600&ssl=1');
+        }
+        header {
+            background-color:black;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            background-image: url('https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.facebook.com%2Fnetflix%2F%3Flocale%3Den_GB&psig=AOvVaw1oLR1dXzCWX96YXDLDxi5C&ust=1722808766354000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCJC3h-zo2YcDFQAAAAAdAAAAABAO');
+        }
+        header h1 {
+                color: rgb(213, 222, 227);
+            }
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .search-bar input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            justify-content: center;
+        }
+        .search-bar button {
+            padding: 10px;
+            font-size: 16px;
+            background-color: rgb(91, 100, 101);
+            color: rgb(250, 253, 254);
+            border: none;
+            border-radius: 4px;
+            margin-left: 10px;
+            cursor: pointer;
+            justify-content: center;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            margin: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 10px red;
+            transition: 0.3s;
+            width: 380px;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px red;
+        }
+        .card img {
+            width: 100%;
+        }
+        .btn-3d {
+  padding: 0.6em 2em;
+  border: none;
+  outline: none;
+  color: rgb(255, 255, 255);
+  background: #111;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-3d:before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff7300,
+    #fffb00,
+    #48ff00,
+    #00ffd5,
+    #002bff,
+    #7a00ff,
+    #ff00c8,
+    #ff0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 400%;
+  z-index: -1;
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  animation: glowing-button-85 20s linear infinite;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+@keyframes glowing-btn-3d {
+  0% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 400% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.btn-3d:after {
+  z-index: -1;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #222;
+  left: 0;
+  top: 0;
+  border-radius: 10px;
+}
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+      
+        @media (max-width: 600px) {
+          
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>ZEE 5</h1>
+</header>
+<div class="search-bar">
+    <input type="text" placeholder="Search movies..." id="searchBar">
+    <button onclick="searchMovies()">Search</button>
+</div>
+<div class="container">
+    <div class="card">
+        <img src="IMAGE/BERLIN ZEE.jpeg">
+        <h2>BERLIN</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1mHRVm1FviC5u1g4VFAHDEg"class="btn-3d">Download 1080p (1.5GB)</a>
+        </P>
+    </div>
+    <div clas
+    <div class="card">
+        <img src="IMAGE/KAKUDA.jpeg">
+        <h2>KAKUDA</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/16VHuBal2cAsnBAsZ5VyTyA"class="btn-3d">Download 1080p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SUNFLOWER.jpeg">
+        <h2>SUNFLOWER SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1q54tbE5U9ZuE0nqAiG6gTQ"class="btn-3d">Download 1080p (10.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ABHAY 2.jpeg">
+        <h2>ABHAY SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1jtMEyo7i8-HJCsTjjdaiZA"class="btn-3d">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ABAHAY 2.jpeg">
+        <h2>ABHAY SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/109LHIF-TYXzzWGMSAUmKGg "class="btn-3d">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ABHAY 3.jpeg">
+        <h2>ABHAY SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1xgC9WVAbIrOZRIEC6vQO2A"class="btn-3d">Download 1080p (4.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SIRF EK BANDA.jpeg">
+        <h2>SIRF EK BANDA KAFI HAI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1ZHJgf-S8HYTQYzQ762gXag"class="btn-3d">Download 720p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GYARAH GYRAH.jpeg">
+        <h2>GYAARAH GYAARAH</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1COiWdtWGWjRdiKDpT9iA_A"class="btn-3d">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAUTU KA RAAZ (2).jpeg">
+        <h2>RAUTU KA RAAZ</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/18cmWMr16Wd4hDItLfotxow "class="btn-3d">Download 1080p (1.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LUV KI MARRIGE.jpeg">
+        <h2>LUV KI ARRANGE MARRIGE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1h0th-CK6HWdLOAH2-BpBlQ"class="btn-3d">Download 1080p (1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BLACK OUT (2).jpeg">
+        <h2>BLACK OUT</h2> 
+        <p class="bold-text">
+      <a href="https://1024terabox.com/s/1ac0fsQjd5Locv4nnZwD-dg"class="btn-3d">Download 720p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SUNFLOWER 2.jpeg">
+        <h2>SUNFLOWER SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1IxiqYTsLkaEDFyEKmQfGbQ "class="btn-3d">Download 1080p (2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SILENCE.jpeg">
+        <h2>SILENCE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1AZn-MHmnwW0I1TK5mn9qGQ"class="btn-3d">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOVE HOSTEL.jpeg">
+        <h2>LOVE HOSTEL </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1EWG2N8MwHK1Zmb6-4Jeo-Q"class="btn-3d">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KERLA STORY.jpeg">
+        <h2>THE KERALA STORY</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1QhncODE5X0BVQGdKpy0YRQ "class="btn-3d">Download 720p (1.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+    </div>
+</div>
+
+<script>document.getElementById('searchBar').addEventListener('input', function() {
+    var input = this.value.toLowerCase();
+    var cards = document.getElementsByClassName('card');
+    for (var i = 0; i < cards.length; i++) {
+        var card = cards[i];
+        var title = card.getElementsByTagName('h2')[0].innerText.toLowerCase();
+        // Sirf title ko check karna
+        if (title.indexOf(input) > -1 || input === '') {
+            card.style.display = '';
+        } else {
+            card.style.display = 'none';
+        }
+    }
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>

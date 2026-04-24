@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Website</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        .movie-poster {
+            height: 800px;
+            object-fit: cover;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#">MovieZone</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#">Bollywood</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Hollywood</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Web Series</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Kids Movies</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h2>Upcoming Movies</h2>
+        <div id="upcomingMoviesCarousel" class="carousel slide" data-ride="carousel" data-interval="2000">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/6/6a/Game_Changer_Telugu.jpg" class="d-block w-100 movie-poster" alt="Upcoming Movie 1">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Upcoming Movie 1</h5>
+                        <p>Release Date: 2024-08-01</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://static.toiimg.com/thumb/msid-102695095,width-400,resizemode-4/102695095.jpg" class="d-block w-100 movie-poster" alt="Upcoming Movie 2">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Upcoming Movie 2</h5>
+                        <p>Release Date: 2024-09-15</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://pbs.twimg.com/media/F75jHocbUAAE8kv.jpg:large" class="d-block w-100 movie-poster" alt="Upcoming Movie 3">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Upcoming Movie 3</h5>
+                        <p>Release Date: 2024-10-10</p>
+                    </div>
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#upcomingMoviesCarousel" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Previous</span>
+            </a>
+            <a class="carousel-control-next" href="#upcomingMoviesCarousel" role="button" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Next</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>

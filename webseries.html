@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web Series</title>
+    <link rel="stylesheet"href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+        }
+        header {
+            background-color:black;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+        .animated-text {
+  font-size: 4rem;
+  font-weight: bold;
+  color: transparent;
+  text-transform: none;
+  position: relative;
+  display: inline-block;
+  -webkit-text-stroke: 2px #00FF00; /* Green outline */
+  animation: neon-border 0.5s linear infinite;
+}
+
+@keyframes neon-border {
+  0% {
+    -webkit-text-stroke-color: #00FF00;
+  }
+  33% {
+    -webkit-text-stroke-color: #00FFFF;
+  }
+  66% {
+    -webkit-text-stroke-color: #FFFF00;
+  }
+  100% {
+    -webkit-text-stroke-color: #00FF00;
+  }
+}
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color:white;
+        }
+        nav a {
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        nav a:hover {
+            background-color:black;
+            color: white;
+        }
+        .navigation ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            background-color: white;
+        }
+        .navigation li {
+            margin: 0 10px;
+        }
+        .navigation a {
+            color: red;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+        .navigation a:hover {
+            background-color: black;
+        }
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .search-bar input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            justify-content: center;
+        }
+        .search-bar button {
+            padding: 10px;
+            font-size: 16px;
+            background-color: rgb(91, 100, 101);
+            color: rgb(250, 253, 254);
+            border: none;
+            border-radius: 4px;
+            margin-left: 10px;
+            cursor: pointer;
+            justify-content: center;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            margin: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 10px red;
+            transition: 0.3s;
+            width: 380px;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px red;
+        }
+        .card img {
+            width: 100%;
+        }
+        .button-85 {
+  padding: 0.6em 2em;
+  border: none;
+  outline: none;
+  color: rgb(255, 255, 255);
+  background: #111;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button-85:before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff7300,
+    #fffb00,
+    #48ff00,
+    #00ffd5,
+    #002bff,
+    #7a00ff,
+    #ff00c8,
+    #ff0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 400%;
+  z-index: -1;
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  animation: glowing-button-85 20s linear infinite;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+@keyframes glowing-button-85 {
+  0% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 400% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.button-85:after {
+  z-index: -1;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #222;
+  left: 0;
+  top: 0;
+  border-radius: 10px;
+}
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        section{
+            padding: 60px 20px;
+        }
+        #NetFlix{
+            background-color: red;
+        }
+        #AmazonPrime{
+            background-color: blue;
+        }
+        #ZEE5{
+            background-color: white;
+        }
+        #SonyLiv{
+            background-color: purple;
+        }
+        #Hotstar{
+            background-color: rgb(59, 59, 125);
+        }
+        @media (max-width: 600px) {
+            .navigation ul {
+                flex-direction: column;
+            }
+            .navigation li {
+                margin: 0;
+            }
+            .navigation a {
+                text-align: center;
+            }
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1 class="animated-text">Web Series</h1>
+</header>
+<div class="navigation">
+    <ul>
+        <li><a href="NetFlix.html" Color="blue">NETFLIX</a></li>
+        <li><a href="Amazon.html">Amazon Prime</a></li>
+        <li><a href="ZEE5.html">ZEE5</a></li>
+        <li><a href="SonyLiv.html">SonyLiv</a></li>
+        <li><a href="Hotstar.html">Hotstar</a></li>
+    </ul>
+</div>
+<div class="search-bar">
+    <input type="text" placeholder="Search movies..." id="searchBar">
+    <button onclick="searchMovies()">Search</button>
+</div>
+<div class="container">
+    <div class="card">
+        <img src="IMAGE/bhaiya ji.jpeg" alt="BERLIN">
+        <h2>Bhaiyya Ji (2024)</h2>
+        <P class="bold-text">
+            <a href=" https://teraboxlink.com/s/1lBUnNCLt_eY61S0HTWGLpQ" class="button-85">Download 1080p(1.7GB)</a></P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ISHQ IN AIR.jpeg">
+        <h2>ISHQ IN THE AIR</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1vGxzYGMTCos2UPH5pEYj0w"class="button-85">Download 720p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TAZA KHABAR.jpeg">
+        <h2>TAZA KHABAR</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1y1ewwx8nWH7hP6S38g_hRw"class="button-85">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ASUR.jpeg">
+        <h2>ASUR</h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/drive/folders/10YsG-UbtuPnzPpeVUR7wicuQemXo46k3"class="button-85">Download 720p (1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ASUR2.jpeg">
+        <h2>ASUR 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/11bqrmlA8_C9PpMzxumQaMg"class="button-85">Download 720p (3.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ILLIGAL S1.jpeg">
+        <h2>ILLEGAL SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1zU1tKJgAKqKtAwz9uDshiQ"class="button-85">Download 720p (1.54GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BLACK OUT.jpeg">
+        <h2>BLACK OUT</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1QhQa2Wr8XGUHQZwTWBsITA"class="button-85">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TUJHPE FIDA.jpeg">
+        <h2>TUJHPE MAI FIDA</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1lcC4MJHWxNSiGxkx7lR4Aw"class="button-85">Download 720p (1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ILLIGAL S2.jpeg">
+        <h2>ILLEGAL SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1ZHSEB8jJZJdUCPXeaCc2pA"class="button-85">Download 720p(1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ILLIGAL S3.jpeg">
+        <h2>ILLEGAL SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1X2CmxCTwzyMsHxKD3aEKmA"class="button-85">Download 1080p (2.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GANGS GODAVRI.jpeg">
+        <h2>GANGS OF GODAVARI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1AnMEwqUmKGEm0BiDUq_zaQ"class="button-85">Download 1080p (2.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/JAMNAPAAR.jpeg">
+        <h2>JAMNAPAAR</h2>
+        <p class="bold-text">
+            <a href="https://teraboxshare.com/s/1ewLLpcZ95EAPDojfbWW-jQ"class="button-85">Download 1080p (2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DEHATI LADKE.jpeg">
+        <h2>DEHATI LADKE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/11Vt9Xrh2_HuM5-ExIR4HCw"class="button-85">Download 720p (2 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRUSHED S1.jpeg">
+        <h2>CRUSHED SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qnlNnre3ln7nmmKLxDFpiw"class="button-85">Download 720p (3.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/INDUSTRY.jpeg">
+        <h2>INDUSTRY</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1W8qtQgYmLSrbSjh3Ind1hw"class="button-85">Download 1080p (3.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SISTERHOOD.jpeg">
+        <h2>SISTERHOOD</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1XulO9Nc6G_6FlsWiYDMbEg"class="button-85">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AMBER GIRL.jpeg">
+        <h2>AMBER GIRLS SCHOOL</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1A2FmmsFn9uA9wb8ZWzDNwQ"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MERI FAMILY.jpeg">
+        <h2>YEH MERI FAMILY S1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1HiZsX7pVWyEblYXZR2denw"class="button-85">Download 720p (2 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DEHATI LADKE 2.jpeg">
+        <h2>DEHATI LADKE 2</h2>
+        <p class="bold-text">
+            <a href="https://v2links.in/wToOPMJ"class="button-85">Download 720p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRUSHED S2.jpeg">
+        <h2>CRUSHED SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1bfMM_VlaM8bJABp_n--cnQ"class="button-85">Download 720p (3.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRUSHED S3.jpeg">
+        <h2>CRUSHED SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/13y8PbDcUz4fglBV_BPqleg"class="button-85">Download 720p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HIGHWAY LOVE.jpeg">
+        <h2>HIGHWAY LOVE</h2>
+        <p class="bold-text">
+            <a href="https://v2links.com/HEaNKBr"class="button-85">Download 720p (2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MERI FAMILY.jpeg">
+        <h2>YEH MERI FAMILY S2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1ldymCrfYOfNh8KzGdxJQew"class="button-85">Download 720p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRIME AAJ KAL.jpeg">
+        <h2>CRIME AAJ KAL  SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1SLLuj8r0punLsa-Mr376Cw"class="button-85">Download 720p (2.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HALF CA.jpeg">
+        <h2>HALF CA</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1c8efv_aD9SRqMWRYraYbrg"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/VIDHAYAK.jpeg">
+        <h2>CHACHA VIDHAYAK HAIN ..</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1xbzLA9B0dWyVlrjGakclDA"class="button-85">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/VIDHAYAK.jpeg">
+        <h2>CHACHA VIDHAYK.. (S2)</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1uOJtO38K3YOdVJARik2j_A"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/VIDHAYAK.jpeg">
+        <h2>CHACHA VIDHAYK.. (S3)</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1okpOb9-XY9fpy4YMNlfD0g"class="button-85">Download 720p (1.6GB) </a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GUTAR GU.jpeg">
+        <h2>GUTAR GU</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1C3sThNtosbxiXdnYg65Pxg"class="button-85">Download 1080p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LLEO.jpeg">
+        <h2>LLEO</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1kVbt-GcyEB1qLfYQX8cNeA"class="button-85">Download 480p (450MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CAMPUS BEAST.jpeg">
+        <h2>CAMPUS BEAST</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/13j-9uXB4l7do_-Z44OQoXw"class="button-85">Download 720p (4.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAFTA RAFTA.jpeg">
+        <h2>RAFTA RAFTA</h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRUSHED S4.jpeg">
+        <h2>CRUSHED SEASON 4</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1bNZrF8_zVM5oH9io6_72ZA"class="button-85">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SUM GOLF.jpeg">
+        <h2>SLUM GOLF</h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/JAHAAN.jpeg">
+        <h2>JAHAAN</h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MURDRE IN AGODA.jpeg">
+        <h2>MURDER IN AGONDA</h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GUPT GYAN.jpeg">
+        <h2>GUPT GYAN</h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/NAMACOOL.jpeg">
+        <h2>NAMACOOL</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1zxrDUpPTRrb09m8eqNqUyA"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HUSTLERS.jpeg">
+        <h2>HUSTLERS</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1r1mMlCf_12JmqG6Um_I8ng"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOVE ADHURA.jpeg">
+        <h2>LOVE ADHURA</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/19DH1TOvoeVRS-9RHRWsrkQ"class="button-85">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AFSOS.jpeg">
+        <h2>AFSOS</h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAKSHAK.jpeg">
+        <h2>RAKSHAK</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1hYJYEVyDDqh6VvPYLm69OQ"class="button-85">Download 1080p (1.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SCHOOL FRD.jpeg">
+        <h2>SCHOOL FRIENDS</h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Uploaded Soon</a>
+        </p>
+    </div>
+<div class="card">
+    <img src="IMAGE/COLLAGE RO S1.jpeg">
+    <h2>COLLEGE ROMANCE S1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/15qSdQ_KUbESPfvKMDEHpJg"class="button-85">Download 720p (850MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MERA BHAI.jpeg">
+    <h2>MERA BHAI</h2>
+    <p class="bold-text">
+        <a href="https://nephobox.com/s/1WoCTx_2l3hz8_zC_z7ukTA"class="button-85">Download 1080p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/STAAFROOM.jpeg">
+    <h2>STAFFROOM</h2>
+    <p class="bold-text">
+        <a href=""class="button-85">Uploaded Soon</a>
+    </p>
+</div>
+   <div class="card">
+    <img src="IMAGE/THE HUNTING.jpeg">
+    <h2>THE HUNTING</h2>
+    <p class="bold-text">
+        <a href=""class="button-85">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LEAKED.jpeg">
+    <h2>LEAKED !</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1jS4P-OxSb-H8cAj20Tm1Bg"class="button-85">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HACK.jpeg">
+    <h2>HACK:CRIME ONLINE</h2>
+    <p class="bold-text">
+        <a href=""class="button-85">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BATAMEEZ DIL.jpeg">
+    <h2>BADTAMEEZ DIL</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Kc1egZZjuPDG4O4gOZulxg"class="button-85">Download 720p (2.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SIXER.jpeg">
+    <h2>SIXER</h2>
+    <p class="bold-text">
+        <a href="https://droplink.co/cHfybKPu"class="button-85">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/[HY WALLAH.jpeg">
+    <h2>PHYSICS WALLAH</h2>
+    <p class="bold-text">
+        <a href=""class="button-85">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TRANSISTOR.jpeg">
+    <h2>TRANSISTOR</h2>
+    <p class="bold-text">
+        <a href=""class="button-85">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/1800 LIFE.jpeg">
+    <h2>1800 LIFE</h2>
+    <p class="bold-text">
+        <a href=""class="button-85">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DIL LOGICSL.jpeg">
+    <h2>DIL LOGICAL</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1R0RScf7AHhELF773XweJ3w"class="button-85">Download 720p (2.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/WHO GYNCE.jpeg">
+    <h2>WHO YOUR GYNAC ?</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1K-QeHObtA2AI3bMAlAs7dw"class="button-85">Download 720p (630MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PRET BOYS.jpeg">
+    <h2>PRET BOYS</h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/1G68VYLaFSh2a9VEC6U6lBw"class="button-85">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MARZI.jpeg">
+    <h2>MARZI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1mkVHFXESTeTtXejvQvJd4Q"class="button-85">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GONE GAME S1.jpeg">
+    <h2>THE GONE GAME </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1k8k-nW_Oz8rlSiXKkv_NWA"class="button-85">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LONDON FILES.jpeg">
+    <h2>LONDON FILES</h2>
+    <p class="bold-text">
+        <a href=""class="button-85">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GONE GAME S2.jpeg">
+    <h2>THE GONE GAME S2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1tMl3ApbyWQCK-pVhROgHpw"class="button-85">Download 720p (950MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MERI FAMILY.jpeg">
+    <h2>YEH MERI FAMILY S3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/14dJ4dPZ0lDg0TpkBqWLOew"class="button-85">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/APHARAN 2.jpeg">
+    <h2>APHARAN SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/153lVyQtq3NXfCp79-bUGWw"class="button-85">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MERI FAMILY.jpeg">
+    <h2>YEH MERI FAMILY S4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1VL_Vn7HBQ_ILpdlqTZfy9w"class="button-85">Download 1080p (2.4GB)</a>
+    </p>
+</div>
+
+<script>document.getElementById('searchBar').addEventListener('input', function() {
+    var input = this.value.toLowerCase();
+    var cards = document.getElementsByClassName('card');
+    for (var i = 0; i < cards.length; i++) {
+        var card = cards[i];
+        var title = card.getElementsByTagName('h2')[0].innerText.toLowerCase();
+        // Sirf title ko check karna
+        if (title.indexOf(input) > -1 || input === '') {
+            card.style.display = '';
+        } else {
+            card.style.display = 'none';
+        }
+    }
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>

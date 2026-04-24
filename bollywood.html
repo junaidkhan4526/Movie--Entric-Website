@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>bollywood</title>
+    <link rel="stylesheet"href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+        }
+        header {
+            background-color:black;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+        .animated-text {
+  font-size: 4rem;
+  font-weight: bold;
+  color: transparent;
+  text-transform: none;
+  position: relative;
+  display: inline-block;
+  -webkit-text-stroke: 2px #00FF00; /* Green outline */
+  animation: neon-border 0.5s linear infinite;
+}
+
+@keyframes neon-border {
+  0% {
+    -webkit-text-stroke-color: #00FF00;
+  }
+  33% {
+    -webkit-text-stroke-color: #00FFFF;
+  }
+  66% {
+    -webkit-text-stroke-color: #FFFF00;
+  }
+  100% {
+    -webkit-text-stroke-color: #00FF00;
+  }
+}
+            .search-bar {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .search-bar input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            justify-content: center;
+        }
+        .search-bar button {
+            padding: 10px;
+            font-size: 16px;
+            background-color:rgb(91, 100, 101);
+            color: rgb(250, 253, 254);
+            border: none;
+            border-radius: 4px;
+            margin-left: 10px;
+            cursor: pointer;
+            justify-content: center;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            margin: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 10px red;
+            transition: 0.3s;
+            width: 380px;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px red;
+        }
+        .card img{
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+}
+.button-85 {
+  padding: 0.6em 2em;
+  border: none;
+  outline: none;
+  color: rgb(255, 255, 255);
+  background: #111;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button-85:before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff7300,
+    #fffb00,
+    #48ff00,
+    #00ffd5,
+    #002bff,
+    #7a00ff,
+    #ff00c8,
+    #ff0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 400%;
+  z-index: -1;
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  animation: glowing-button-85 20s linear infinite;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+@keyframes glowing-button-85 {
+  0% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 400% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.button-85:after {
+  z-index: -1;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #222;
+  left: 0;
+  top: 0;
+  border-radius: 10px;
+}
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        @media (max-width: 600px) {
+            .navigation ul {
+                flex-direction: column;
+            }
+            .navigation li {
+                margin: 0;
+            }
+            .navigation a {
+                text-align: center;
+            }
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+            
+        }
+    </style>
+</head>
+<header>
+    <h1 class="animated-text">Bollywood Movies</h1>
+</header>
+<body>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Search movies..." id="searchBar">
+        <button onclick="searchMovies()">Search</button>
+    </div>
+<div class="container">
+    <div class="card">
+        <img src="IMAGE/RAAYAN.jpeg">
+        <h2>RAAYAN (2024)</h2>
+        <P class="bold-text"> 
+            <a href="https://teraboxlink.com/s/1Ve7Y3566J5I_ofZSP4nf8A"class="button-85">Download 1080p(2.7GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PUSHPA.jpeg">
+        <h2>PUSHPA(2021)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Ea6805ssZVJ4isPLRHFC-g"class="button-85">Download 720p(978MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TUMBBAD.jpeg">
+        <h2>TUMBBAD</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1B3BsNlDrkvUi1XZGhTbcEQ"class="button-85">Download 1080p(2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ARM.jpeg">
+        <h2>ARM</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qE8SRlSwXM_5hpvXAkaTJg"class="button-85">Download 1080p(2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/YUDHRA RED.jpeg">
+        <h2>YOUDHRA</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1_H80iFliBdKmv2qpoeCE5A"class="button-85">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GOWLI.jpeg">
+        <h2>GOWLI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1uQ7lYZZIv6EDo3_AB5Hi5g"class="button-85">Download 1080p (2.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ISHQ IN AIR.jpeg">
+        <h2>ISHQ IN THE AIR</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1vGxzYGMTCos2UPH5pEYj0w"class="button-85">Download 720p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE MYNISTRY.jpeg">
+        <h2>THE MYSTERY OF MOKSHA ISLAND</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/175At-BoNCewF1gM7SiNzGg"class="button-85">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/WAR.jpeg">
+        <h2>WAR(2019)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1lKV-pgvNT4lbe8qLAW7Tvw"class="button-85">Download 720p(900MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DUNKI.jpeg">
+        <h2> DUNKI (2023)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qInY2b0ZxFSEVYrP8CbPiw"class="button-85">Download 720p(1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ulajh.jpeg">
+        <h2>ULAJH (2024)</h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/18C3Jn-hR0K60k1BkmEs-fA"class="button-85">Download 1080p(2.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/indian2.jpeg">
+        <h2> INDIAN 2  (2024) </h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/18C3Jn-hR0K60k1BkmEs-fA"class="button-85">Download 1080p (1.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SALAAR.jpeg">
+        <h2> SALAAR (2024) </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1yJLE4WvXIgt1Hus-wPEsmg"class="button-85">Download 720p(1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SHAITAAN.jpeg">
+        <h2>SHAITAAN(2024)</h2>
+        <P Class="bold-text">
+            <a href="https://1024terabox.com/s/1-TgFJfIewBdiBRqdMcjEPw"class="button-85">Download 1080p (2.8GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/chandu.jpeg">
+        <h2>CHANDU CAMPION (2024)</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1yAX4k4-gAnEPZe6gBDs2qg"class="button-85">Download 1080p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MASTER.jpeg">
+        <h2>VIJAY THE MASTER</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/14Iib3JAX0Z8Nabfm3t2V4A"class="button-85">Download 720p (506MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/crew.jpeg">
+        <h2>CREW</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1KVZ2AZHswcOc9_JeTg6BvQ"class="button-85">Download 1080p (2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CAIPTAL MILLER.jpeg">
+        <h2>CAPTAIN MILLER</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1tQOUfCepRmbtfCtbiO2uYA"class="button-85">Download 720p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/maidaan.jpeg">
+        <h2>MAIDAN (2024) </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1gwkNnpvGddkdU_H1oB67Ww"class="button-85">Download 1080p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LAAPATA.jpeg">
+        <h2>LAAPATAA LADIES</h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/file/d/1H5e2qNc-kSTC8yXdlLutH6E6ewt63tE_/view?usp=drivesdk"class="button-85">Download 1080p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/shrikant.jpeg">
+        <h2> SRIKANT (2024) </h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1r1zolTkbk7G-3AeULbU-vw"class="button-85">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/craak.jpeg">
+        <h2> CRAKK (2024) </h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1QPiRD5e5KMdvs_QMSGWDng"class="button-85">Download 1080p (2.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BHOOL2.jpeg">
+        <h2>BHOOL BHULAIYAA 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1bgSg6KV0cNjAeIlllgLv_g"class="button-85">Download 720p(1.16GB)</a>
+        </p>
+    </div>
+   <div class="card">
+        <img src="IMAGE/teri bato mai.jpeg">
+        <h2>TERI BATO MAI ULJHA...</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qv3PkfKlmWGzIgq4YrXp0Q"class="button-85">Download 1080p (2.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PAGALPANTI.jpeg">
+        <h2>PAGALPANTI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1hC-QA1wa7NWB1mgAKmB7rg"class="button-85">Download 720p(2.21GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SITA RAMAN.jpeg">
+        <h2>SITA RAMAN</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qvfnK3i4Qo2G_g3-Mlkm_w"class="button-85">Download 720p(1.33GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KGF2.jpeg">
+        <h2>K.G.F 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1acNB7UVaGtH7uzpdnmOCvg"class="button-85">Download 1080p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FIGHTER.jpeg">
+        <h2>FIGHTER</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1gMX8PHeQppng-bIcssYnaw"class="button-85">Download 1080p (3.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CUTPUTLI.jpeg">
+        <h2>CUTTPUTLLI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1CTSA_d0tZn7yKfKoMIGvqg"class="button-85">Download 480p(500MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LEO.jpeg">
+        <h2>LEO</h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/file/d/16XT_zg-OD-Poly3dSK4ir36Xm8uNha6-/view?usp=drivesdk"class="button-85">Download 1080p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/VIKRAM.jpeg">
+        <h2>VIKRAM</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1G_i7P7FymUIfIumdNAA5TA"class="button-85">Download 720p(1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LAXMI.jpeg">
+        <h2>LAXMI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1OEPAkR6cckT2SQXyjlFP7w"class="button-85">Download 720p(2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SANAM TERIKSM.jpeg">
+        <h2>SANAM TERI KASAM</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1TNqv8uqkgy9RYFoe7eISrA"class="button-85">Download 720p(1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PATHAAN.jpeg">
+        <h2>PATHAAN</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1grY_VzqjQ5Rka3NgUkUjhg"class="button-85">Download 720p (1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/STREE.jpeg">
+        <h2>STREE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1QMCHNZa1HtcjpaUI35xnXg"class="button-85">Download 720p(1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DHADAK.jpeg">
+        <h2>DHADAK</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1He61CgIyBH3ZplbUvoQmwg"class="button-85">Download 720p(1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SHIDDAT.jpeg">
+        <h2>SHIDDAT</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1oW9JxZKEZDo0WxVRcuqCGA"class="button-85">Download 720p(906MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/JAWAN.jpeg">
+        <h2>JAWAN</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1WJZ3Nnmnjb_kweGvb3S9jg"class="button-85">Download 1080p (3.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TIGER3.jpeg">
+        <h2>TIGER 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1OQvFOZBnMJ2tO4Nj9mW6Tw"class="button-85">Download 1080p (2.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/VIKRAM VEDA.jpeg">
+        <h2>VIKRAM VEDHA</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1xZVvtnRXv-ryk8IDo0y6yA"class="button-85">Download 720p(1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/12 FAIL.jpeg">
+        <h2>12th FAIL</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1QaTtDcvP-j2Z6CicUeuznw "class="button-85">Download 720p(1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MRS MAHI.jpeg">
+        <h2>MR. & MRS. MAHI</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1AmYiy8QrlLWWrTlaTvEbDA "class="button-85">Download 1080p(2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HERAMANDI.jpeg">
+        <h2>HEERAMANDI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1tkhRGKhrUBPIfDzg87fo4Q"class="button-85">Download 720p (6.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GANPATH.jpeg">
+        <h2>GANPATH</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/141cgmKi-8sVbFp69eZPouA"class="button-85">Download 1080p (2.26GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HOGA LOVELY.jpeg">
+        <h2>Tera Kya Hoga Lovely</h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/1CpCS8qJ90wYMiTN0K0DNBQ"class="button-85">Download 1080p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MUNJYA.jpeg">
+        <h2>MUNJYA</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1faHL_ArrsK88afH1E_jzwg"class="button-85">Download 720p(800MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DRISHYAM2.jpeg">
+        <h2>DRISHAYM 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1VhoZ-tZRoVffYJ54PUh9tQ"class="button-85">Download 1080p(2.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AAWESHAM.jpeg">
+        <h2>AAVESHAM</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1d2S4yeTZxV96WCvvKCY6gw"class="button-85">Download 1080p (2.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FAMILY STAR.jpeg">
+        <h2>THE FAMILY STAR</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1loWBzgD2yZEhPVKWnSYAlw"class="button-85">Download 1080p (3.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GADAR2.jpeg">
+        <h2>GADAR 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1ABT-Lsde501qTV2217bw7g"class="button-85">Download 720p (1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/JATT JULIAT.jpeg">
+        <h2>JATT JULIET 3</h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/1IxJ9h7Ur0j88qbzy1iSl9A"class="button-85">Download 1080p (2.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BHOOL BHULAIYA.jpeg">
+        <h2>BHOOL BHULAIYAA </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1KsGTtVn3VNA9f4t2LezTTw"class="button-85">Download 720p (950MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MASTER 2.jpeg">
+        <h2>MASTER</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/14Iib3JAX0Z8Nabfm3t2V4A "class="button-85">Download 480p (500MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BLOODY DADDY.jpeg">
+        <h2>BLOODY DADDY</h2>
+        <p class="bold-text">
+            <a href="https://v2links.com/UFl7p"class="button-85">Download </a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ADIPURURSH.jpeg">
+        <h2>ADIPURURSH</h2>
+        <p class="bold-text">
+            <a href=""class="button-85">uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TIKU W SHERU.jpeg">
+        <h2>TIKU Weds SHERU</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1GHc6RWaM9jaKFjZQgl0irg"class="button-85">Download 720p (1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ZARA HATKE.jpeg">
+        <h2>ZARA HATKE ZARA BACH..</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1oZH4lEGEDDOAugtUP8j-Yg"class="button-85">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ROCKY AND RANI.jpeg">
+        <h2>ROCKY AND RANI KI PREM</h2>
+        <p class="bold-text">
+            <a href="https://v2links.in/cN8w"class="button-85">Download </a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RRR.jpeg">
+        <h2>RRR</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1aafghioTG1q7rXF6PMZ9PQ"class="button-85">Download 720p (530MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SHERSHA.jpeg">
+        <h2>SHERSHAAH</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1L_V1K2ft1jtBITqf5Qy-qw"class="button-85">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AFWAAH.jpeg">
+        <h2>AFWAAH</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/193y9VvWVveFHpg6uity01A"class="button-85">Download 1080p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/STYAPREM KI.jpeg">
+        <h2>SATYAPREM KI KATHA</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1gQGjLuirZDTSUKz2zzzkhQ"class="button-85">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GAZI ATTACK.jpeg">
+        <h2>THE GHAZI ATTACK</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1-5gpeFYC42JiyckbK_bdZw"class="button-85">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HINDI MIDI.jpeg">
+        <h2>HINDI MEDIUM</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1dzMvupeksme7uCrYMiuuwA "class="button-85">Download 720p (700MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ENGLISH MIDI.jpeg">
+        <h2>ENGLISH MEDIUM</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1TO6rAoXLaDQ7_wVFyGUN2A"class="button-85">Download 720p (920MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/UDTA PUNJAB.jpeg">
+        <h2>UDTA PUNJAB</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1QOhHgIGVxcoe8AVYAAP1sQ "class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HUM DO HAMRE.jpeg">
+        <h2>HUM DO HUMARE DO</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1J8sVJaSjaIllY6ZsDLcOiw "class="button-85">Download 720p (920MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/COOLE NO1.jpeg">
+        <h2>COOLIE NO.1</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1p24mvl66XwLip4RrbUcgrQ"class="button-85">Download 1080p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KGF.jpeg">
+        <h2>KGF CHAPTER 1</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/17NmIp8Np13K3mB7O1oeHAQ"class="button-85">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MAJOR.jpeg">
+        <h2>MAJOR</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1Id_jH87WBp69tC2o7XqYDQ"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BACHAN PANDY.jpeg">
+        <h2>BACHCHHAN PAANDEY</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1DiJTaBFcQ62EqvsRov5lVQ"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CHAINNAI EXP.jpeg">
+        <h2>CHENNAI EXPRESS</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1-gPHLGnCwi2nqHgPimU1Dg "class="button-85">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BAWAL.jpeg">
+        <h2>BAWAAL</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/12r4RhqEj9LqDbArvK0aWIQ"class="button-85">Download 720p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KAALKOOT.jpeg">
+        <h2>KAALKOOT</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1YyrGFmyWN5LdUlO6VyHnbA"class="button-85">Download 720p (1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MARRY CRISMAS.jpeg">
+        <h2>MERRY CHRISTMAS</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1DS0w_hXd4jPWPvvG0toTsA"class="button-85">Download 1080p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SUPER 30.jpeg">
+        <h2>SUPER 30</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1Ch7XOUJe8kC3xanynM3hcw "class="button-85">Download 720p (890MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ZERO.jpeg">
+        <h2>ZERO</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1jRBjOUtizkI1e88x366Buw"class="button-85">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HEROPANTI 2.jpeg">
+        <h2>HEROPANTI 2</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/11MoMXGxCeZupsXNgRxx6VQ"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HANUMAN.jpeg">
+        <h2>HANUMAN</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1P9DotzHB4BFw39U-vSZLVA"class="button-85">Download 1080p (2.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GANGUBAI.jpeg">
+        <h2>GANGUBAI KATHIAWADI</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1DO_1YEL8Egsl5ccOUIAMIA"class="button-85">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOVER.jpeg">
+        <h2>LOVER</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1pJc4WWl4LB_iQ4VeyAD8Ug"class="button-85">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BIGIL.jpeg">
+        <h2>BIGIL</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1P4CK6RRBblM9_RvE5hmChQ"class="button-85">Download 720p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CAMMNDO.jpeg">
+        <h2>COMMANDO</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/18fKm_E2eu4QhCSg6KUdu-A"class="button-85">Download 720p (940MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/OMG.jpeg">
+        <h2>OMG</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1dGsnayqy1wqegrWnhz5lQg"class="button-85">Download 1080p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CAMMNDO 2.jpeg">
+        <h2>COMMANDO 2</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1fTmE3FQ7__0MYytJ-RKn8A"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CAMMNDO 3.jpeg">
+        <h2>COMMANDO 3</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1moubSEArBBphy41Jiw4b-w"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GHERIYA.jpeg">
+        <h2>GEHRAIYAAN</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1F1BosPvBIdZRFUg8zDc7DQ"class="button-85">Download 1080p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SHADI MAI JARUR.jpeg">
+        <h2>SHAADI MAI ZAROOR AA...</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1-uvWFhfUPiR89UhyAXC31Q"class="button-85">Download 720p (1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PANIPATH.jpeg">
+        <h2>PANIPATH</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1zY0Iuyskfp8HkBA-IvEuaQ"class="button-85">Download 720p (1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/JANHIT MAI JARI.jpeg">
+        <h2>JANHIT MEIN JAARI</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/16ZxsIkdd5rRLbaJ5vN0Kvw "class="button-85">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MISSION RANIGUNJ.jpeg">
+        <h2>MISSION RANIGANJ</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1ym1Ys3_SCGV_ef8ZmIF2Jw"class="button-85">Download 1080p (2.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/YARRIAN 2.jpeg">
+        <h2>YAARIYAN 2</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1KCOjN38kMl1Gxao6N52O-g"class="button-85">Download 1080p (3.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/OYE LUCKY.jpeg">
+        <h2>OYE LUCKY LUCKY OYE</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1HknQbaXkRUpC5OBYsJxpTA"class="button-85">Download 720p (850MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DIL HAI MUSHKIL.jpeg">
+        <h2>AE DIL HAI MUSHKIL</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1fmmjo13GKTIcXIGovTNrgA"class="button-85">Download 720p (990MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ANIMAL.jpeg">
+        <h2>ANIMAL </h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/12xGgG7yIVUp4GOQ0DFvyWA"class="button-85">Download 1080p (3.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AVTAAR 2.jpeg">
+        <h2>AVATAR 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1bWFDUy8yOso0Hv5jXfwX6w"class="button-85">Download 1080p (4 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RADHE.jpeg">
+        <h2>RADHE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1ESAVSMwPFo5kyrz7pd6Ieg"class="button-85">Download 1080p (500MB) </a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BHOOT.jpeg">
+        <h2>BHOOT</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1Lz9-ZtfRFVgsnw5C3QUJzQ"class="button-85">Download 720p (920MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KABIR SINGH.jpeg">
+        <h2>KABIR SINGH</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Vp9tf9XkHkcc9vauk04CCw"class="button-85">Download 720p (1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AVTAAR.jpeg">
+        <h2>AVATAR</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1xe3Xr8bVlQsit4_nqhQq1Q"class="button-85">Download 1080p (3.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ARTICLE 15.jpeg">
+        <h2>ARTICLE 15</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1G_cMHgUAhiGjoD6ykUiTWg"class="button-85">Download 480p (250MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAAZ 3.jpeg">
+        <h2>RAAZ 3 (2012)</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/18-ELTCOvIi6V4kc1TXg42A"class="button-85">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MMS 2.jpeg">
+        <h2>RAGINI MMS 2 (2014)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1DmKWn2lpH8R-ZYp1x8C8hA"class="button-85">Download 720p (950MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LUDO.jpeg">
+        <h2>LUDO </h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1l_6rI802dYZEpuSLfhvQcg"class="button-85">Download 720p (1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KAPOOR SONS.jpeg">
+        <h2>KAPOOR AND SONS</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1EwbOFcG0PPSzRewW1iewTA "class="button-85">Download 720p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HACKED.jpeg">
+        <h2>HACKED</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1FNUxKHkx1y-WtX2Pa8jChQ"class="button-85">Download 720p (850MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ROOHI.jpeg">
+        <h2>ROOHI</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1EWJDsRuRXKpKioCW-HdevA"class="button-85">Download 720p (780MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/JURSEY.jpeg">
+        <h2>JERSEY</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1EoyDhzmV1Fxe9S9LEMYcsg"class="button-85">Download 720p (1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAAZ REBOT.jpeg">
+        <h2>RAAZ REBOOT (2016)</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1ki4SHClVHWewvLp64EycMA"class="button-85">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MARDANI.jpeg">
+        <h2>MARDAANI (2014)</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1oRvaR-DasUIsOI91FPNDag"class="button-85">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MARDANI 2.jpeg">
+        <h2>MARDAANI 2 (2019)</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1R579kEd2CEKZ1Ruiy8m_GA"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BEAST.jpeg">
+        <h2>BEAST</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1LGcvYIYzuRzZ750ieIgjfA"class="button-85">Download 720p (560MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAAZI.jpeg">
+        <h2>RAAZI (2018)</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1vgl2U3ob5JerfiPcRjSK8w"class="button-85">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MIMI.jpeg">
+        <h2>MIMI</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/16Txa4wtZU44V4xRpIMf6oQ"class="button-85">Download 720p (830MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AKELLI.jpeg">
+        <h2>AKELLI</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1vYi_p4Q8iFXrPyQWUzsD6Q"class="button-85">Download 720p (710MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TANAJI.jpeg">
+        <h2>TANHA JI</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/13lNimma84e15aKKkuxovdA"class="button-85">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BADAHI HO.jpeg">
+        <h2>BADHAAI HO</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1ssr2b459AYn_nBehmKdkUg"class="button-85">Download 480p (500MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BADHAI DO.jpeg">
+        <h2>BADHAAI DO</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1Z8KUKwLGBT91KMHHBKX1Sw"class="button-85">Download 720p (700MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAAZ.jpeg">
+        <h2>RAAZ (2002)</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1q3KKa8xgS9UkLkC_rJocXw"class="button-85">Download 720p (920MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAAZ 2.jpeg">
+        <h2>RAAZ 2 (2009)</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1wtrkkOxiIuZj_JqRXGb5Iw"class="button-85">Download 720p (1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MMS.jpeg">
+        <h2>RAGINI MMS (2011)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1xgjJUcIt8M4ca3xKvN2gYw"class="button-85">Download 720p (560MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PATI PATNI OR WO.jpeg">
+        <h2>PATI PATNI OR WOH</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1yQsk_nCk7mq0E1neFds8WQ"class="button-85">Download 720p (900MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DREAM GIRL.jpeg">
+        <h2>DREAM GRIL </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1ZnNxresVwd7w6ChY4-pdzg"class="button-85">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+      <!-- Your other content -->
+
+  <!-- JavaScript at the end of the body -->
+    <script>
+
+function showLoadingPage(targetUrl) {
+      document.getElementById('loading').style.display = 'flex'; // Show loading screen
+      setTimeout(function () {
+        window.location.href = 'proloader.html';
+      }, 3000); // 3 seconds delay
+    }
+    document.getElementById('searchBar').addEventListener('input', function() {
+            var input = this.value.toLowerCase();
+            var cards = document.getElementsByClassName('card');
+            for (var i = 0; i < cards.length; i++) {
+                var card = cards[i];
+                var title = card.getElementsByTagName('h2')[0].innerText.toLowerCase();
+                if (title.indexOf(input) > -1 || input === '') {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            }
+        });
+    </script>
+    </body>
+    </html>

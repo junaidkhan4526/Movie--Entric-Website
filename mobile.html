@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Movie Time</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            background-image: url('https://t4.ftcdn.net/jpg/05/79/54/53/360_F_579545387_6JuKZXKyBuvrGTVxcCIXPZnE5cr41vC9.jpg');
+        }
+        header {
+            background-color:black;
+            color:white;
+            text-align: center;
+            padding: 20px ;
+            width: 100%;
+            background-image: url('https://t4.ftcdn.net/jpg/05/79/54/53/360_F_579545387_6JuKZXKyBuvrGTVxcCIXPZnE5cr41vC9.jpg');
+        }
+        header h1 {
+                color: rgb(24, 151, 160);
+                padding: 10px;
+                background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF_lA-SNbM7ND1YDAsztfpUIIWrZtJXIdXOg&s');
+                background-size: contain;
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                font-size:4.5rem;
+            }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color:rgb(250, 249, 249);
+            background-image: url('https://i.pinimg.com/474x/11/5f/42/115f420303bfeec8560bf9069fe33937.jpg');
+        }
+        nav a {
+            color: rgb(13, 12, 13);
+            padding: 12px 20px;
+            text-decoration: none;
+            text-align: center;
+            justify-content: center;
+        }
+        nav a:hover {
+            background-color:rgb(31, 172, 187);
+            color: rgb(251, 249, 249);
+            justify-content: center;
+        }
+        .upcoming-card h1{
+            margin-bottom: 10px;
+            margin-top: 10px;
+        }
+        .navigation ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            background-color: white;
+            flex-direction: row;
+        }
+        .navigation li {
+            margin: 0 10px;
+        }
+        .navigation a {
+            color: red;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+        .navigation a:hover {
+            background-color: rgb(19, 143, 154);
+            color: #0e0d0d;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card p{
+            color: #ccc;
+        }
+        .card h2{
+            color: #ccc;
+        }
+        .card {
+            display: flex;
+            background-color: white;
+            margin: 10px;
+            padding: 30px;
+            box-shadow: 0 8px 10px red;
+            transition: 0.3s;
+            width: 380px;
+            background-image: url('https://wallpapers.com/images/hd/red-and-blue-glitch-zugav6bor0oalk2u.jpg');
+            justify-content: center;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px rgb(25, 193, 208);
+        }
+        .card img {
+            width: 100%;
+        }
+        .marquee{
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+            background-color: #ccc;
+        }
+        .marquee span{
+            display: inline-block;
+            padding-left: 100%;
+            animation: marquee 10s linear infinite;
+            font-style: initial;
+        }
+        @keyframes marquee{
+            0%{
+                transform: translate(0,0);
+            }
+            100%{
+                transform: translate(-100%,0);
+            }
+        }
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        section{
+            padding: 60px 20px;
+        }
+        #bollywood{
+            background-color: red;
+        }
+        #hollywood{
+            background-color: red;
+        }
+        #wedseries{
+            background-color: red;
+        }
+        #kids{
+            background-color: red;
+        }
+        #south{
+            background-color: red;
+        }
+        @media only screen and  (max-width: 600px) {
+            .navbar{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+            .movie-list{
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            img{
+                max-width: 100%;
+                height: auto;
+            }
+            .navigation ul {
+                flex-direction: column;
+            }
+            .navigation li {
+                margin: 0;
+            }
+            .navigation a {
+                text-align: center;
+            }
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 100%;
+                max-width: 300px;
+                margin: 10px;
+                padding: 20px;
+                width: 300px;
+            }
+            .card a {
+                word-break: break-all;
+                display: block;
+                overflow-wrap: break-word;
+            }
+        }
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .search-bar input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            justify-content: center;
+        }
+        .search-bar button {
+            padding: 10px;
+            font-size: 16px;
+            background-color: rgb(31, 172, 187);
+            color: rgb(250, 253, 254);
+            border: none;
+            border-radius: 4px;
+            margin-left: 10px;
+            cursor: pointer;
+            justify-content: center;
+        }
+        .upcoming-container {
+            display: flex;
+            overflow-x: auto;
+            padding: 20px;
+            background-color: #111;
+            margin-left: 20px;
+            margin-right: 20px;
+            margin-top: 0.10px;
+            margin-bottom: 10px;
+        }
+        .upcoming-container::-webkit-scrollbar {
+            height: 8px;
+        }
+        .upcoming-container::-webkit-scrollbar-thumb {
+            background-color: rgb(30, 122, 145);
+            border-radius: 4px;
+            padding: 50px;;
+        }
+        .upcoming-card {
+            flex: 0 0 auto;
+            margin-right: 10px;
+            background-color: #222;
+            padding: 10px;
+            border-radius: 5px;
+            width: 200px;
+            justify-content: center;
+            padding: 10px;
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJF6WUTSY2GLN7847uU6ghfGSVsDYF72Uhag&s');
+        }
+        .upcoming-card img {
+            width: 100%;
+            border-radius: 5px;
+            height: 150px;
+            object-fit: cover;
+        }
+        .upcoming-card h3, .upcoming-card p {
+            color: white;
+        }
+        .upcoming-card h1{
+            font-size: 2rem;
+            text-align: center;
+            padding: 10px;
+            margin-bottom: 10px;
+            margin-top: 10px;
+        }
+        .navbar a {
+            color: #fff;
+        }
+        .movie-item img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .movie-item {
+            background-color: #333;
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .nav a:hover{
+            justify-content: center;
+            margin-top: 20px;
+            margin-left: 30px;
+            margin-right: 30px;
+            margin-bottom: 20px;
+        }
+        .nav{
+            justify-content: center;
+        }
+        .nav a{
+            justify-content: center;
+        }
+    </style> 
+</head>
+<body>
+    <header>
+        <h1>Movie Time</h1>
+    </header>
+    <nav>
+        <a href="#bollywood">Bollywood</a>
+        <a href="#hollywood">Hollywood</a>
+        <a href="#webseries">Web Series</a>
+        <a href="#kids">Kids</a>
+        <a href="#south">South</a>
+    </nav>
+    <section id="bollywood">
+        <div class="container">
+            <div class="card">
+                <img src="https://via.placeholder.com/300" alt="Movie Image">
+                <h2>Bollywood Movie 1</h2>
+                <p>Description of Bollywood Movie 1</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300" alt="Movie Image">
+                <h2>Bollywood Movie 2</h2>
+                <p>Description of Bollywood Movie 2</p>
+            </div>
+        </div>
+    </section>
+    <section id="hollywood">
+        <div class="container">
+            <div class="card">
+                <img src="https://via.placeholder.com/300" alt="Movie Image">
+                <h2>Hollywood Movie 1</h2>
+                <p>Description of Hollywood Movie 1</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300" alt="Movie Image">
+                <h2>Hollywood Movie 2</h2>
+                <p>Description of Hollywood Movie 2</p>
+            </div>
+        </div>
+    </section>
+    <section id="webseries">
+        <div class="container">
+            <div class="card">
+                <img src="https://via.placeholder.com/300" alt="Movie Image">
+                <h2>Web Series 1</h2>
+                <p>Description of Web Series 1</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300" alt="Movie Image">
+                <h2>Web Series 2</h2>
+                <p>Description of Web Series 2</p>
+            </div>
+        </div>
+    </section>
+    <section id="kids">
+        <div class="container">
+            <div class="card">
+                <img src="https://via.placeholder.com/300" alt="Movie Image">
+                <h2>Kids Movie 1</h2>
+                <p>Description of Kids Movie 1</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300" alt="Movie Image">
+                <h2>Kids Movie 2</h2>
+                <p>Description of Kids Movie 2</p>
+            </div>
+        </div>
+    </section>
+    <section id="south">
+        <div class="container">
+            <div class="card">
+                <img src="https://via.placeholder.com/300" alt="Movie Image">
+                <h2>South Movie 1</h2>
+                <p>Description of South Movie 1</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300" alt="Movie Image">
+                <h2>South Movie 2</h2>
+                <p>Description of South Movie 2</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2024 Movie Time. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

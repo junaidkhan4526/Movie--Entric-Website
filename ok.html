@@ -1,0 +1,612 @@
+[0:32 am, 02/08/2024] Khan_sahab~🙂: 🇮🇳🇮🇳🇮🇳🇮🇳
+[0:32 am, 02/08/2024] Khan_sahab~🙂: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Time</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            background-image: url('https://t4.ftcdn.net/jpg/05/79/54/53/360_F_579545387_6JuKZXKyBuvrGTVxcCIXPZnE5cr41vC9.jpg');
+        }
+        header {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            width: 100%;
+            background-image: url('https://t4.ftcdn.net/jpg/05/79/54/53/360_F_579545387_6JuKZXKyBuvrGTVxcCIXPZnE5cr41vC9.jpg');
+        }
+        header h1 {
+            color: rgb(24, 151, 160);
+            padding: 10px;
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF_lA-SNbM7ND1YDAsztfpUIIWrZtJXIdXOg&s');
+            background-size: contain;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 4.5rem;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: rgb(250, 249, 249);
+            background-image: url('https://i.pinimg.com/474x/11/5f/42/115f420303bfeec8560bf9069fe33937.jpg');
+        }
+        nav a {
+            color: rgb(13, 12, 13);
+            padding: 12px 20px;
+            text-decoration: none;
+            text-align: center;
+            justify-content: center;
+        }
+        nav a:hover {
+            background-color: rgb(31, 172, 187);
+            color: rgb(251, 249, 249);
+            justify-content: center;
+        }
+        .upcoming-card h1 {
+            margin-bottom: 10px;
+            margin-top: 10px;
+        }
+        .navigation ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            background-color: white;
+            flex-direction: row;
+        }
+        .navigation li {
+            margin: 0 10px;
+        }
+        .navigation a {
+            color: red;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+        .navigation a:hover {
+            background-color: rgb(19, 143, 154);
+            color: #0e0d0d;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 10px;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            max-width: calc(50%-20px);
+            background-color: white;
+            margin: 10px;
+            padding: 30px;
+            box-shadow: 0 8px 10px red;
+            transition: 0.3s;
+            background-image: url('https://wallpapers.com/images/hd/red-and-blue-glitch-zugav6bor0oalk2u.jpg');
+            justify-content: center;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px rgb(25, 193, 208);
+        }
+        .card img {
+            width: 100%;
+        }
+        .marquee {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+            background-color: #ccc;
+        }
+        .marquee span {
+            display: inline-block;
+            padding-left: 100%;
+            animation: marquee 10s linear infinite;
+            font-style: initial;
+        }
+        @keyframes marquee {
+            0% {
+                transform: translate(0, 0);
+            }
+            100% {
+                transform: translate(-100%, 0);
+            }
+        }
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        section {
+            padding: 60px 20px;
+        }
+        #bollywood {
+            background-color: red;
+        }
+        #hollywood {
+            background-color: red;
+        }
+        #wedseries {
+            background-color: red;
+        }
+        #kids {
+            background-color: red;
+        }
+        #south {
+            background-color: red;
+        }
+        @media only screen and (max-width: 600px) {
+            .navbar {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+            .movie-list {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+            .navigation ul {
+                flex-direction: column;
+            }
+            .navigation li {
+                margin: 0;
+            }
+            .navigation a {
+                text-align: center;
+            }
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                max-width: calc(50%-20px);
+                width: 90%;
+                justify-content: center;
+            }
+            .card a {
+                word-break: break-all;
+                display: block;
+                overflow-wrap: break-word;
+            }
+        }
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .search-bar input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            justify-content: center;
+        }
+        .search-bar button {
+            padding: 10px;
+            font-size: 16px;
+            background-color: rgb(31, 172, 187);
+            color: rgb(250, 253, 254);
+            border: none;
+            border-radius: 4px;
+            margin-left: 10px;
+            cursor: pointer;
+            justify-content: center;
+        }
+        .upcoming-container {
+            display: flex;
+            overflow-x: auto;
+            padding: 20px;
+            background-color: #111;
+            margin-left: 20px;
+            margin-right: 20px;
+            margin-top: 0.10px;
+            margin-bottom: 10px;
+        }
+        .upcoming-container::-webkit-scrollbar {
+            height: 8px;
+        }
+        .upcoming-container::-webkit-scrollbar-thumb {
+            background-color: rgb(30, 122, 145);
+            border-radius: 4px;
+            padding: 50px;;
+        }
+        .upcoming-card {
+            flex: 0 0 auto;
+            margin-right: 10px;
+            background-color: #222;
+            padding: 10px;
+            border-radius: 5px;
+            width: 200px;
+            justify-content: center;
+            padding: 10px;
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJF6WUTSY2GLN7847uU6ghfGSVsDYF72Uhag&s');
+        }
+        .upcoming-card img {
+            width: 100%;
+            border-radius: 5px;
+            height: 150px;
+            object-fit: cover;
+        }
+        .upcoming-card h3, .upcoming-card p {
+            color: white;
+        }
+        .upcoming-card h1 {
+            font-size: 2rem;
+            text-align: center;
+            padding: 10px;
+            margin-bottom: 10px;
+            margin-top: 10px;
+        }
+        .navbar a {
+            color: #fff;
+        }
+        .movie-item img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .movie-item {
+            background-color: #333;
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .nav a:hover {
+            justify-content: center;
+            margin-top: 20px;
+            margin-left: 30px;
+            margin-right: 30px;
+            margin-bottom: 20px;
+        }
+        .nav {
+            justify-content: center;
+        }
+        .nav a {
+            justify-content: center;
+        }
+    </style>
+    </head>
+    <body>
+        <header>
+            <h1>Movie Time</h1>
+        </header>
+        <nav class="navigation">
+            <ul>
+                <li><a href="bollywood.html">Bollywood</a></li>
+                <li><a href="hollywood.html">Hollywood</a></li>
+                <li><a href="webseries.html">Web Series</a></li>
+                <li><a href="kids.html">Kids</a></li>
+            </ul>
+        </nav>
+        <marquee behavior="scroll"direction="left"> this movie page provided by junaid khan</marquee>
+     <marquee behavior="scroll"direction="left"> this movie page provided by junaid khan</marquee>
+     <section>
+        <strong>
+        <h1 style="color: rgb(23, 152, 174); text-align: center; font-size: 2.5rem;background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF_lA-SNbM7ND1YDAsztfpUIIWrZtJXIdXOg&s');-webkit-background-clip:text;-webkit-text-fill-color: transparent;padding: 50px;">Upcoming Movies</h1></strong>
+        <div class="upcoming-container" id="upcomingMovies">
+            <div class="upcoming-card">
+                <img src="https://images.ottplay.com/images/abhishek-banerjee-shares-update-on-stree-2-abhishek-banerjee-shares-update-on-stree-2-1713002756.jpg?impolicy=ottplay-20210210&width=1200&height=675&format=webp&quality=50" alt="Movie Poster 1">
+                <h3>Stree 2</h3>
+                <p>Release Date: 15 August  2024<br>
+                <a href="https://en.m.wikipedia.org/wiki/Stree_2">Learn More</a></p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://images.hindustantimes.com/img/2024/07/19/550x309/Shahid_Kapoor_1721369624415_1721369629480.jpg" alt="Movie Poster 1">
+                <h3>Deva</h3>
+                <p>Release Date: 11 October  2024</p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://pbs.twimg.com/media/F75jHocbUAAE8kv.jpg:large" alt="Movie Poster 2">
+                <h3>Sky Force</h3>
+                <p>Release Date: 02 October  2024</p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/thumb/0/09/Vedaa.jpg/220px-Vedaa.jpg" alt="Movie Poster 3">
+                <h3>Vedaa</h3>
+                <p>Release Date: 15 August  2024</p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7MwKdBQ47P_hxCDRsd4hDqaXfT1phq5Ospw&s" alt="Movie Poster 4">
+                <h3>Welcome To The Jungle</h3>
+                <p>Release Date:20 December <br> 2024</p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://static.toiimg.com/thumb/msid-102695095,width-400,resizemode-4/102695095.jpg" alt="Movie Poster 3">
+                <h3>Pushpa 2</h3>
+                <p>Release Date:06 December 2024 </p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://m.media-amazon.com/images/M/MV5BZDBkZjJmYjQtYWFkNy00YjdiLTljMDUtYzc1OGZiZDkwMTRiXkEyXkFqcGdeQXVyMTQ3Mzk2MDg4._V1_.jpg" alt="Movie Poster 3">
+                <h3>Devara:Part 1</h3>
+                <p>Release Date:<br>27 September 2024</p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/6/6a/Game_Changer_Telugu.jpg" alt="Movie Poster 3">
+                <h3>Game Changer</h3>
+                <p>Release Date: September 2024</p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202311/ajay-devgns-first-look-from-singham-again-out-214536700-16x9_0.jpg?VersionId=UOmoK2vHSHjbyTUcpDMJmRzmB.Ps_yR7&size=690:388" alt="Movie Poster 3">
+                <h3>Singham Agian</h3>
+                <p>Release Date:1 November 2024</p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://via.placeholder.com/150x220" alt="Movie Poster 3">
+                <h3>Movie Title 3</h3>
+                <p>Release Date: August 2</p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://via.placeholder.com/150x220" alt="Movie Poster 3">
+                <h3>Movie Title 3</h3>
+                <p>Release Date: August 2</p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://via.placeholder.com/150x220" alt="Movie Poster 3">
+                <h3>Movie Title 3</h3>
+                <p>Release Date: August 2</p>
+            </div>
+            <div class="upcoming-card">
+                <img src="https://via.placeholder.com/150x220" alt="Movie Poster 3">
+                <h3>Movie Title 3</h3>
+                <p>Release Date: August 2</p>
+            </div>
+            <!-- Add more upcoming movie cards as needed -->
+        </div>
+    </section>
+    <div class="search-bar">
+        <input type="text" placeholder="Search movies..." id="searchBar">
+        <button onclick="searchMovies()">Search</button>
+    </div>
+     <div class="container" id="moviesContainer">
+        <div class="card">
+            <img src="https://tse3.mm.bing.net/th?id=OIP.R0-iwwPnUw2lEObdVMNTcgHaEK&pid=Api&P=0&h=180" alt="KALKI image">
+            <h2>KALKI</h2>
+            <p>✅ Title: KALKI 2898 (2024)<br>
+                🔊 Language: #Hindi<br>
+                ▶️ HDTS<br>
+                ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▰<br>
+                ⚡𝗪𝗮𝘁𝗰𝗵 𝗢𝗻𝗹𝗶𝗻𝗲 & 𝗙𝗮𝘀𝘁 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱⚡<br>
+                ⭕ Movie link ⤵<br>
+                📥480P (607MB):<br>
+                <a href="https://teraboxlink.com/s/1a0jmzWMIiEOJeYGa4IJ-pg">Click On Download Now</a><br>
+                📥720P (1.4GB):<br>
+                <a href="https://teraboxlink.com/s/14mdO2IM7p7sOrI0Rgc104w">Click On Download Now</a><br>
+                📥1080P (3GB):<br>
+                <a href="https://teraboxlink.com/s/1WlZGzup3DPH4fMnmx7QmpA">Click On Download Now</a><br>
+                Tamil + Telugu language👇<br>
+                <a href="https://t.me/+pXX9NxT_Xsk0MGJ">Click here</a><br>
+                ⚠️𝐔𝐩𝐥𝐨𝐚𝐝𝐞𝐝 𝐁𝐲 :- @DropX_Movies<br>
+                𝗛𝗼𝘄 𝘁𝗼 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱 𝗪𝗮𝘁𝗰𝗵 𝗛𝗲𝗿𝗲 ⚙
+            </p>
+        </div>
+        <div class="card">
+            <img src="https://tse2.mm.bing.net/th?id=OIP.vvc3nLSL1XJ0W8WjH3-DuwHaFj&pid=Api&P=0&h=180" alt="Mirzapur season 3">
+            <h2>Mirzapur season 3</h2>
+            <p>🎬 Title : Miirzapur Season 3 (2024)
+    🎥 Quality : 720p | 1080p
+    🎞️ Hindi + English + Tamil
+    Amazon  Prime Series  5.35GB  <br>
+    
+    E01 ➠(650MB):<br><a href="https://teraboxlink.com/s/1zeW8t_GqmMaAUnyBBg_JqA">Click On Dwonload Now </a><br>
+    
+    E02 ➠(780MB):<br><a href="https://teraboxlink.com/s/1atdDB2nR8qexLxx1DcNLRQ">Click On Dwonload Now</a><br>
+    
+    E03 ➠(455MB):<br><a href="https://teraboxlink.com/s/1-kgbMZt--nyXFr3an83Mbg">Click On Dwonload Now</a><br>
+    
+    E04 ➠(375MB):<br><a href="https://teraboxlink.com/s/1OLUthIQqO836UErMoqSsYQ">Click On Dwonload Now</a><br>
+    
+    E05 ➠(585MB):<br><a href="https://teraboxlink.com/s/1Bibml8bpNx0sAKW0Fb4eFg">Click On Dwonload Now</a><br>
+    
+    E06 ➠(600MB):<br><a href="https://teraboxlink.com/s/1q6BJWqQK0tgX9u-ysmTY-Q">Click On Dwonload Now</a><br>
+    
+    E07 ➠(450MB):<br><a href=" https://teraboxlink.com/s/1JgK739mEy_xLtDo2a7e4dA">Click On Dwonload Now</a><br>
+    
+    E08 ➠(500MB):<br><a href="https://teraboxlink.com/s/1Flp5oMpBxHeF62SsQQ8iYA">Click On Dwonload Now</a><br>
+    
+    E09 ➠(440MB):<br><a href= "https://teraboxlink.com/s/1YqPbKNCjsCPEd5SeZvjKtA"> Click On Dwonload Now</a><br>
+    
+    E10 ➠(520MB):<br><a href="https://teraboxlink.com/s/1eFtsb996y5Ao4nLsZ8GsWg"> Click On Dwonload Now</a><br>
+    
+    ⚠️𝐔𝐩𝐥𝐨𝐝𝐞𝐝 𝐁𝐲 :- @DropX_Movies
+    𝗛𝗼𝘄 𝘁𝗼 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱 𝗪𝗮𝘁𝗰𝗵 𝗛𝗲𝗿𝗲 ⚙
+    ━━━━━━━━━━━━━━━━━━━━━━</p><br>
+        </div>
+        <div class="card">
+            <img src="https://i.kym-cdn.com/photos/images/original/002/620/141/3f6.jpeg" alt="Godzilla X kong : The New Empire">
+            <h2>Godzill X Kong:The New Empire</h2>
+            <p>🎬 Title:- Godzilla X Kong The New Empire (2024)
+    
+    🔈Audio:- #Hindi
+    🤔Genre's:- #Adventure #Action #Thriller 
+    📷Quality:- #HDTS
+    ✯ ━━━━━━ ✧ ━━━━━━ ✯ 
+    Sample:-<a href=" https://freeterabox.com/s/1x01lOA4zkr22Xv0O79K5IQ"> Click On Dwonload Now</a><br>
+    
+    480p -<a href="https://freeterabox.com/s/1HvzHjbGaRXprsgfJ_C-Huw">Click On Dwonload Now</a><br>
+    
+    720P HECV -<a href="https://freeterabox.com/s/1_N_fXJIAgHad6Tp_C8FAvg">Click On Dwonload Now</a><br>
+    
+    720P -<a href="https://freeterabox.com/s/1PxHZ0fpvJ9zZ9_SyUIT7Rw">Click On Dwonload Now</a><br>
+    
+    1080p -<a href="https://freeterabox.com/s/1ANocoVUiDvD57BkS_kUqKw">Click On Dwonload Now</a><br>
+    
+    ▬▬▬▬▬▬▬▬▬▬▬▬▬
+    ⚠️𝐔𝐩𝐥𝐨𝐝𝐞𝐝 𝐁𝐲 :- @DropX_Movies
+    𝗛𝗼𝘄 𝘁𝗼 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱 𝗪𝗮𝘁𝗰𝗵 𝗛𝗲𝗿𝗲 ⚙
+    ━━━━━━━━━━━━━━━━━━━━━━</p>
+    </div>
+    <div class="card">
+        <img src="https://live.staticflickr.com/65535/53573351556_c5eeea7542_b.jpg" alt="AAVESHAM">
+        <h2>AAVESHAM</h2>
+        <P>✅ Title: AAVESHAM (2024) 
+            🔊 Language:   #Hindi + #Telugu 
+            ▶️ HD ORG Web DL
+            ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▰
+            ⚡𝗪𝗮𝘁𝗰𝗵 𝗢𝗻𝗹𝗶𝗻𝗲 & 𝗙𝗮𝘀𝘁 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱⚡
+            
+            ⭕ Movie link ⤵
+            📥𝟒𝟖𝟎𝐏 (518MB):<br>
+            <a href="https://teraboxlink.com/s/1PX8fpjaqt3VYu77YcR45Gg">Click On Dwonload Now</a><br>
+            📥𝟕𝟐𝟎𝐏 HEVC (856MB):<br>
+            <a href="https://teraboxlink.com/s/16YJtqZzs46nI-62R_Y2vnA">Click On Dwonload Now</a><br>
+            📥𝟕𝟐𝟎𝐏 (1.5GB):<br>
+            <a href="https://teraboxlink.com/s/1JzJUzfL4Qtl2axMQnSGWVg">Click On Dwonload Now</a><br>
+            📥𝟏𝟎𝟖𝟎𝐏 (3.2GB):<br>
+            <a href="https://teraboxlink.com/s/1cENOCT_HvurT2iiLRHTbJA">Click On Dwonload Now</a><br>
+            ━━━━━━━━━━━━━━━━━━━━━━
+            ⚠️𝐔𝐩𝐥𝐨𝐝𝐞𝐝 𝐁𝐲 :- @DropX_Movies
+            𝗛𝗼𝘄 𝘁𝗼 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱 𝗪𝗮𝘁𝗰𝗵 𝗛𝗲𝗿𝗲 ⚙
+            ━━━━━━━━━━━━━━━━━━━━━━</P>
+        </div>
+        <div class="card">
+            <img src="https://assets-in.bmscdn.com/discovery-catalog/events/et00374797-kvhcnbusgs-landscape.jpg" alt="KILL">
+            <h2>KILL</h2>
+            <P>✅ Title: KILL  (2024) 
+                🔊 Language:   #Hindi
+                ▶️ HDTS
+                ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▰
+                ⚡𝗪𝗮𝘁𝗰𝗵 𝗢𝗻𝗹𝗶𝗻𝗲 & 𝗙𝗮𝘀𝘁 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱⚡
+                
+                ⭕ Movie link ⤵
+                📥𝟒𝟖𝟎𝐏 (340MB):<br>
+               <a href=" https://teraboxlink.com/s/15KvAlnTh3UVjA7xmLUtsVQ">Click On Dwonload Now</a><br>
+                📥𝟕𝟐𝟎𝐏 HEVC (536MB):<br>
+               <a href="https://teraboxlink.com/s/1i-lAclwxhc2YXdZxjDFuYA">Click On Dwonload Now</a><br>
+                📥𝟕𝟐𝟎𝐏 (803MB):<br>
+              <a href="https://teraboxlink.com/s/16mDF9PqTUwRO3JMd3lbKPw">Click On Dwonload Now</a><br>
+                📥𝟏𝟎𝟖𝟎𝐏 (1.7GB):<br>
+              <a href=" https://teraboxlink.com/s/1CFkIFqhCiwOK8SeeJjIyBg">Click On Dwonload Now</a><br>
+            </div>
+    <div class="card">
+    <img src="https://www.damrooz.com/upload/Rautu-Ka-Raaz-on-OTT.webp" alt="RAUTU">
+    <h2>RAUTU KA RAAZ</h2>
+    <P>✔️ Title: RAUTU KA RAAZ  (2024) 
+    🔊 Language:   #Hindi 
+    ▶️ HD ORG Web DL
+    ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▰
+    ⚡𝗪𝗮𝘁𝗰𝗵 𝗢𝗻𝗹𝗶𝗻𝗲 & 𝗙𝗮𝘀𝘁 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱⚡
+    
+    ⭕ Movie link ⤵
+    📥𝟒𝟖𝟎𝐏 (330MB):<br>
+    
+    <a href="https://teraboxlink.com/s/15BP-nY7Fyie7g7oxO5n31w">Click On Dwonload Now</a><br>
+    📥𝟕𝟐𝟎𝐏 HEVC (617MB):<br>
+    <a href="https://teraboxlink.com/s/1isPX_6nqGDgMtAiKNIT1Iw">Click On Dwonload Now</a><br>
+    📥𝟕𝟐𝟎𝐏 (973MB):<br>
+    <a href="https://teraboxlink.com/s/1Ze8rxFQY_AkWV9lO810w5A">Click On Dwonload Now</a><br>
+    📥𝟏𝟎𝟖𝟎𝐏 (1.8GB):<br>
+    <a href="https://teraboxlink.com/s/1d_YXiYK0iMhaJ-vhOle7Qw">Click On Dwonload Now</a><br>
+    ━━━━━━━━━━━━━━━━━━━━━━
+    ⚠️𝐔𝐩𝐥𝐨𝐝𝐞𝐝 𝐁𝐲 :- @DropX_Movies
+    𝗛𝗼𝘄 𝘁𝗼 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱 𝗪𝗮𝘁𝗰𝗵 𝗛𝗲𝗿𝗲 ⚙
+    ━━━━━━━━━━━━━━━━━━━━━━</P>
+    </div>
+    <div class="card">
+        <img src="https://www.stackumbrella.com/wp-content/uploads/2021/09/Feature-image-1461.jpg" alt="kota FACTORY 1/2">
+        <h2>KOTA FACTORY SEASON 1-2</h2>
+        <P>✔️Title: KOTA FACTORY S01-2 (2019- 21)  
+            🔊 Language:   #Hindi 
+            ▶️ HD ORG Web DL
+            ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▰
+            ⚡𝗪𝗮𝘁𝗰𝗵 𝗢𝗻𝗹𝗶𝗻𝗲 & 𝗙𝗮𝘀𝘁 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱⚡
+            ⭕ SERIES link ⤵<br>
+            ✅ Season 01 (2019) :<br>
+            📥𝟒𝟖𝟎𝐏 :<br>
+            <a href="https://freeterabox.com/s/1GpSvQDrNaFF1w6SsMiuNcw">Click On Dwonload Now</a><br>
+            📥𝟕𝟐𝟎𝐏 :<br>
+            <a href="https://freeterabox.com/s/1PAr2MxnIcujAm1dTFWXIow">Click On Dwonload Now</a><br>
+            
+            ✅ Season 02 (2021) :<br>
+            📥𝟒𝟖𝟎𝐏 :<br>
+           <a href=" https://freeterabox.com/s/133g8mjO557m3BF6UYalGQw">Click On Dwonload Now</a><br>
+            📥𝟕𝟐𝟎𝐏 :<br>
+            <a href="https://freeterabox.com/s/1KNqwbYlJcXucfgJCD7iVgg">Click On Dwonload Now</a><br>
+            
+            ━━━━━━━━━━━━━━━━━━━━━━
+            ⚠️𝐔𝐩𝐥𝐨𝐝𝐞𝐝 𝐁𝐲 :- @DropX_Movies
+            𝗛𝗼𝘄 𝘁𝗼 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱 𝗪𝗮𝘁𝗰𝗵 𝗛𝗲𝗿𝗲 ⚙
+            ━━━━━━━━━━━━━━━━━━━━━━</P>
+    </div>
+    <div class="card">
+        <img src="https://i.ytimg.com/vi/Jd34_YmI1WI/maxresdefault.jpg" alt="KOTA FACTORY SEASON 3">
+        <h2>KOTA FACTORY SEASON 3</h2>
+        <P>✅ Title: KOTA FACTORY S03 (2024) Combined 
+            🔊 Language:   #Hindi
+            ▶️ HD ORG Web DL
+            ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▰
+            ⚡𝗪𝗮𝘁𝗰𝗵 𝗢𝗻𝗹𝗶𝗻𝗲 & 𝗙𝗮𝘀𝘁 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱⚡<br>
+            
+            ⭕ Series link ⤵<br>
+            📥𝟒𝟖𝟎𝐏 :<br>
+          <a href="https://freeterabox.com/s/1xCWczOXWfTvYK9rYS5x-Wg">Click On Dwonload Now</a><br>
+            📥𝟕𝟐𝟎𝐏 :<br>
+            <a href="https://freeterabox.com/s/1N68gnVSSsSWbpUu3QIvNXw">Click On Dwonload Now</a><br>
+            📥𝟏𝟎𝟖𝟎𝐏 :<br>
+         <a href= "https://freeterabox.com/s/1j33Wh1dWJneQdsWArYARVA">Click On Dwonload Now</a><br>
+            
+            ━━━━━━━━━━━━━━━━━━━━━━
+            ⚠️𝐔𝐩𝐥𝐨𝐝𝐞𝐝 𝐁𝐲 :- @DropX_Movies
+            𝗛𝗼𝘄 𝘁𝗼 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱 𝗪𝗮𝘁𝗰𝗵 𝗛𝗲𝗿𝗲 ⚙
+            ━━━━━━━━━━━━━━━━━━━━━━</P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/STAR.jpeg" alt="THE FAMILY STAR ">
+        <h2>THE FAMILY STAR</h2>
+        <P>✅ Title: THE FAMILY STAR (2024) 
+            🔊 Language:   #Hindi #Telugu
+            ▶️ HD ORG Web DL
+            ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▰
+            ⚡𝗪𝗮𝘁𝗰𝗵 𝗢𝗻𝗹𝗶𝗻𝗲 & 𝗙𝗮𝘀𝘁 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱⚡<br>
+            
+            ⭕ Movie link ⤵<br>
+            📥𝟒𝟖𝟎𝐏 (521MB):<br>
+           <a href=" https://1024terabox.com/s/1McQcsVr9aQaTX7k_s8pUqQ">https://1024terabox.com/s/1McQcsVr9aQaTX7k_s8pUqQ</a><br>
+            📥𝟕𝟐𝟎𝐏 HEVC (900MB):<br>
+            <a href="https://1024terabox.com/s/1j0ZhK_DJjW9KUY8EkmVfdA">https://1024terabox.com/s/1j0ZhK_DJjW9KUY8EkmVfdA</a><br>
+            📥𝟕𝟐𝟎𝐏 (1.4GB):<br>
+          <a href="https://teraboxlink.com/s/1Slh4X0zzp-cXqjDiR46sfg">https://teraboxlink.com/s/1Slh4X0zzp-cXqjDiR46sfg</a><br>
+            📥𝟏𝟎𝟖𝟎𝐏 (3.2GB):<br>
+          <a href="https://teraboxlink.com/s/1CO7a8ioCgzeYqgBAm4QJJA">ttps://teraboxlink.com/s/1CO7a8ioCgzeYqgBAm4QJJA</a><br>
+            ━━━━━━━━━━━━━━━━━━━━━━
+            ⚠️𝐔𝐩𝐥𝐨𝐝𝐞𝐝 𝐁𝐲 :- @DropX_Movies
+            𝗛𝗼𝘄 𝘁𝗼 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱 𝗪𝗮𝘁𝗰𝗵 𝗛𝗲𝗿𝗲 ⚙
+            ━━━━━━━━━━━━━━━━━━━━━━</P>
+    </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; This page devloped by Junaid khan</p>
+    </footer>
+    <script>
+        document.getElementById('searchBar').addEventListener('input', function() {
+                var input = this.value.toLowerCase();
+                var cards = document.getElementsByClassName('card');
+                for (var i = 0; i < cards.length; i++) {
+                    var card = cards[i];
+                    var title = card.getElementsByTagName('h2')[0].innerText.toLowerCase();
+                    if (title.indexOf(input) > -1 || input === '') {
+                        card.style.display = '';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                }
+            });
+    </script>
+    </body>
+    </html>

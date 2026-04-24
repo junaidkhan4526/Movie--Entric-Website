@@ -1,0 +1,10 @@
+header h1{
+    font-size: 4rem;
+    font-weight: bold;
+    background: linear-gradient(45deg,#ff6b6b,#f06595);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    background-image: url('IMAGE/crain.jpeg');
+    text-shadow: 1px 1px 0 #transparent, 2px 2px 0 #transparent, 3px 3px 0 #transparent;
+} 

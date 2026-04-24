@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>South</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+        }
+        header {
+            background-color:black;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+        header h1 {
+                color: whitesmoke;
+            }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color:white;
+        }
+        nav a {
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        nav a:hover {
+            background-color:black;
+            color: white;
+        }
+        .navigation ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            background-color: white;
+        }
+        .navigation li {
+            margin: 0 10px;
+        }
+        .navigation a {
+            color: red;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+        .navigation a:hover {
+            background-color: black;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            margin: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 10px red;
+            transition: 0.3s;
+            width: 380px;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px red;
+        }
+        .card img {
+            width: 100%;
+        }
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        section{
+            padding: 60px 20px;
+        }
+        #New{
+            background-color: red;
+        }
+        #2022{
+            background-color: red;
+        }
+        #2023{
+            background-color: blue;
+        }
+        #2024{
+            background-color: yellow;
+        }
+        @media (max-width: 600px) {
+            .navigation ul {
+                flex-direction: column;
+            }
+            .navigation li {
+                margin: 0;
+            }
+            .navigation a {
+                text-align: center;
+            }
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<header>
+    <h1>South</h1>
+</header>
+<div class="navigation">
+    <ul>
+        <li><a href="2022.html">2022</a></li>
+        <li><a href="2023.html">2023</a></li>
+        <li><a href="2024.html">2024</a></li>
+    </ul>
+</div>

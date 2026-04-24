@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>hotstar</title>
+    <link rel="stylesheet"href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: rgb(48, 16, 138);
+            background-image: url('IMAGE/HOTSTAR\ BG.jpeg');
+        }
+        header {
+            background-color:white;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            background-image: url('https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.facebook.com%2Fnetflix%2F%3Flocale%3Den_GB&psig=AOvVaw1oLR1dXzCWX96YXDLDxi5C&ust=1722808766354000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCJC3h-zo2YcDFQAAAAAdAAAAABAO');
+        }
+        header h1 {
+                color: rgb(53, 180, 129);
+            }
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .search-bar input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            justify-content: center;
+        }
+        .search-bar button {
+            padding: 10px;
+            font-size: 16px;
+            background-color: rgb(53, 180, 129);
+            color: rgb(250, 253, 254);
+            border: none;
+            border-radius: 4px;
+            margin-left: 10px;
+            cursor: pointer;
+            justify-content: center;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            margin: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 10px rgb(53, 180, 129);
+            transition: 0.3s;
+            width: 380px;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px white;
+        }
+        .card img {
+            width: 100%;
+        }
+        .btn-3d {
+  padding: 0.6em 2em;
+  border: none;
+  outline: none;
+  color: rgb(255, 255, 255);
+  background: #111;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-3d:before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff7300,
+    #fffb00,
+    #48ff00,
+    #00ffd5,
+    #002bff,
+    #7a00ff,
+    #ff00c8,
+    #ff0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 400%;
+  z-index: -1;
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  animation: glowing-button-85 20s linear infinite;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+@keyframes glowing-btn-3d {
+  0% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 400% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.btn-3d:after {
+  z-index: -1;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background:rgb(53, 180, 129);
+  left: 0;
+  top: 0;
+  border-radius: 10px;
+}
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+      
+        @media (max-width: 600px) {
+          
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Hotstar</h1>
+</header>
+<div class="search-bar">
+    <input type="text" placeholder="Search movies..." id="searchBar">
+    <button onclick="searchMovies()">Search</button>
+</div>
+<div class="container">
+<div class="card">
+    <img src="IMAGE/BAHUBALI CROWN.jpeg">
+    <h2>BAHUBALI CROWN OF..</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1YIIK3m72OZgcokHKmN7AVw"class="btn-3d">Download 720p (500MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DO OR DO PYAR.jpeg">
+    <h2>DO AUR DO PYAAR</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1PelHmylH52krQLzEWbYpgA"class="btn-3d">Download 1080p (2.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BAD COP.jpeg">
+    <h2>BAD COP</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1WnVT0hVlmyz8WfXqdbkxQg"class="btn-3d">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CAMANDER KARAN.jpeg">
+    <h2>COMMANDER KARAN SA..</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1IIKALJ-k9XGje-yOfoKQfg"class="btn-3d">Download 1080p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHOW TIME.jpeg">
+    <h2>SHOW TIME</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1kwNZ24ZWbBouaUQM_PoZAQ"class="btn-3d">Download 720p (2.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/COMANDO HOTSTAR.jpeg">
+    <h2>COMMANDO </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1dgJxEn8dqPjttXaU5HVlMw"class="btn-3d">Download 720p (850MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FREELANCER.jpeg">
+    <h2>THE FREELANCER</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1trQNI_McESoC5DfTrBhJVA"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/THE TRIAL.jpeg">
+    <h2>THE TRIAL</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1kjA6fJsPr9EszmoUVfKPrw"class="btn-3d">Download 720p (3.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AARYA.jpeg">
+    <h2>AARYA SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Nqycy3RvI3c7F_Efpcud-w"class="btn-3d">Download 1080p (10.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AARYA.jpeg">
+    <h2>AARYA SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1SGTnPl1xWUI7ft9L9iXKIg"class="btn-3d">Download 1080p (12 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LIFE HILL.jpeg">
+    <h2>LIFE HILL GAYI</h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/1F2h7KCVNowQzpVshc9uWTg"class="btn-3d">Download 720p (1.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SULTAN DELHI.jpeg">
+    <h2>SULTAN OF DELHI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1KV-xKX5VBKOXHif80Rm2EA"class="btn-3d">Download 720p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LEGEND HANUMAN S3.jpeg">
+    <h2>THE LEGEND OF HANUMAN S3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1tS3qHb-HgPajGHIzFKPnSw"class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LEGEND HANUMAN S2.jpeg">
+    <h2>THE LEGEND OF HANUMAN S2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1nzAwmzOng-NyH8EGJd3_dA"class="btn-3d">Download 720p (2.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LEGEND HANUMAN 3.jpeg">
+    <h2>THE LEGEND OF HANUMAN S1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1RtOMKNIRTHvpfCQYrUFYZA"class="btn-3d">Download 720p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/POP KAUN.jpeg">
+    <h2>POP KAUN</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1Wx0apwB6R83ySUoV4WaOjQ"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FREELANCER 2.jpeg">
+    <h2>THR FREELANCER S2</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/11RZubRfSIc3e_Xrb0iopIw"class="btn-3d">Download 720p (800MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOSTAGE S1.jpeg">
+    <h2>HOSTAGES SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1epHDoXov16ypYFkj_KbB4Q"class="btn-3d">Download 720p (650MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AKHRI SUCH.jpeg">
+    <h2>AAKHRI SUCH</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1oDccAXge0rvOwfYuIl7xgA"class="btn-3d">Download 1080p (5.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SPEACIAL OPS.jpeg">
+    <h2>SPECIAL OPS</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1UcBGDlZ_41SN1pADx7wmhw"class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DAHAN.jpeg">
+    <h2>DAHAN </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1banmYkevhvJaynD5We4vbQ"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FALL.jpeg">
+    <h2>FALL</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ATIDHI.jpeg">
+    <h2>ATHIDHI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1dwMOABfE6zYDu-u4g1aFjQ"class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DAYAA.jpeg">
+    <h2>DAYAA</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/THE EMPIRE.jpeg">
+    <h2>THE EMPIRE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1111GDNlh8xHkhvMUoHocmA"class="btn-3d">Download 720p (2.5GB)</a>
+    </p>
+</div>
+ <div class="card">
+    <img src="IMAGE/MISSION 24.jpeg">
+    <h2>MANSION 24</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1VxZUWpf9DlSNy0cxuKDdYA"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOSTAGE S2.jpeg">
+    <h2>HOSTAGES SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1HdC2sCMlJ8MWjrNKF94mLA"class="btn-3d">Download 720p (5.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CRIMINAL JUSTIC.jpeg">
+    <h2>CRIMINAL JUSTICE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1BANmSNf8JMBzJ-8OOSXiew "class="btn-3d">Download 720p (1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/NIGHT MANAGER.jpeg">
+    <h2>THE NIGHT MANAGER</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1w9f87wX1iEiyJVFyzOXZ2g"class="btn-3d">Download 1080p (4.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RUDRA.jpeg">
+    <h2>RUDRA</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1m6KKh6oPZJVyvsPDhM5exw"class="btn-3d">Download 1080p (19.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PARAMPARA.jpeg">
+    <h2>PARAMPARA SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/17r3QWdZQr4rad6c4thUW4A"class="btn-3d">Download 1080p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PARAMPARA 2.jpeg">
+    <h2>PARAMPARA SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Ql_SbNVLsifG41-s8wbHcw"class="btn-3d">Download 1080p (5.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SPECIAL OPS 2.jpeg">
+    <h2>SPECIAL OPS SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1n9WSVwMGJZ4X7cw5iHsZFQ"class="btn-3d">Download 720p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/NIGHT MANAGER 2.jpeg">
+    <h2>THE NIGHT MANAGER S2</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/12PbfaOT6ycG5jryRb-8cig"class="btn-3d">Download 1080p (5.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CIRMINAL JUSTIC 2.jpeg">
+    <h2>CRIMINAL JUSTICE S2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1b3VZC5HnhhzMPRq5toIYtA"class="btn-3d">Download 1080p (3.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GREAT INDIAN MURDER.jpeg">
+    <h2>THE GREAT INDAIN MUR..</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/17SN-YrBN0w7ecSSxJVfN2A"class="btn-3d">Download 1080p (17.5GB)</a>
+    </p>
+</div>
+</div>
+<script>document.getElementById('searchBar').addEventListener('input', function() {
+    var input = this.value.toLowerCase();
+    var cards = document.getElementsByClassName('card');
+    for (var i = 0; i < cards.length; i++) {
+        var card = cards[i];
+        var title = card.getElementsByTagName('h2')[0].innerText.toLowerCase();
+        // Sirf title ko check karna
+        if (title.indexOf(input) > -1 || input === '') {
+            card.style.display = '';
+        } else {
+            card.style.display = 'none';
+        }
+    }
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>

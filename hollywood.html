@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>hollywood</title>
+    <link rel="stylesheet"href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+        }
+        header {
+            background-color:black;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+        .animated-text {
+  font-size: 4rem;
+  font-weight: bold;
+  color: transparent;
+  text-transform: none;
+  position: relative;
+  display: inline-block;
+  -webkit-text-stroke: 2px #00FF00; /* Green outline */
+  animation: neon-border 0.5s linear infinite;
+}
+
+@keyframes neon-border {
+  0% {
+    -webkit-text-stroke-color: #00FF00;
+  }
+  33% {
+    -webkit-text-stroke-color: #00FFFF;
+  }
+  66% {
+    -webkit-text-stroke-color: #FFFF00;
+  }
+  100% {
+    -webkit-text-stroke-color: #00FF00;
+  }
+}
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color:white;
+        }
+        nav a {
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        nav a:hover {
+            background-color:black;
+            color: white;
+        }
+        .navigation ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            background-color: white;
+        }
+        .navigation li {
+            margin: 0 10px;
+        }
+        .navigation a {
+            color: red;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+        .navigation a:hover {
+            background-color: black;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            margin: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 10px red;
+            transition: 0.3s;
+            width: 380px;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px red;
+        }
+        .card img{
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+}
+.button-85 {
+  padding: 0.6em 2em;
+  border: none;
+  outline: none;
+  color: rgb(255, 255, 255);
+  background: #111;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button-85:before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff7300,
+    #fffb00,
+    #48ff00,
+    #00ffd5,
+    #002bff,
+    #7a00ff,
+    #ff00c8,
+    #ff0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 400%;
+  z-index: -1;
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  animation: glowing-button-85 20s linear infinite;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+@keyframes glowing-button-85 {
+  0% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 400% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.button-85:after {
+  z-index: -1;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #222;
+  left: 0;
+  top: 0;
+  border-radius: 10px;
+}
+        footer {
+            background-color: #0a0b09;
+            
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        
+        @media (max-width: 600px) {
+            .navigation ul {
+                flex-direction: column;
+            }
+            .navigation li {
+                margin: 0;
+            }
+            .navigation a {
+                text-align: center;
+            }
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<header>
+    <h1 class="animated-text">Hollywood Movies</h1>
+</header>
+<body>
+<div class="navigation">
+    <ul>
+        <li><a href="proloader.html">Action</a></li>
+        <li><a href="Horror.html">Horror</a></li>
+    </ul>
+</div>
+<div class="container">
+    <div class="card">
+        <img src="IMAGE/DEADPOOL 3.jpeg">
+        <h2>DEADPOOL WOLVERINE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1g2XgGIeGDD8kcmiRfMxzgg "class="button-85">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/IMAGNIARY.jpeg">
+        <h2>IMAGNIARY</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1maSJrZ664eIg11JdsiJ_zg"class="button-85">Download 1080p (1.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/WROST X EVER.jpeg">
+        <h2>WORST EX EVER</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Yj-seQtRTK2p1DKwedwKdQ"class="button-85">Download 1080p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/the avenegres.jpeg">
+        <h2>The Avengers<br> (2012)</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1cLppVB9c1tEz4CvogMeS1w"class="button-85">Download Now</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ageof altron.jpeg">
+        <h2>The Avengers Age of Ultron (2015)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1xtz3Hs2SZYbwP1DkSOsr1A"class="button-85">Download Now</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/infinitywar.jpeg">
+        <h2>The Avengers Infinity war (2018)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1U7ergu-hzMnlNj_k2bwvZQ"class="button-85">Download Now</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/endgame.jpeg">
+        <h2>The Avengers Endgame (2019)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1AThooWMMIHyKu73IND65TQ"class="button-85">Download Now</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/nowayhome.jpeg">
+        <h2>Spider Man: No Way Home (2021)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1_nbSJnxJBR3hKKOnOveP5Q"class="button-85">Download Now</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/multiware.jpeg">
+        <h2>Dr.Strange mlutiverse of Madness (2022)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1_nbSJnxJBR3hKKOnOveP5Q"class="button-85">Download Now</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TAROT.jpeg">
+        <h2>TAROT</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1W9Y_Fb9Xr2vTkQRKuoNKNw"class="button-85">Download 1080p (1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MAZE RUNNER.jpeg">
+        <h2>THE MAZE RUNNER</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1OVE-IEGviDdxV2BcAdj4Dw "class="button-85">Download 720p ( 1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GUARDIAN GALAXY.jpeg">
+        <h2>GUARDIANS OF THE GALAXY</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1uQXBWPWyoEzZik8W7ygEug"class="button-85">Download 1080p (3.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SECRET INVASION HD.jpeg">
+        <h2>SECRET INVASION</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1b6FJpyznxb_tew-UoLSCmw "class="button-85">Download 1080p (3.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/OPENNHIMER.jpeg">
+        <h2>OPPENHEIMER</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1wN5jaXbYGxP3Cc9fHvqTnw"class="button-85">Download 1080p (3.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MY FAULT.jpeg">
+        <h2>MY FAULT</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/19OoFoufMWA6zLBc_Q_Qvcg"class="button-85">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HOUSE OF  DRAGON.jpeg">
+        <h2>HOUSE OF THE DRAGON SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1hCTbEaZ1DcCeuoWGO1hK_Q"class="button-85">Download 1080p (3 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE BOYS S4.jpeg">
+        <h2>THE BOYS SEASON 4</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/14gpFSw3UadrhLE73_cpCCQ "class="button-85">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KINGDOM OF THE PLANET.jpeg">
+        <h2>KINGDOM OF THE PLANET OF THE APES</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1TIlPxr6rH93nW2RY5_yQvg "class="button-85">Download 720p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ATLAS.jpeg">
+        <h2>ATLAS</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1XgED075p9NYLPGXVDoNP4A"class="button-85">Download 720p (1.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BIONIC.jpeg">
+        <h2>BIONIC</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1gOo7uKJ9NDtPeYioWVe4FA "class="button-85">Download 1080p (3.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/JURASIC WORLD.jpeg">
+        <h2>JURASSIC WORLD CHAOS THEORY</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1zCOIxc37S5ANyBk4sNhT_w"class="button-85">Download 1080p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ST 1.jpeg">
+        <h2>STRANGER THINGS SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1pZhIoOIaj0A2HrZpAWB9qA "class="button-85">Download 720p (850MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ST 2.jpeg">
+        <h2>STRANGER THINGS SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1StzaX-GTRQ7s1YT5vArtXg "class="button-85">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ST 3.jpeg">
+        <h2>STRANGER THINGS SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1TY8V_1PYZSW1KNorY3cycg"class="button-85">Download 720p (950MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ST 4.jpeg">
+        <h2>STRANGER THINGS SEASON 4</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1iYrlA4xBzIi9G-gLkDAvAQ "class="button-85">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DUMBER TO.jpeg">
+        <h2>DUMB AND DUMBER TO</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1_2DDBbX38ozHCuc620q_NA"class="button-85">Download 1080p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ANGALE FALLEN.jpeg">
+        <h2>ANLGLE FALLEN</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1FrshVedFW0HDfxsj_v4DKA"class="button-85">Download 1080p (1.7GB)</a>
+        </p> 
+    </div>
+    <div class="card">
+        <img src="IMAGE/BREATHLESS.jpeg">
+        <h2>BREATHLESS SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1XvyE2fIAMutNJ6-niy4K4A"class="button-85">Download 1080p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CADETS.jpeg">
+        <h2>CADETS</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1NH_QNurWK1DMP5seHlD-0g"class="button-85">Download 720p (800MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DEADPOOL.jpeg">
+        <h2>DEADPOOL 2016</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1FCIHuPtnqgC7HVhPXk8Gmw"class="button-85">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DEADPOOL 2.jpeg">
+        <h2>DEADPOOL 2 (2018)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1_yhpqyp8nT1_nkdaEqhPYA"class="button-85">Download 1080p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE KILLER.jpeg">
+        <h2>THE KILLER</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/12Q7qTvZeEbdPcPH8th2M0Q"class="button-85">Download 1080p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="button-85">Download 1080p</a>
+        </p>
+    </div>
+
+    </body>
+    </html>

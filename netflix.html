@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NETFLIX</title>
+    <link rel="stylesheet"href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            background-image: url('https://images.ctfassets.net/4cd45et68cgf/637ArQo6YNsJf48Xw3zUAg/d030f9065a0fe54de777eaa600cf3fcb/N-Games_March_936x622.png');
+        }
+        header {
+            background-color:black;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            background-image: url('https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.facebook.com%2Fnetflix%2F%3Flocale%3Den_GB&psig=AOvVaw1oLR1dXzCWX96YXDLDxi5C&ust=1722808766354000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCJC3h-zo2YcDFQAAAAAdAAAAABAO');
+        }
+        header h1 {
+                color: rgb(216, 16, 16);
+            }
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .search-bar input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            justify-content: center;
+        }
+        .search-bar button {
+            padding: 10px;
+            font-size: 16px;
+            background-color: rgb(216, 16, 16);
+            color: rgb(250, 253, 254);
+            border: none;
+            border-radius: 4px;
+            margin-left: 10px;
+            cursor: pointer;
+            justify-content: center;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            margin: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 10px red;
+            transition: 0.3s;
+            width: 380px;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px red;
+        }
+        .card img {
+            width: 100%;
+        }
+        .btn-3d {
+  padding: 0.6em 2em;
+  border: none;
+  outline: none;
+  color: rgb(255, 255, 255);
+  background: #111;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-3d:before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff7300,
+    #fffb00,
+    #48ff00,
+    #00ffd5,
+    #002bff,
+    #7a00ff,
+    #ff00c8,
+    #ff0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 400%;
+  z-index: -1;
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  animation: glowing-btn-3d 20s linear infinite;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+@keyframes glowing-btn-3d {
+  0% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 400% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.btn-3d:after {
+  z-index: -1;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #222;
+  left: 0;
+  top: 0;
+  border-radius: 10px;
+}
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+      
+        @media (max-width: 600px) {
+           .body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            background-image: url('https://images.ctfassets.net/4cd45et68cgf/637ArQo6YNsJf48Xw3zUAg/d030f9065a0fe54de777eaa600cf3fcb/N-Games_March_936x622.png');
+        }
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>NETFLIX</h1>
+</header>
+<div class="search-bar">
+    <input type="text" placeholder="Search movies..." id="searchBar">
+    <button onclick="searchMovies()">Search</button>
+</div>
+<div class="container">
+    <div class="card">
+        <img src="IMAGE/MONSTERS.jpeg">
+        <h2>MONSTERS SEASON 1</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1ot3Ux4AgNENEI4FaXAzO0w"class="btn-3d">Download 1080p (1.8GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SECTOR 36.jpeg">
+        <h2>SECTOR 36</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1qQIsWWWBH41UE6gNZ0rE_Q"class="btn-3d">Download 1080p (1.1GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LATE NIGHT DEVIL.jpeg">
+        <h2>LATE NIGHT DEVIL </h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1IHHYmBfZUSBcd64zn9TCsw"class="btn-3d">Download 1080p (1.7GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BOXER NETFLIX.jpeg">
+        <h2>BOXER</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1ECPxj2EwH6JNANiIlw1XFQ"class="btn-3d">Download 1080p (2.1GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/UGLIES.jpeg">
+        <h2>UGLIES</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1I85Jrhd9V7DpEMFKfPRZGg"class="btn-3d">Download 1080p (1.9GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE BUCKING MURDOR.jpeg">
+        <h2>THE BUCKINGHAM MURDERS</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/11_rgqcQdDQ4wKxV2gpUGQQ"class="btn-3d">Download 1080p (1.7GB)</a>
+        </P>
+    </div>
+<div class="card">
+    <img src="IMAGE/JADUGAR.jpeg">
+    <h2>JAADUGAR</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/11WtRwTFqVRY_evpp0hK-Rw"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KILLER SOUP.jpeg">
+    <h2>KILLER SOUP</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/13Un4z8f2sNc3aUA7sNe4jQ"class="btn-3d">Download 1080p (3.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BERLIN.jpeg">
+    <h2>BERLIN</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1OzHNXsaDVPwBt3bzkr8AcA"class="btn-3d">Download 1080p (3.34GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/IC814.jpeg">
+    <h2>IC 814</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1qhNWLSiCcApEucTnsdwQDw"class="btn-3d">Download 1080p (2.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KOTA FAC S2.jpeg">
+    <h2>KOTA FACTORY SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1PAr2MxnIcujAm1dTFWXIow"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KOTA FAC S1.jpeg">
+    <h2>KOTA FACTORY SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1KNqwbYlJcXucfgJCD7iVgg"class="btn-3d">Download 720p (1.12GB)</a>
+    </p>
+</div>
+ <div class="card">
+    <img src="IMAGE/SWEET TO S1.jpeg">
+    <h2>SWEET TOOTH S1</h>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/10bJBzVqspNQ4pLjKNmuVxw"class="btn-3d">Download 720p (2.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TRIGGER WARNINIG.jpeg">
+    <h2>TRIGGER WARNINIG</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1nRn25pwt3SH7rb65mlrQwA"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MAHARAJ NETFLIX.jpeg">
+    <h2>MAHARAJ</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1dr1Pt7YwJ015L0Kur0VPHg"class="btn-3d">Download 1080p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SUPACELL.jpeg">
+    <h2>SUPACELL</h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/1ooCZA9-wGhSEmn3AW7QIGQ"class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SWEET HOME.jpeg">
+    <h2>SWEET HOME SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/1zye_tKt7eHVzE9h9D1PkXg"class="btn-3d">Download 720p (2.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DECOMBRON.jpeg">
+    <h2>DECAMERON SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Bp4zpZDBMPUicRFwlVG6Ug"class="btn-3d">Download 720p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KALA PANI.jpeg">
+    <h2>KAALA PAANI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1jfQBKopWkbClE7duBXkIOQ"class="btn-3d">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOUSE OF SECRET.jpeg">
+    <h2>HOUSE OF SECRETS</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/THE HUNTING NETFLIX.jpeg">
+    <h2>THE HAUNTING OF HILL HOUSE.</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Gm1EhM-yTb5T8sZStiOTqg"class="btn-3d">Download 720p (2 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BETAAL.jpeg">
+    <h2>BETAAL</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1noaR4Vw_JD4P9YxC52tVrA"class="btn-3d">Download 720p (780MB)</a>
+    </p>
+</div>
+  <div class="card">
+    <img src="IMAGE/SWEET HOME.jpeg">
+    <h2>SWEET HOME SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1TWw1rheT4qc0cNI4YO_bcw"class="btn-3d">Download 720p (1.44GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHE S1.jpeg">
+    <h2>SHE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/18Wbgiyyn72qmfGPlZLxnTQ"class="btn-3d">Download 720p (2.88GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KOTA FAC S3.jpeg">
+    <h2>KOTA FACTORY SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1j33Wh1dWJneQdsWArYARVA"class="btn-3d">Download 1080p (3.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SUTAIBEL BOY.jpeg">
+    <h2>A SUITABLE BOY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1H2SrJ8C0z2oZEH_QmHL8Tw"class="btn-3d">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KOHRA.jpeg">
+    <h2>KOHRRA</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1WKIjEQBJ4VQkBmOlPefVWQ"class="btn-3d">Download 720p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MARIAANE.jpeg">
+    <h2>MARIANNE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1v4tpJVIWMZ5cwqxOqhSxHQ"class="btn-3d">Download 720p (2.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ROY.jpeg">
+    <h2>RAY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1wM2NADt4Xp4dNchtug1lig"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SWEET  TO S2.jpeg">
+    <h2>SWEET TOOTH SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1irmLT0ElUoPNecvlijF1ng"class="btn-3d">Download 720p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DARK.jpeg">
+    <h2>DARK  </h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1oNbgMKKd56nNzz-2CB8ArA"class="btn-3d">Download 720p (2.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SWEET HOME.jpeg">
+    <h2>SWEET HOME SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1AhxyuQ_yz8mRpFSIxiViFg"class="btn-3d">Download 720p (1.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/VIKING 1.jpeg">
+    <h2>VIKINGS VALHALLA </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1JDyBs32PinJkVKICFHsYAQ"class="btn-3d">Download 720p (2.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PART OF YOU.jpeg">
+    <h2>A PART FOR YOU</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/12p93bXJqT24GyFkvq5a46A"class="btn-3d">Download 1080p (3.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HAUNTED.jpeg">
+    <h2>HAUNTED</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TOOT PARI.jpeg">
+    <h2>TOOTH PARI</h2>
+    <p class="bold-text">
+        <a href="https://1024tera.com/s/1MicU71udbb-qWkk4fvIzmQ"class="btn-3d">Download 720p (650MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RANA NAIDU.jpeg">
+    <h2>RANA NAIDU</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/16YjkAsfaKqkbezRKH1hxLw"class="btn-3d">Download 720p (4.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MIDNIGHT CLUB.jpeg">
+    <h2>THE MIDNIGHT CLUB</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1_Y3nrflI_abE93J9pi3cvg"class="btn-3d">Download 720p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SWEET TO S3.jpeg">
+    <h2>SWEET TOOTH SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1ZpEySPtL0oFKaiAWI56QWQ"class="btn-3d">Download 720p (3.4GB)</a>
+    </p>
+</div>
+  <div class="card">
+    <img src="IMAGE/DARK 2.jpeg">
+    <h2>DARK SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1k8QF-nFOU0K7ash3FQDDIg"class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAILWAY MAN.jpeg">
+    <h2>THE RAILWAY MAN</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1JlJRIYvURVVqU_sTBRnqkw"class="btn-3d">Download 1080p (2 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FAME GAME.jpeg">
+    <h2>THE FAME GAME</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1r9EUpbiwhnaRlT05LIjZ4g"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MONEY HI S1.jpeg">
+    <h2>MONEY HEIST SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1YbH9z_qTPp4NKSv2xjRgCw"class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHE S2.jpeg">
+    <h2>SHE SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/11bMssSrZRMR3Nwk52KO80g"class="btn-3d">Download 1080p (10.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/1889 NETFLIX.jpeg">
+    <h2>1899</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DARK 3.jpeg">
+    <h2>DARK SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1_cX5ZBP2ERGy72rKezKZjQ"class="btn-3d">Download 720p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/VIKING 2.jpeg">
+    <h2>VIKING VALHALLA  S2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/11Ac3YF7kTg0jD9BF78Zu2w"class="btn-3d">Download 1080p (2.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/VIKING 3.jpeg">
+    <h2>VIKING VALHALLA  S3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1etq-ReFs0u_1Q047dexKYA"class="btn-3d">Download 720p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MONEY HI S2.jpeg">
+    <h2>MONEY HEIST SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1eMHbUaU-0UzRQbkJyOCH6g"class="btn-3d">Download 720p (1.4GB)</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MONEY HI S3.jpeg">
+    <h2>MONEY HEIST SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/17WyoheyOkP8WORMaoIOnSA"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SECRET GAME.jpeg">
+    <h2>SACRED GAMES S1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1BiOSvaGfZ1V8a7gMQJumRg"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TYPEWRITER.jpeg">
+    <h2>TYPEWRITER</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BOARD OF BLODD.jpeg">
+    <h2>BARD OF BLOOD</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/14TeUVswP1WmhwPpEmwC9cg"class="btn-3d">Download 720p (3.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SCOOP.jpeg">
+    <h2>SCOOP SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1ZN4RgVACiPOud4Mi_C732g"class="btn-3d">Download 720p (3.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MONEY HI S4.jpeg">
+    <h2>MONEY HEIST SEASON 4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/12ssHObVoHvqW-9PQy09gSQ"class="btn-3d">Download 720p (1.6GB)</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SEX LIFE.jpeg">
+    <h2>SEX LIFE</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/STRANGER THING.jpeg">
+    <h2>STRANGER THINGS </h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/OZARK.jpeg">
+    <h2>OZARK</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/WALKING DAY.jpeg">
+    <h2>THE WALKING DEAD</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ARCENE.jpeg">
+    <h2>ARCANE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1gakRW_Lyjq7YVPAtTtTqvA"class="btn-3d">Download 720p (6.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AVTAAR THE LAST.jpeg">
+    <h2>AVATAR THE LAST</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1aMS5tY-Nn0TlQU59PmdKFg"class="btn-3d">Download 720p (3.8GB)</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HILDA.jpeg">
+    <h2>HILDA</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SENSE 8.jpeg">
+    <h2>SENSE 8 SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1jWPzcfW56gvTvpJdMJEW-w"class="btn-3d">Download 720p (3.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIG MOUTH.jpeg">
+    <h2>BIG MOUTH </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/10ebukGDSIfYnm01dtKDAuw"class="btn-3d">Download 720p (1 GB)</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MONEY HI S5.jpeg">
+    <h2>MONEY HEIST SEASON 5</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/11gEPg7QQc5NxsictN2SU6Q"class="btn-3d">Download 720p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LUST STORIES 2.jpeg">
+    <h2>LUST STORIES 2</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1dGMBlC3vW5UvQY7vATgcgg"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SACRED GAME 2.jpeg">
+    <h2>SACRED GAMES 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/10LV2GO4bjgpyAILebm7nvA"class="btn-3d">Download 720p (1.6GB)</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SENSE 2.jpeg">
+    <h2>SENSE 8 SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1W6XYT6Me9uNv-cEzUX1kGw"class="btn-3d">Download 720p (3.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIG MOUTH 2.jpeg">
+    <h2>BIG MOUTH SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1LyHwMLbLjCLiAfPteGobcw"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ST 1.jpeg">
+    <h2>STRANGER THINGS SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1pZhIoOIaj0A2HrZpAWB9qA "class="btn-3d">Download 720p (850MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ST 2.jpeg">
+    <h2>STRANGER THINGS SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1StzaX-GTRQ7s1YT5vArtXg "class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ST 3.jpeg">
+    <h2>STRANGER THINGS SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1TY8V_1PYZSW1KNorY3cycg"class="btn-3d">Download 720p (950MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ST 4.jpeg">
+    <h2>STRANGER THINGS SEASON 4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1iYrlA4xBzIi9G-gLkDAvAQ "class="btn-3d">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIG MOUTH 2.jpeg">
+    <h2>BIG MOUTH SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1CKSFyamzJzgJl3zPCrUnog"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIG MOUTH 2.jpeg">
+    <h2>BIG MOUTH SEASON 4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1yjdK9KzHmdCYaFnGtiFl4Q"class="btn-3d">Download 720p (1.1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIG MOUTH 2.jpeg">
+    <h2>BIG MOUTH SEASON 5</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1az94kGNq5G-R7eCJ0ZlTFw"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIG MOUTH 2.jpeg">
+    <h2>BIG MOUTH SEASON 6</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1NgHvSTGbTqWsH0vtSFVnRA"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<script>document.getElementById('searchBar').addEventListener('input', function() {
+    var input = this.value.toLowerCase();
+    var cards = document.getElementsByClassName('card');
+    for (var i = 0; i < cards.length; i++) {
+        var card = cards[i];
+        var title = card.getElementsByTagName('h2')[0].innerText.toLowerCase();
+        // Sirf title ko check karna
+        if (title.indexOf(input) > -1 || input === '') {
+            card.style.display = '';
+        } else {
+            card.style.display = 'none';
+        }
+    }
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>

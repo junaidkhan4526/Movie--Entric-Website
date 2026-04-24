@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Amzon prime</title>
+    <link rel="stylesheet"href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            background-image: url('IMAGE/amazon.jpeg');
+        }
+        header {
+            background-color:black;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            background-image: url('https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.facebook.com%2Fnetflix%2F%3Flocale%3Den_GB&psig=AOvVaw1oLR1dXzCWX96YXDLDxi5C&ust=1722808766354000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCJC3h-zo2YcDFQAAAAAdAAAAABAO');
+        }
+        header h1 {
+                color: rgb(18, 124, 200);
+            }
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .search-bar input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            justify-content: center;
+        }
+        .search-bar button {
+            padding: 10px;
+            font-size: 16px;
+            background-color: rgb(31, 172, 187);
+            color: rgb(250, 253, 254);
+            border: none;
+            border-radius: 4px;
+            margin-left: 10px;
+            cursor: pointer;
+            justify-content: center;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            margin: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 10px rgb(18, 124, 200);
+            transition: 0.3s;
+            width: 380px;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px rgb(18, 124, 200);
+        }
+        .card img {
+            width: 100%;
+        }
+        .btn-3d {
+  padding: 0.6em 2em;
+  border: none;
+  outline: none;
+  color: rgb(255, 255, 255);
+  background: #111;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-3d:before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff7300,
+    #fffb00,
+    #48ff00,
+    #00ffd5,
+    #002bff,
+    #7a00ff,
+    #ff00c8,
+    #ff0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 400%;
+  z-index: -1;
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  animation: glowing-button-85 20s linear infinite;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+@keyframes glowing-btn-3d {
+  0% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 400% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.btn-3d:after {
+  z-index: -1;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background:#222;
+  left: 0;
+  top: 0;
+  border-radius: 10px;
+}
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+      
+        @media (max-width: 600px) {
+          
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Amazon Prime</h1>
+</header>
+<div class="search-bar">
+    <input type="text" placeholder="Search movies..." id="searchBar">
+    <button onclick="searchMovies()">Search</button>
+</div>
+<div class="container">
+<div class="card">
+    <img src="IMAGE/FARZI.jpeg">
+    <h2>FARZI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1EtMhe-uc2vACkYvbhowGqg"class="btn-3d">Download 1080p (3.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FAMILY MAN.jpeg">
+    <h2>THE FAMILY MAN S1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Igb6e6tJgvB9jU8HOYUJ1g"class="btn-3d">Download 720p (1.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PANCHAYAT 3.jpeg">
+    <h2>PANCHAYAT SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://drive.google.com/file/d/1Q1P15JxGVwmiAC8_RMHev83QbQvT5OCS/view?usp=drivesdk"class="btn-3d">Download 720p (2.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PATAAL LOK.jpeg">
+    <h2>PAATAL LOK </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Hb_oR_xki098YQmu0GAIjg"class="btn-3d">Download 720p (4.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MIRZAPUR S3.jpeg">
+    <h2>MIRZAPUR SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://drive.google.com/drive/folders/1UY4MK6-bgrg_zgdM5HHbPYQA0ikYzEo3"class="btn-3d">Download 1080p (5.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FLAMES4.jpeg">
+    <h2>FLAMES SEASON 4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1kYRFfSTcxI9Zsc0z4cGN8A"class="btn-3d">Download 720p (800MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FAMILY MAN2.jpeg">
+    <h2>THE FAMILY MAN S2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1gamzcP1l9Xmy_On6DiZuFg"class="btn-3d">Download 1080p (3.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PNACHAYAT 1.jpeg">
+    <h2>PANCHAYAT SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1T-FwbkLfR3sRrotaI4GmaA"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+ <div class="card">
+    <img src="IMAGE/BREATH.jpeg">
+    <h2>BREATH</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOSTEL DAZE 1.jpeg">
+    <h2>HOSTEL DAZE SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1J5F0_6rhzsVOMHyHUvFVDg"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PNACHAYAT 2.jpeg">
+    <h2>PANCHAYAT SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1XmmJ3VyyJ1pkY6Y31cOuFg"class="btn-3d">Download 720p (1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MADE IN HAIVAN.jpeg">
+    <h2>MADE IN HAIVAN</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1iIYNjVLA3uBhBlczPDzDPg"class="btn-3d">Download 720p (1.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INSIDE EDGE.jpeg">
+    <h2>INSIDE EDGE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1um8Vfc2bvxw9AA9jouKvzA"class="btn-3d">Download 720p (4.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FLAMES1.jpeg">
+    <h2>FLAMES SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1CPjA7443dyQoq9SM8k3Bzg"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FLAMES2.jpeg">
+    <h2>FLAMES SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1M9vRXv1HiC3yjis1xExfEQ"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MIRZAPUR S1.jpeg">
+    <h2>MIRZAPUR SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1g3UzV2EDnh2bnwv68l9n9A"class="btn-3d">Download 1080p (3.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MIRZAPUR S2.jpeg">
+    <h2>MIRZAPUR SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1tDCBU54hrQkkQhMUs3uBzg"class="btn-3d">Download 1080p (3.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHARMA JI KI.jpeg">
+    <h2>SHARMA JI KI BETI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1nk4E6SqHrDmjnqm6DxIZ1A"class="btn-3d">Download 720p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/VELLA RAJA.jpeg">
+    <h2>VELLA RAJA</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FROGTEN ARMY.jpeg">
+    <h2>THE FRGOTTEN ARMY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1lR9CK1SMWC16C32JLF3a8Q"class="btn-3d">Download 720p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CRASH CROUSE.jpeg">
+    <h2>CRASH COURSE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1ofeDdMIJkm9WbyiB8cJQpw"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+ <div class="card">
+    <img src="IMAGE/HOSTEL DAZE 2.jpeg">
+    <h2>HOSTEL DAZE SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1k8-IXh_MSvFWwCOl6el-MQ"class="btn-3d">Download 480p (500MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOSTEL DAZE 3.jpeg">
+    <h2>HOSTEL DAZE SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1TV5WYoevx5Qwo6fze6nZfA"class="btn-3d">Download 720p (850MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INSIDE EDGE 2.jpeg">
+    <h2>INSIDE EDGE SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1um8Vfc2bvxw9AA9jouKvzA"class="btn-3d">Download 1080p (4.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GANGSTAR.jpeg">
+    <h2>GANGSTAR</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1HZhATBLnVOB8M52cs-9VgQ"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INSIDE EDGE 3.jpeg">
+    <h2>INSIDE EDGE SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1SbGW-LxAHtMzVUW_6llwhg"class="btn-3d">Download 1080p (6.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INSIDE EDGE.jpeg">
+    <h2>INSIDE EDGE SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1um8Vfc2bvxw9AA9jouKvzA"class="btn-3d">Download 1080p (4.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BREATH INTO THE SHADOW.jpeg">
+    <h2>BREATH INTO THE SHADOW SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Unq9iRqj3X3liGoxYk9hgg"class="btn-3d">Download 720p (1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHIATAN HAVELI.jpeg">
+    <h2>SHAITAAN HAVELI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Oyq44-FPXktGItnIGidUKg"class="btn-3d">Download 1080p (2.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MADE IN HAIVAN.jpeg">
+    <h2>MADE IN HEAVEN S1</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1iIYNjVLA3uBhBlczPDzDPg"class="btn-3d">Download 720p (1.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MADE IN HAIVAN.jpeg">
+    <h2>MADE IN HEAVEN S2</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/15f-gZi3_Oru_I-yP4s-6jA"class="btn-3d">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LAKHO MAI EK.jpeg">
+    <h2>LAAKHON MAI EK    </h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PUSHPAWALI.jpeg">
+    <h2>PUSHPAVALLI</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RASBHARI.jpeg">
+    <h2>RASBHARI</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1Eaqq5pKzU37fLSawljVhtA"class="btn-3d">Download 1080p (3.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MUKHCHITRAM.jpeg">
+    <h2>MUKHACHITRAM</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1KqXPt-FjWdbzcMIEjMLPyw"class="btn-3d">Download 1080p (2.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/THE ENNA BOSS.jpeg">
+    <h2>TIME ENNA BOSS</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TANDAV.jpeg">
+    <h2>TANDAV</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1gJnKYAhlqgjEhP0QAzWvsw"class="btn-3d">Download 1080p (2 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MIND OF MALHOTRAS.jpeg">
+    <h2>MIND OF MALHOTRAS</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MRS SMITH.jpeg">
+    <h2>MR AND MRS SMITH</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1CI8mPqT4rmZl8P4L09kfDA"class="btn-3d">Download 720p (2.3GB) </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FLEABAG.jpeg">
+    <h2>FLEABAG</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1_FCUSMm19HfBOlF0Uf6orA"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FLEABAG.jpeg">
+    <h2>FLEABAG SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1V7hqt7hBEFPgRb6s7CjjZQ"class="btn-3d">Download 720p (1.2GB) </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FALLOUT.jpeg">
+    <h2>FALLOUT</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1vn63HARh72k_XULWsOJ9zg"class="btn-3d">Download 720p (3.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/REACHER.jpeg">
+    <h2>REACHER SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1FtBkAM7JzD_BRmn4IhtzGA"class="btn-3d">Download 1080p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/REACHER.jpeg">
+    <h2>REACHER SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1qDhWaRuCVLa9ud2QV5deHw"class="btn-3d">Download 1080p (2 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BREATH INTO THE SHADOW.jpeg">
+    <h2>BREATHE INTO THE SHADOW S2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/10_9WThuNFkkLkonpjZ1IGg"class="btn-3d">Download 720p (1.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOSTEL DAZE.jpeg">
+    <h2>HOSTEL DAZE SEASON 4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1nmEt6jvIFLNKsqFH8IiCBA"class="btn-3d">Download 720p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INDIAN POLICE.jpeg">
+    <h2>INDIAN POLICE FORCE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1URcYlu7vS9ylPLkPgNHzOg"class="btn-3d">Download 1080p (4.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INVINCIBLE.jpeg">
+    <h2>INVINCIBLE</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/UNDONE.jpeg">
+    <h2>UNDONE</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/JURY DUTY.jpeg">
+    <h2>JURY DUTY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1d6fzeKMvoLVG5LcfOvLeew"class="btn-3d">Download 720p (1.9GB)</a>
+    </p>
+</div> 
+<div class="card">
+    <img src="IMAGE/HOME COMING.jpeg">
+    <h2>HOMECOMING</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LOADING.jpeg">
+    <h2></h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download 1080p</a>
+    </p>
+</div>
+    <div class="card">
+        <img src="IMAGE/LOADING.jpeg">
+        <h2></h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Download 1080p</a>
+        </p>
+        </div>
+        <div class="card">
+            <img src="IMAGE/LOADING.jpeg">
+            <h2></h2>
+            <p class="bold-text">
+                <a href=""class="btn-3d">Download 1080p</a>
+            </p>
+        </div>
+        <div class="card">
+            <img src="IMAGE/LOADING.jpeg">
+            <h2></h2>
+            <p class="bold-text">
+                <a href=""class="btn-3d">Download 1080p</a>
+            </p>
+        </div>
+        <div class="card">
+            <img src="IMAGE/LOADING.jpeg">
+            <h2></h2>
+            <p class="bold-text">
+                <a href=""class="btn-3d">Download 1080p</a>
+            </p>
+        </div>
+        <div class="card">
+            <img src="IMAGE/LOADING.jpeg">
+            <h2></h2>
+            <p class="bold-text">
+                <a href=""class="btn-3d">Download 1080p</a>
+            </p>
+        </div>
+        <div class="card">
+            <img src="IMAGE/LOADING.jpeg">
+            <h2></h2>
+            <p class="bold-text">
+                <a href=""class="btn-3d">Download 1080p</a>
+            </p>
+            </div>
+            <div class="card">
+                <img src="IMAGE/LOADING.jpeg">
+                <h2></h2>
+                <p class="bold-text">
+                    <a href=""class="btn-3d">Download 1080p</a>
+                </p>
+            </div>
+            <div class="card">
+                <img src="IMAGE/LOADING.jpeg">
+                <h2></h2>
+                <p class="bold-text">
+                    <a href=""class="btn-3d">Download 1080p</a>
+                </p>
+            </div>
+            <div class="card">
+                <img src="IMAGE/LOADING.jpeg">
+                <h2></h2>
+                <p class="bold-text">
+                    <a href=""class="btn-3d">Download 1080p</a>
+                </p>
+            </div>
+            <div class="card">
+                <img src="IMAGE/LOADING.jpeg">
+                <h2></h2>
+                <p class="bold-text">
+                    <a href=""class="btn-3d">Download 1080p</a>
+                </p>
+            </div>
+<script>document.getElementById('searchBar').addEventListener('input', function() {
+    var input = this.value.toLowerCase();
+    var cards = document.getElementsByClassName('card');
+    for (var i = 0; i < cards.length; i++) {
+        var card = cards[i];
+        var title = card.getElementsByTagName('h2')[0].innerText.toLowerCase();
+        // Sirf title ko check karna
+        if (title.indexOf(input) > -1 || input === '') {
+            card.style.display = '';
+        } else {
+            card.style.display = 'none';
+        }
+    }
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>

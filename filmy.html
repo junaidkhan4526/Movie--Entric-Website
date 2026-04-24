@@ -1,0 +1,4140 @@
+  <!DOCTYPE html>
+<html>
+<head>
+    <title>filmyvibes</title>
+    <link rel="stylesheet"href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+        }
+        header {
+            display: flex;
+            flex-direction: column;
+            background-color:black;
+            color: white;
+            align-items: center;
+            text-align: center;
+            padding: 25px 0;
+        }
+        .animated-text {
+  font-size: 4rem;
+  font-weight: bold;
+  color: transparent;
+  text-transform: none;
+  position: relative;
+  display: inline-block;
+  -webkit-text-stroke: 2px #00FF00; /* Green outline */
+  animation: neon-border 0.5s linear infinite;
+}
+
+@keyframes neon-border {
+  0% {
+    -webkit-text-stroke-color: #00FF00;
+  }
+  33% {
+    -webkit-text-stroke-color: #00FFFF;
+  }
+  66% {
+    -webkit-text-stroke-color: #FFFF00;
+  }
+  100% {
+    -webkit-text-stroke-color: #00FF00;
+  }
+}
+.search-bar {
+            display: flex;
+            justify-content: center;
+            margin: 10px    ;
+        }
+        .search-bar input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            justify-content: center;
+        }
+        .search-bar button {
+            padding: 10px;
+            font-size: 16px;
+            background-color: rgb(91, 100, 101);
+            color: rgb(250, 253, 254);
+            border: none;
+            border-radius: 4px;
+            margin-left: 10px;
+            cursor: pointer;
+            justify-content: center;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            margin: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 10px red;
+            transition: 0.3s;
+            width: 380px;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px red;
+        }
+        .card img {
+            width: 100%;
+        }
+        .btn-3d {
+  padding: 0.6em 2em;
+  border: none;
+  outline: none;
+  color: rgb(255, 255, 255);
+  background: #111;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-3d:before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff7300,
+    #fffb00,
+    #48ff00,
+    #00ffd5,
+    #002bff,
+    #7a00ff,
+    #ff00c8,
+    #ff0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 400%;
+  z-index: -1;
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  animation: glowing-button-85 20s linear infinite;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+@keyframes glowing-btn-3d {
+  0% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 400% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.btn-3d:after {
+  z-index: -1;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #222;
+  left: 0;
+  top: 0;
+  border-radius: 10px;
+}
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding: 0.01px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+      
+        @media (max-width: 600px) {
+          
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1 class="animated-text">FilmyVibes</h1><br>
+    <div class="search-bar">
+        <input type="text" placeholder="Search movies..." id="searchBar">
+        <button onclick="searchMovies()">Search</button>
+    </div>
+</header>
+<div class="container">
+    <div class="card">
+        <img src="IMAGE/THANGALAAN.jpeg">
+        <h2>THANGALAAN</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1n24IfZwtAef-PYcCxGVWBQ"class="btn-3d">Download 1080p (1.8GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THALAVAAN.jpeg">
+        <h2>THALAVAN</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1deFfaKXbENZEOe-q91F-Vw"class="btn-3d">Download 1080p (2.7GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SECTOR 36.jpeg">
+        <h2>SECTOR 36</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1qQIsWWWBH41UE6gNZ0rE_Q"class="btn-3d">Download 1080p (1.1GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAAYAN.jpeg">
+        <h2>RAAYAN (2024)</h2>
+        <P class="bold-text"> 
+            <a href="https://teraboxlink.com/s/1Ve7Y3566J5I_ofZSP4nf8A"class="btn-3d">Download 1080p(2.7GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LATE NIGHT DEVIL.jpeg">
+        <h2>LATE NIGHT DEVIL </h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1IHHYmBfZUSBcd64zn9TCsw"class="btn-3d">Download 1080p (1.7GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BOXER NETFLIX.jpeg">
+        <h2>BOXER</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1ECPxj2EwH6JNANiIlw1XFQ"class="btn-3d">Download 1080p (2.1GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/UGLIES.jpeg">
+        <h2>UGLIES</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1I85Jrhd9V7DpEMFKfPRZGg"class="btn-3d">Download 1080p (1.9GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PUSHPA.jpeg">
+        <h2>PUSHPA (2021)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Ea6805ssZVJ4isPLRHFC-g"class="btn-3d">Download 720p(978MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/WAR.jpeg">
+        <h2>WAR (2019)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1lKV-pgvNT4lbe8qLAW7Tvw"class="btn-3d">Download 720p(900MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BERLIN ZEE.jpeg">
+        <h2>BERLIN</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1mHRVm1FviC5u1g4VFAHDEg"class="btn-3d">Download 1080p (1.5GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TUMBBAD.jpeg">
+        <h2>TUMBBAD</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1B3BsNlDrkvUi1XZGhTbcEQ"class="btn-3d">Download 1080p(2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ARM.jpeg">
+        <h2>ARM</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qE8SRlSwXM_5hpvXAkaTJg"class="btn-3d">Download 1080p(2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/YUDHRA RED.jpeg">
+        <h2>YOUDHRA</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1_H80iFliBdKmv2qpoeCE5A"class="btn-3d">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GOWLI.jpeg">
+        <h2>GOWLI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1uQ7lYZZIv6EDo3_AB5Hi5g"class="btn-3d">Download 1080p (2.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MONSTERS.jpeg">
+        <h2>MONSTERS SEASON 1</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1ot3Ux4AgNENEI4FaXAzO0w"class="btn-3d">Download 1080p (1.8GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ISHQ IN AIR.jpeg">
+        <h2>ISHQ IN THE AIR</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1vGxzYGMTCos2UPH5pEYj0w"class="btn-3d">Download 720p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE MYNISTRY.jpeg">
+        <h2>THE MYSTERY OF MOKSHA ISLAND</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/175At-BoNCewF1gM7SiNzGg"class="btn-3d">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE BUCKING MURDOR.jpeg">
+        <h2>THE BUCKINGHAM MURDERS</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/11_rgqcQdDQ4wKxV2gpUGQQ"class="btn-3d">Download 1080p (1.7GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DUNKI.jpeg">
+        <h2> DUNKI (2023)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qInY2b0ZxFSEVYrP8CbPiw"class="btn-3d">Download 720p(1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FARZI.jpeg">
+        <h2>FARZI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1EtMhe-uc2vACkYvbhowGqg"class="btn-3d">Download 1080p (3.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FAMILY MAN.jpeg">
+        <h2>THE FAMILY MAN S1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Igb6e6tJgvB9jU8HOYUJ1g"class="btn-3d">Download 720p (1.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PANCHAYAT 3.jpeg">
+        <h2>PANCHAYAT SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/file/d/1Q1P15JxGVwmiAC8_RMHev83QbQvT5OCS/view?usp=drivesdk"class="btn-3d">Download 720p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PATAAL LOK.jpeg">
+        <h2>PAATAL LOK </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Hb_oR_xki098YQmu0GAIjg"class="btn-3d">Download 720p (4.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/the avenegres.jpeg">
+        <h2>The Avengers<br> (2012)</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/1cLppVB9c1tEz4CvogMeS1w"class="btn-3d">Download Now</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ageof altron.jpeg">
+        <h2>The Avengers Age of Ultron (2015)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1xtz3Hs2SZYbwP1DkSOsr1A"class="btn-3d">Download Now</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/infinitywar.jpeg">
+        <h2>The Avengers Infinity war (2018)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1U7ergu-hzMnlNj_k2bwvZQ"class="btn-3d">Download Now</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE NUN.jpeg">
+        <h2>THE NUN</h2>
+        <P class="bold-text"> 
+            <a href="https://1024terabox.com/s/156X0rPLD2WPBQ0Wh1D137Q"class="btn-3d">Download Now (720p)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE WALKING.jpeg">
+        <h2>THE WALK</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TRAIN TO BUSAN.jpeg">
+        <h2>TRAIN TO BUSAN</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1ZZdZBC_b2nHqJ4c3M332cg"class="btn-3d">Download 720p (1.6GB)</a>
+        </p>
+    </div>  
+    <div class="card">
+        <img src="IMAGE/THE NUN2.jpeg">
+        <h2>THE NUN 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1bKZK2KbyB4RbXxanU7Juow"class="btn-3d">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CONJURING.jpeg">
+        <h2>THE CONJURING (2013)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1za9qnF3CKl6WrWnX5jkinQ"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BAHUBALI CROWN.jpeg">
+        <h2>BAHUBALI CROWN OF..</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1YIIK3m72OZgcokHKmN7AVw"class="btn-3d">Download 720p (500MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DO OR DO PYAR.jpeg">
+        <h2>DO AUR DO PYAAR</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1PelHmylH52krQLzEWbYpgA"class="btn-3d">Download 1080p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BAD COP.jpeg">
+        <h2>BAD COP</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1WnVT0hVlmyz8WfXqdbkxQg"class="btn-3d">Download 720p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CAMANDER KARAN.jpeg">
+        <h2>COMMANDER KARAN SA..</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1IIKALJ-k9XGje-yOfoKQfg"class="btn-3d">Download 1080p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/JADUGAR.jpeg">
+        <h2>JAADUGAR</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/11WtRwTFqVRY_evpp0hK-Rw"class="btn-3d">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KILLER SOUP.jpeg">
+        <h2>KILLER SOUP</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/13Un4z8f2sNc3aUA7sNe4jQ"class="btn-3d">Download 1080p (3.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BERLIN.jpeg">
+        <h2>BERLIN</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1OzHNXsaDVPwBt3bzkr8AcA"class="btn-3d">Download 1080p (3.34GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KOTA FAC S2.jpeg">
+        <h2>KOTA FACTORY SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1PAr2MxnIcujAm1dTFWXIow"class="btn-3d">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KOTA FAC S1.jpeg">
+        <h2>KOTA FACTORY SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1KNqwbYlJcXucfgJCD7iVgg"class="btn-3d">Download 720p (1.12GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GULLAK S4.jpeg">
+        <h2>GULLAK SEASON 4</h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/file/d/1AvQ8gHZf-_KxI_tkh_zsH3QeP0UY2CVx/view?usp=drivesdk"class="btn-3d">Download 720p (1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/COLLAGE RO S4.jpeg">
+        <h2>COLLEGE ROMANCE SEASON 4</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/11ws1dUndQ-op3V7a9gXpGA"class="btn-3d">Download 720p (3.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/UNDEKHI S1.jpeg">
+        <h2>UNDEKHI SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1dXwBJxMSU6ma9Nv6N3LjXw"class="btn-3d">Download 720p (1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SCAM 1992.jpeg">
+        <h2>SCAM 1992 </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1l6HPjOAoN1maX5cd2eSVWA"class="btn-3d">Download 1080p (4.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SCAM 2003.jpeg">
+        <h2>SCAM 2003</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1xT0CVs-HnF5ICV3JcqFc5w"class="btn-3d">Download 1080p (4.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/bhaiya ji.jpeg" alt="BERLIN">
+        <h2>Bhaiyya Ji (2024)</h2>
+        <P class="bold-text">
+            <a href=" https://teraboxlink.com/s/1lBUnNCLt_eY61S0HTWGLpQ" class="btn-3d">Download 1080p(1.7GB)</a></P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TAZA KHABAR.jpeg">
+        <h2>TAZA KHABAR</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1y1ewwx8nWH7hP6S38g_hRw"class="btn-3d">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ASUR.jpeg">
+        <h2>ASUR</h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/drive/folders/10YsG-UbtuPnzPpeVUR7wicuQemXo46k3"class="btn-3d">Download 720p (1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ASUR2.jpeg">
+        <h2>ASUR 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/11bqrmlA8_C9PpMzxumQaMg"class="btn-3d">Download 720p (3.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ILLIGAL S1.jpeg">
+        <h2>ILLEGAL SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1zU1tKJgAKqKtAwz9uDshiQ"class="btn-3d">Download 720p (1.54GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BLACK OUT.jpeg">
+        <h2>BLACK OUT</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1QhQa2Wr8XGUHQZwTWBsITA"class="btn-3d">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TUJHPE FIDA.jpeg">
+        <h2>TUJHPE MAI FIDA</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1lcC4MJHWxNSiGxkx7lR4Aw"class="btn-3d">Download 720p (1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ILLIGAL S2.jpeg">
+        <h2>ILLEGAL SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1ZHSEB8jJZJdUCPXeaCc2pA"class="btn-3d">Download 720p(1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MIRZAPUR S3.jpeg">
+        <h2>MIRZAPUR SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/drive/folders/1UY4MK6-bgrg_zgdM5HHbPYQA0ikYzEo3"class="btn-3d">Download 1080p (5.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FLAMES4.jpeg">
+        <h2>FLAMES SEASON 4</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1kYRFfSTcxI9Zsc0z4cGN8A"class="btn-3d">Download 720p (800MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FAMILY MAN2.jpeg">
+        <h2>THE FAMILY MAN S2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1gamzcP1l9Xmy_On6DiZuFg"class="btn-3d">Download 1080p (3.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PNACHAYAT 1.jpeg">
+        <h2>PANCHAYAT SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1T-FwbkLfR3sRrotaI4GmaA"class="btn-3d">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MIRZAPUR S3.jpeg">
+        <h2>MIRZAPUR SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/drive/folders/1UY4MK6-bgrg_zgdM5HHbPYQA0ikYzEo3"class="btn-3d">Download 1080p (5.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FLAMES4.jpeg">
+        <h2>FLAMES SEASON 4</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1kYRFfSTcxI9Zsc0z4cGN8A"class="btn-3d">Download 720p (800MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FAMILY MAN2.jpeg">
+        <h2>THE FAMILY MAN S2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1gamzcP1l9Xmy_On6DiZuFg"class="btn-3d">Download 1080p (3.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PNACHAYAT 1.jpeg">
+        <h2>PANCHAYAT SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1T-FwbkLfR3sRrotaI4GmaA"class="btn-3d">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/QUIET PLACE.jpeg">
+        <h2>QUIET PLACE DAY ONE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/18xOZCtjblwCWqfWYmPGUSg"class="btn-3d">Download 1080p (1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FINAL 1.jpeg">
+        <h2>FINAL DESTINATION</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1alHWiP5NQc7-L-cf5RgPkQ"class="btn-3d">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/IT.jpeg">
+        <h2>IT</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1KYIe0OfyMBWEqfJR_XsA1w"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/EDEN LAKE.jpeg">
+        <h2>EDEN LAKE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1c4MC0_LNBboIRGpIH-if7g"class="btn-3d">Download 720p (820MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FINAL 2.jpeg">
+        <h2>FINAL DESTINATION 2 </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1CIbowTksdKr65hn0jo5hUA"class="btn-3d">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/IT CHAPTER TWO.jpeg">
+        <h2>IT CHAPTER TWO</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1acFr6vWHHyEGAjwqTcR1CQ "class="btn-3d">Download 720p (1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE HILL HAVE EYES.jpeg">
+        <h2>THE HILL HAVE EYES</h2>
+        <p class="bold-text">
+            <a href="https://a.urlstox.com/ngkh"class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SHOW TIME.jpeg">
+        <h2>SHOW TIME</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1kwNZ24ZWbBouaUQM_PoZAQ"class="btn-3d">Download 720p (2.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/COMANDO HOTSTAR.jpeg">
+        <h2>COMMANDO </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1dgJxEn8dqPjttXaU5HVlMw"class="btn-3d">Download 720p (850MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FREELANCER.jpeg">
+        <h2>THE FREELANCER</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1trQNI_McESoC5DfTrBhJVA"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE TRIAL.jpeg">
+        <h2>THE TRIAL</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1kjA6fJsPr9EszmoUVfKPrw"class="btn-3d">Download 720p (3.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AARYA.jpeg">
+        <h2>AARYA SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Nqycy3RvI3c7F_Efpcud-w"class="btn-3d">Download 1080p (10.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AARYA.jpeg">
+        <h2>AARYA SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1SGTnPl1xWUI7ft9L9iXKIg"class="btn-3d">Download 1080p (12 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LIFE HILL.jpeg">
+        <h2>LIFE HILL GAYI</h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/1F2h7KCVNowQzpVshc9uWTg"class="btn-3d">Download 720p (1.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SULTAN DELHI.jpeg">
+        <h2>SULTAN OF DELHI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1KV-xKX5VBKOXHif80Rm2EA"class="btn-3d">Download 720p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LEGEND HANUMAN S3.jpeg">
+        <h2>THE LEGEND OF HANUMAN S3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1tS3qHb-HgPajGHIzFKPnSw"class="btn-3d">Download 720p (1.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LEGEND HANUMAN S2.jpeg">
+        <h2>THE LEGEND OF HANUMAN S2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1nzAwmzOng-NyH8EGJd3_dA"class="btn-3d">Download 720p (2.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LEGEND HANUMAN 3.jpeg">
+        <h2>THE LEGEND OF HANUMAN S1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1RtOMKNIRTHvpfCQYrUFYZA"class="btn-3d">Download 720p (2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/IC814.jpeg">
+        <h2>IC 814</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qhNWLSiCcApEucTnsdwQDw"class="btn-3d">Download 1080p (2.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BIG MOUTH 2.jpeg">
+        <h2>BIG MOUTH SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1LyHwMLbLjCLiAfPteGobcw"class="btn-3d">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/POP KAUN.jpeg">
+        <h2>POP KAUN</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1Wx0apwB6R83ySUoV4WaOjQ"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FREELANCER 2.jpeg">
+        <h2>THR FREELANCER S2</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/11RZubRfSIc3e_Xrb0iopIw"class="btn-3d">Download 720p (800MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HOSTAGE S1.jpeg">
+        <h2>HOSTAGES SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1epHDoXov16ypYFkj_KbB4Q"class="btn-3d">Download 720p (650MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AKHRI SUCH.jpeg">
+        <h2>AAKHRI SUCH</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1oDccAXge0rvOwfYuIl7xgA"class="btn-3d">Download 1080p (5.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SPEACIAL OPS.jpeg">
+        <h2>SPECIAL OPS</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1UcBGDlZ_41SN1pADx7wmhw"class="btn-3d">Download 720p (1.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DAHAN.jpeg">
+        <h2>DAHAN </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1banmYkevhvJaynD5We4vbQ"class="btn-3d">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FALL.jpeg">
+        <h2>FALL</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon </a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ATIDHI.jpeg">
+        <h2>ATHIDHI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1dwMOABfE6zYDu-u4g1aFjQ"class="btn-3d">Download 720p (1.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DAYAA.jpeg">
+        <h2>DAYAA</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE EMPIRE.jpeg">
+        <h2>THE EMPIRE</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SWEET TO S1.jpeg">
+        <h2>SWEET TOOTH S1</h>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/10bJBzVqspNQ4pLjKNmuVxw"class="btn-3d">Download 720p (2.1GB )</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TRIGGER WARNINIG.jpeg">
+        <h2>TRIGGER WARNINIG</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1nRn25pwt3SH7rb65mlrQwA"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MAHARAJ NETFLIX.jpeg">
+        <h2>MAHARAJ</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1dr1Pt7YwJ015L0Kur0VPHg"class="btn-3d">Download 1080p (2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SUPACELL.jpeg">
+        <h2>SUPACELL</h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/1ooCZA9-wGhSEmn3AW7QIGQ"class="btn-3d">Download </a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SWEET HOME.jpeg">
+        <h2>SWEET HOME SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/1zye_tKt7eHVzE9h9D1PkXg"class="btn-3d">Download 720p (2.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DECOMBRON.jpeg">
+        <h2>DECAMERON SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Bp4zpZDBMPUicRFwlVG6Ug"class="btn-3d">Download 720p (2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KALA PANI.jpeg">
+        <h2>KAALA PAANI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1jfQBKopWkbClE7duBXkIOQ"class="btn-3d">Download 720p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HOUSE OF SECRET.jpeg">
+        <h2>HOUSE OF SECRETS</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE HUNTING NETFLIX.jpeg">
+        <h2>THE HAUNTING OF HILL H..</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Gm1EhM-yTb5T8sZStiOTqg"class="btn-3d">Download 720p (2 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BETAAL.jpeg">
+        <h2>BETAAL</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1noaR4Vw_JD4P9YxC52tVrA"class="btn-3d">Download 720p (780MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GULLAK S1.jpeg">
+        <h2>GULLAK SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/14ujg1CRgLUGCdypIGZpYIw"class="btn-3d">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/COLLAGE RO S2.jpeg">
+        <h2>COLLEGE ROMANCE SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1ckw0FLSs5aWyCUkborhjTg"class="btn-3d">Download 720p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/36 DAYS.jpeg">
+        <h2>36 DAYS</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1wQJEeHNVIM9SLDi5bZZKcA"class="btn-3d">Download 720p (3 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CHARLI CHOPRA.jpeg">
+        <h2>CHARLIE CHOPRA</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1tXn5yK1iZV4b_vjmo-5JlA"class="btn-3d">Download 720p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GULLAK S2.jpeg">
+        <h2>GULLAK SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1dS8MEyxbFPODjfynp5F3hQ"class="btn-3d">Download 720p (1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GULLAK S3.jpeg">
+        <h2>GULLAK SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1ktNQkd30IiywXchxmuvhiA"class="btn-3d">Download 720p (900MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ROCKET BOYS.jpeg">
+        <h2>ROCKET BOYS SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1v6FrMmpndl0iVTvGeOl7ZQ"class="btn-3d">Download 720p (2 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KAFAS.jpeg">
+        <h2>KAFAS </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1twFkiQycayNnkmCXsucCTw"class="btn-3d">Download 720p (2.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TANNAV.jpeg">
+        <h2>TANAAV SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1s_iIu3RKWatfMmUSgeBRWQ"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MAHARNI 3.jpeg">
+        <h2>MAHARANI SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1QbM7Aa1OodsnnChZaubzCw"class="btn-3d">Download 720p (1.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ILLIGAL S3.jpeg">
+        <h2>ILLEGAL SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1X2CmxCTwzyMsHxKD3aEKmA"class="btn-3d">Download 1080p (2.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GANGS GODAVRI.jpeg">
+        <h2>GANGS OF GODAVARI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1AnMEwqUmKGEm0BiDUq_zaQ"class="btn-3d">Download 1080p (2.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/JAMNAPAAR.jpeg">
+        <h2>JAMNAPAAR</h2>
+        <p class="bold-text">
+            <a href="https://teraboxshare.com/s/1ewLLpcZ95EAPDojfbWW-jQ"class="btn-3d">Download 1080p (2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DEHATI LADKE.jpeg">
+        <h2>DEHATI LADKE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/11Vt9Xrh2_HuM5-ExIR4HCw"class="btn-3d">Download 720p (2 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRUSHED S1.jpeg">
+        <h2>CRUSHED SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qnlNnre3ln7nmmKLxDFpiw"class="btn-3d">Download 720p (3.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/INDUSTRY.jpeg">
+        <h2>INDUSTRY</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1W8qtQgYmLSrbSjh3Ind1hw"class="btn-3d">Download 1080p (3.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SISTERHOOD.jpeg">
+        <h2>SISTERHOOD</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1XulO9Nc6G_6FlsWiYDMbEg"class="btn-3d">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AMBER GIRL.jpeg">
+        <h2>AMBER GIRLS SCHOOL</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1A2FmmsFn9uA9wb8ZWzDNwQ"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MERI FAMILY.jpeg">
+        <h2>YEH MERI FAMILY S1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1HiZsX7pVWyEblYXZR2denw"class="btn-3d">Download 720p (2 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DEHATI LADKE 2.jpeg">
+        <h2>DEHATI LADKE 2</h2>
+        <p class="bold-text">
+            <a href="https://v2links.in/wToOPMJ"class="btn-3d">Download 720p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRUSHED S2.jpeg">
+        <h2>CRUSHED SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1bfMM_VlaM8bJABp_n--cnQ"class="btn-3d">Download 720p (3.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRUSHED S3.jpeg">
+        <h2>CRUSHED SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/13y8PbDcUz4fglBV_BPqleg"class="btn-3d">Download 720p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HIGHWAY LOVE.jpeg">
+        <h2>HIGHWAY LOVE</h2>
+        <p class="bold-text">
+            <a href="https://v2links.com/HEaNKBr"class="btn-3d">Download 720p (2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MERI FAMILY.jpeg">
+        <h2>YEH MERI FAMILY S2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1ldymCrfYOfNh8KzGdxJQew"class="btn-3d">Download 720p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRIME AAJ KAL.jpeg">
+        <h2>CRIME AAJ KAL  SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1SLLuj8r0punLsa-Mr376Cw"class="btn-3d">Download 720p (2.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BREATH.jpeg">
+        <h2>BREATH</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HOSTEL DAZE 1.jpeg">
+        <h2>HOSTEL DAZE SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1J5F0_6rhzsVOMHyHUvFVDg"class="btn-3d">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PNACHAYAT 2.jpeg">
+        <h2>PANCHAYAT SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1XmmJ3VyyJ1pkY6Y31cOuFg"class="btn-3d">Download 720p (1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MADE IN HAIVAN.jpeg">
+        <h2>MADE IN HAIVAN</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1iIYNjVLA3uBhBlczPDzDPg"class="btn-3d">Download 720p (1.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/INSIDE EDGE.jpeg">
+        <h2>INSIDE EDGE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1um8Vfc2bvxw9AA9jouKvzA"class="btn-3d">Download 720p (4.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FLAMES1.jpeg">
+        <h2>FLAMES SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1CPjA7443dyQoq9SM8k3Bzg"class="btn-3d">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FLAMES2.jpeg">
+        <h2>FLAMES SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1M9vRXv1HiC3yjis1xExfEQ"class="btn-3d">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MIRZAPUR S1.jpeg">
+        <h2>MIRZAPUR SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1g3UzV2EDnh2bnwv68l9n9A"class="btn-3d">Download 1080p (3.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MIRZAPUR S2.jpeg">
+        <h2>MIRZAPUR SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1tDCBU54hrQkkQhMUs3uBzg"class="btn-3d">Download 1080p (3.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SHARMA JI KI.jpeg">
+        <h2>SHARMA JI KI BETI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1nk4E6SqHrDmjnqm6DxIZ1A"class="btn-3d">Download 720p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/VELLA RAJA.jpeg">
+        <h2>VELLA RAJA</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FROGTEN ARMY.jpeg">
+        <h2>THE FRGOTTEN ARMY</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1lR9CK1SMWC16C32JLF3a8Q"class="btn-3d">Download 720p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRASH CROUSE.jpeg">
+        <h2>CRASH COURSE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1ofeDdMIJkm9WbyiB8cJQpw"class="btn-3d">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ulajh.jpeg">
+        <h2>ULAJH (2024)</h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/18C3Jn-hR0K60k1BkmEs-fA"class="btn-3d">Download 1080p(2.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/indian2.jpeg">
+        <h2> INDIAN 2  (2024) </h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/18C3Jn-hR0K60k1BkmEs-fA"class="btn-3d">Download 1080p (1.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SALAAR.jpeg">
+        <h2> SALAAR (2024) </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1yJLE4WvXIgt1Hus-wPEsmg"class="btn-3d">Download 720p(1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SHAITAAN.jpeg">
+        <h2>SHAITAAN(2024)</h2>
+        <P Class="bold-text">
+            <a href="https://1024terabox.com/s/1-TgFJfIewBdiBRqdMcjEPw"class="btn-3d">Download 1080p (2.8GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/chandu.jpeg">
+        <h2>CHANDU CAMPION (2024)</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1yAX4k4-gAnEPZe6gBDs2qg"class="btn-3d">Download 1080p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MASTER.jpeg">
+        <h2>VIJAY THE MASTER</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/14Iib3JAX0Z8Nabfm3t2V4A"class="btn-3d">Download 720p (506MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/crew.jpeg">
+        <h2>CREW</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1KVZ2AZHswcOc9_JeTg6BvQ"class="btn-3d">Download 1080p (2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CAIPTAL MILLER.jpeg">
+        <h2>CAPTAIN MILLER</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1tQOUfCepRmbtfCtbiO2uYA"class="btn-3d">Download 720p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/maidaan.jpeg">
+        <h2>MAIDAN (2024) </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1gwkNnpvGddkdU_H1oB67Ww"class="btn-3d">Download 1080p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LAAPATA.jpeg">
+        <h2>LAAPATAA LADIES</h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/file/d/1H5e2qNc-kSTC8yXdlLutH6E6ewt63tE_/view?usp=drivesdk"class="btn-3d">Download 1080p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/shrikant.jpeg">
+        <h2> SRIKANT (2024) </h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1r1zolTkbk7G-3AeULbU-vw"class="btn-3d">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/craak.jpeg">
+        <h2> CRAKK (2024) </h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1QPiRD5e5KMdvs_QMSGWDng"class="btn-3d">Download 1080p (2.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/BHOOL2.jpeg">
+        <h2>BHOOL BHULAIYAA 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1bgSg6KV0cNjAeIlllgLv_g"class="btn-3d">Download 720p(1.16GB)</a>
+        </p>
+    </div>
+   <div class="card">
+        <img src="IMAGE/teri bato mai.jpeg">
+        <h2>TERI BATO MAI ULJHA...</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qv3PkfKlmWGzIgq4YrXp0Q"class="btn-3d">Download 1080p (2.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PAGALPANTI.jpeg">
+        <h2>PAGALPANTI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1hC-QA1wa7NWB1mgAKmB7rg"class="btn-3d">Download 720p(2.21GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SITA RAMAN.jpeg">
+        <h2>SITA RAMAN</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qvfnK3i4Qo2G_g3-Mlkm_w"class="btn-3d">Download 720p(1.33GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KGF2.jpeg">
+        <h2>K.G.F 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1acNB7UVaGtH7uzpdnmOCvg"class="btn-3d">Download 1080p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FIGHTER.jpeg">
+        <h2>FIGHTER</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1gMX8PHeQppng-bIcssYnaw"class="btn-3d">Download 1080p (3.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MISSION 24.jpeg">
+        <h2>MANSION 24</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1VxZUWpf9DlSNy0cxuKDdYA"class="btn-3d">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HOSTAGE S2.jpeg">
+        <h2>HOSTAGES SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1HdC2sCMlJ8MWjrNKF94mLA"class="btn-3d">Download 720p (5.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRIMINAL JUSTIC.jpeg">
+        <h2>CRIMINAL JUSTICE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1BANmSNf8JMBzJ-8OOSXiew "class="btn-3d">Download 720p (1.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/NIGHT MANAGER.jpeg">
+        <h2>THE NIGHT MANAGER</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1w9f87wX1iEiyJVFyzOXZ2g"class="btn-3d">Download 1080p (4.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RUDRA.jpeg">
+        <h2>RUDRA</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1m6KKh6oPZJVyvsPDhM5exw"class="btn-3d">Download 1080p (19.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PARAMPARA.jpeg">
+        <h2>PARAMPARA SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/17r3QWdZQr4rad6c4thUW4A"class="btn-3d">Download 1080p (2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PARAMPARA 2.jpeg">
+        <h2>PARAMPARA SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Ql_SbNVLsifG41-s8wbHcw"class="btn-3d">Download 1080p (5.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SPECIAL OPS 2.jpeg">
+        <h2>SPECIAL OPS SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1n9WSVwMGJZ4X7cw5iHsZFQ"class="btn-3d">Download 720p (1.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/NIGHT MANAGER 2.jpeg">
+        <h2>THE NIGHT MANAGER S2</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/12PbfaOT6ycG5jryRb-8cig"class="btn-3d">Download 1080p (5.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CIRMINAL JUSTIC 2.jpeg">
+        <h2>CIRMINAL JUSTICE S2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1b3VZC5HnhhzMPRq5toIYtA"class="btn-3d">Download 1080p (3.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GREAT INDIAN MURDER.jpeg">
+        <h2>THE GREAT INDAIN MUR..</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/17SN-YrBN0w7ecSSxJVfN2A"class="btn-3d">Download 1080p (17.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CONJURING 2.jpeg">
+        <h2>THE CONJURING 2 (2016)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1zjLUn_C3jERtXUDW5OXazA"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/THE AUTOPSY.jpeg">
+        <h2>THE AUTOPSY JANE DOE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/13-wEcikzY6_yzqoKejxZrQ"class="btn-3d">Download 720p (500MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ANABELLA CRATION.jpeg">
+        <h2>ANNABELLE CREATION</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1w06qariGB93_Sa8pfikzvQ"class="btn-3d">Download 720p (720MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ANABELLA.jpeg">
+        <h2>ANNABELLE (2014)</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Jcl_evGXPuIgk7cv5FlJ0A"class="btn-3d">Download 720p (670MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FINAL 3.jpeg">
+        <h2>FINAL DESTINATION 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/15mnz6UWqznhgi88AOSW3NA "class="btn-3d">Download 720p (1 GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SWEET HOME.jpeg">
+        <h2>SWEET HOME SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1TWw1rheT4qc0cNI4YO_bcw"class="btn-3d">Download 720p (1.44GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SHE S1.jpeg">
+        <h2>SHE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/18Wbgiyyn72qmfGPlZLxnTQ"class="btn-3d">Download 720p (2.88GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KOTA FAC S3.jpeg">
+        <h2>KOTA FACTORY SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1j33Wh1dWJneQdsWArYARVA"class="btn-3d">Download 1080p (3.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SUTAIBEL BOY.jpeg">
+        <h2>A SUITABLE BOY</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1H2SrJ8C0z2oZEH_QmHL8Tw"class="btn-3d">Download 720p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KOHRA.jpeg">
+        <h2>KOHRRA</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1WKIjEQBJ4VQkBmOlPefVWQ"class="btn-3d">Download 720p (2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MARIAANE.jpeg">
+        <h2>MARIANNE</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1v4tpJVIWMZ5cwqxOqhSxHQ"class="btn-3d">Download 720p (2.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ROY.jpeg">
+        <h2>RAY</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1wM2NADt4Xp4dNchtug1lig"class="btn-3d">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SWEET  TO S2.jpeg">
+        <h2>SWEET TOOTH SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1irmLT0ElUoPNecvlijF1ng"class="btn-3d">Download 720p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/DARK.jpeg">
+        <h2>DARK  </h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1oNbgMKKd56nNzz-2CB8ArA"class="btn-3d">Download 720p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SWEET HOME.jpeg">
+        <h2>SWEET HOME SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1AhxyuQ_yz8mRpFSIxiViFg"class="btn-3d">Download 720p (1.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/VIKING 1.jpeg">
+        <h2>VIKINGS VALHALLA </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1JDyBs32PinJkVKICFHsYAQ"class="btn-3d">Download 720p (2.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/PART OF YOU.jpeg">
+        <h2>A PART FOR YOU</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/12p93bXJqT24GyFkvq5a46A"class="btn-3d">Download 1080p (3.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HAUNTED.jpeg">
+        <h2>HAUNTED</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TOOT PARI.jpeg">
+        <h2>TOOTH PARI</h2>
+        <p class="bold-text">
+            <a href="https://1024tera.com/s/1MicU71udbb-qWkk4fvIzmQ"class="btn-3d">Download 720p (650MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RANA NAIDU.jpeg">
+        <h2>RANA NAIDU</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/16YjkAsfaKqkbezRKH1hxLw"class="btn-3d">Download 720p (4.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MIDNIGHT CLUB.jpeg">
+        <h2>THE MIDNIGHT CLUB</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1_Y3nrflI_abE93J9pi3cvg"class="btn-3d">Download 720p (2.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SWEET TO S3.jpeg">
+        <h2>SWEET TOOTH SEASON 3</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1ZpEySPtL0oFKaiAWI56QWQ"class="btn-3d">Download 720p (3.4GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/JANGABURU BOYS.jpeg">
+        <h2>THE JENGABURU CURSE </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Ag0muckP1w5fkPe80ClDsA"class="btn-3d">Download 720p (1.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CHAMAK.jpeg">
+        <h2>CHAMAK </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1YlxDbwzq3eaMHlSBmVwX7A"class="btn-3d">Download 720p (1.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GIRL HOSTEL.jpeg">
+        <h2>GIRLS HOSTEL SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/12-EbV0qVVV6jxg5yWK1VuQ "class="btn-3d">Download 720p (500MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ROCKET BOYS 2.jpeg">
+        <h2>ROCKET BOYS SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1QZmsi1c-CCc0yKSlqZrfxw"class="btn-3d">Download 1080p (5.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CUBICLES 1.jpeg">
+        <h2>CUBICLES SEASON 1</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Vc0dnXEa-sgv3MoHdnduMw"class="btn-3d">Download 720p (800MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CUBICLES 2.jpeg">
+        <h2>CUBICLES SEASON 2</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1RL0Uy32gaTuMn8x3Ri5iWA"class="btn-3d">Download 720p (1.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HALF CA.jpeg">
+        <h2>HALF CA</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1c8efv_aD9SRqMWRYraYbrg"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/VIDHAYAK.jpeg">
+        <h2>CHACHA VIDHAYAK HAIN ..</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1xbzLA9B0dWyVlrjGakclDA"class="btn-3d">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/VIDHAYAK.jpeg">
+        <h2>CHACHA VIDHAYK.. (S2)</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1uOJtO38K3YOdVJARik2j_A"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/VIDHAYAK.jpeg">
+        <h2>CHACHA VIDHAYK.. (S3)</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1okpOb9-XY9fpy4YMNlfD0g"class="btn-3d">Download 720p (1.6GB) </a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GUTAR GU.jpeg">
+        <h2>GUTAR GU</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1C3sThNtosbxiXdnYg65Pxg"class="btn-3d">Download 1080p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LLEO.jpeg">
+        <h2>LLEO</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1kVbt-GcyEB1qLfYQX8cNeA"class="btn-3d">Download 480p (450MB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CAMPUS BEAST.jpeg">
+        <h2>CAMPUS BEAST</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/13j-9uXB4l7do_-Z44OQoXw"class="btn-3d">Download 720p (4.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAFTA RAFTA.jpeg">
+        <h2>RAFTA RAFTA</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/CRUSHED S4.jpeg">
+        <h2>CRUSHED SEASON 4</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1bNZrF8_zVM5oH9io6_72ZA"class="btn-3d">Download 720p (1.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SUM GOLF.jpeg">
+        <h2>SLUM GOLF</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/JAHAAN.jpeg">
+        <h2>JAHAAN</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/MURDRE IN AGODA.jpeg">
+        <h2>MURDER IN AGONDA</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/GUPT GYAN.jpeg">
+        <h2>GUPT GYAN</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/NAMACOOL.jpeg">
+        <h2>NAMACOOL</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1zxrDUpPTRrb09m8eqNqUyA"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/HUSTLERS.jpeg">
+        <h2>HUSTLERS</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1r1mMlCf_12JmqG6Um_I8ng"class="btn-3d">Download 720p (1.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/LOVE ADHURA.jpeg">
+        <h2>LOVE ADHURA</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/19DH1TOvoeVRS-9RHRWsrkQ"class="btn-3d">Download 720p (1.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/AFSOS.jpeg">
+        <h2>AFSOS</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAKSHAK.jpeg">
+        <h2>RAKSHAK</h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1hYJYEVyDDqh6VvPYLm69OQ"class="btn-3d">Download 1080p (1.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SCHOOL FRD.jpeg">
+        <h2>SCHOOL FRIENDS</h2>
+        <p class="bold-text">
+            <a href=""class="btn-3d">Uploaded Soon</a>
+        </p>
+    </div>
+<div class="card">
+    <img src="IMAGE/COLLAGE RO S1.jpeg">
+    <h2>COLLEGE ROMANCE S1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/15qSdQ_KUbESPfvKMDEHpJg"class="btn-3d">Download 720p (850MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MERA BHAI.jpeg">
+    <h2>MERA BHAI</h2>
+    <p class="bold-text">
+        <a href="https://nephobox.com/s/1WoCTx_2l3hz8_zC_z7ukTA"class="btn-3d">Download 1080p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/STAAFROOM.jpeg">
+    <h2>STAFFROOM</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOSTEL DAZE 2.jpeg">
+    <h2>HOSTEL DAZE SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1k8-IXh_MSvFWwCOl6el-MQ"class="btn-3d">Download 480p (500MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOSTEL DAZE 3.jpeg">
+    <h2>HOSTEL DAZE SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1TV5WYoevx5Qwo6fze6nZfA"class="btn-3d">Download 720p (850MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INSIDE EDGE 2.jpeg">
+    <h2>INSIDE EDGE SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1um8Vfc2bvxw9AA9jouKvzA"class="btn-3d">Download 1080p (4.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GANGSTAR.jpeg">
+    <h2>GANGSTAR</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1HZhATBLnVOB8M52cs-9VgQ"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INSIDE EDGE 3.jpeg">
+    <h2>INSIDE EDGE SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1SbGW-LxAHtMzVUW_6llwhg"class="btn-3d">Download 1080p (6.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INSIDE EDGE.jpeg">
+    <h2>INSIDE EDGE SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1um8Vfc2bvxw9AA9jouKvzA"class="btn-3d">Download 1080p (4.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BREATH INTO THE SHADOW.jpeg">
+    <h2>BREATH INTO THE SHADOW SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Unq9iRqj3X3liGoxYk9hgg"class="btn-3d">Download 720p (1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHIATAN HAVELI.jpeg">
+    <h2>SHAITAAN HAVELI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Oyq44-FPXktGItnIGidUKg"class="btn-3d">Download 1080p (2.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MADE IN HAIVAN.jpeg">
+    <h2>MADE IN HEAVEN S1</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1iIYNjVLA3uBhBlczPDzDPg"class="btn-3d">Download 720p (1.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MADE IN HAIVAN.jpeg">
+    <h2>MADE IN HEAVEN S2</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/15f-gZi3_Oru_I-yP4s-6jA"class="btn-3d">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LAKHO MAI EK.jpeg">
+    <h2>LAAKHON MAI EK  </h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PUSHPAWALI.jpeg">
+    <h2>PUSHPAVALLI</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RASBHARI.jpeg">
+    <h2>RASBHARI</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1Eaqq5pKzU37fLSawljVhtA"class="btn-3d">Download 1080p (3.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MUKHCHITRAM.jpeg">
+    <h2>MUKHACHITRAM</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1KqXPt-FjWdbzcMIEjMLPyw"class="btn-3d">Download 1080p (2.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/THE ENNA BOSS.jpeg">
+    <h2>TIME ENNA BOSS</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TANDAV.jpeg">
+    <h2>TANDAV</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1gJnKYAhlqgjEhP0QAzWvsw"class="btn-3d">Download 1080p (2 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MIND OF MALHOTRAS.jpeg">
+    <h2>MIND OF MALHOTRAS</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MRS SMITH.jpeg">
+    <h2>MR AND MRS SMITH</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1CI8mPqT4rmZl8P4L09kfDA"class="btn-3d">Download 720p (2.3GB) </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FLEABAG.jpeg">
+    <h2>FLEABAG</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1_FCUSMm19HfBOlF0Uf6orA"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FLEABAG.jpeg">
+    <h2>FLEABAG SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1V7hqt7hBEFPgRb6s7CjjZQ"class="btn-3d">Download 720p (1.2GB) </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FALLOUT.jpeg">
+    <h2>FALLOUT</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1vn63HARh72k_XULWsOJ9zg"class="btn-3d">Download 720p (3.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/REACHER.jpeg">
+    <h2>REACHER SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1FtBkAM7JzD_BRmn4IhtzGA"class="btn-3d">Download 1080p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/REACHER.jpeg">
+    <h2>REACHER SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1qDhWaRuCVLa9ud2QV5deHw"class="btn-3d">Download 1080p (2 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BREATH INTO THE SHADOW.jpeg">
+    <h2>BREATHE INTO THE SHADOW S2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/10_9WThuNFkkLkonpjZ1IGg"class="btn-3d">Download 720p (1.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOSTEL DAZE.jpeg">
+    <h2>HOSTEL DAZE SEASON 4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1nmEt6jvIFLNKsqFH8IiCBA"class="btn-3d">Download 720p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INDIAN POLICE.jpeg">
+    <h2>INDIAN POLICE FORCE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1URcYlu7vS9ylPLkPgNHzOg"class="btn-3d">Download 1080p (4.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INVINCIBLE.jpeg">
+    <h2>INVINCIBLE</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/UNDONE.jpeg">
+    <h2>UNDONE</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/JURY DUTY.jpeg">
+    <h2>JURY DUTY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1d6fzeKMvoLVG5LcfOvLeew"class="btn-3d">Download 720p (1.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOME COMING.jpeg">
+    <h2>HOMECOMING</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CUTPUTLI.jpeg">
+    <h2>CUTTPUTLLI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1CTSA_d0tZn7yKfKoMIGvqg"class="btn-3d">Download 480p(500MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LEO.jpeg">
+    <h2>LEO</h2>
+    <p class="bold-text">
+        <a href="https://drive.google.com/file/d/16XT_zg-OD-Poly3dSK4ir36Xm8uNha6-/view?usp=drivesdk"class="btn-3d">Download 1080p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/VIKRAM.jpeg">
+    <h2>VIKRAM</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1G_i7P7FymUIfIumdNAA5TA"class="btn-3d">Download 720p(1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LAXMI.jpeg">
+    <h2>LAXMI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1OEPAkR6cckT2SQXyjlFP7w"class="btn-3d">Download 720p(2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SANAM TERIKSM.jpeg">
+    <h2>SANAM TERI KASAM</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1TNqv8uqkgy9RYFoe7eISrA"class="btn-3d">Download 720p(1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PATHAAN.jpeg">
+    <h2>PATHAAN</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1grY_VzqjQ5Rka3NgUkUjhg"class="btn-3d">Download 720p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/STREE.jpeg">
+    <h2>STREE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1QMCHNZa1HtcjpaUI35xnXg"class="btn-3d">Download 720p(1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DHADAK.jpeg">
+    <h2>DHADAK</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1He61CgIyBH3ZplbUvoQmwg"class="btn-3d">Download 720p(1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHIDDAT.jpeg">
+    <h2>SHIDDAT</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1oW9JxZKEZDo0WxVRcuqCGA"class="btn-3d">Download 720p(906MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/JAWAN.jpeg">
+    <h2>JAWAN</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1WJZ3Nnmnjb_kweGvb3S9jg"class="btn-3d">Download 1080p (3.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TIGER3.jpeg">
+    <h2>TIGER 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1OQvFOZBnMJ2tO4Nj9mW6Tw"class="btn-3d">Download 1080p (2.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/VIKRAM VEDA.jpeg">
+    <h2>VIKRAM VEDHA</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1xZVvtnRXv-ryk8IDo0y6yA"class="btn-3d">Download 720p(1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/12 FAIL.jpeg">
+    <h2>12th FAIL</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1QaTtDcvP-j2Z6CicUeuznw "class="btn-3d">Download 720p(1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MRS MAHI.jpeg">
+    <h2>MR. & MRS. MAHI</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1AmYiy8QrlLWWrTlaTvEbDA "class="btn-3d">Download 1080p(2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HERAMANDI.jpeg">
+    <h2>HEERAMANDI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1tkhRGKhrUBPIfDzg87fo4Q"class="btn-3d">Download 720p (6.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GANPATH.jpeg">
+    <h2>GANPATH</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/141cgmKi-8sVbFp69eZPouA"class="btn-3d">Download 1080p (2.26GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOGA LOVELY.jpeg">
+    <h2>Tera Kya Hoga Lovely</h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/1CpCS8qJ90wYMiTN0K0DNBQ"class="btn-3d">Download 1080p (2.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MUNJYA.jpeg">
+    <h2>MUNJYA</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/17b-lIRDoAtt7y1Fqvoi1TA"class="btn-3d">Download 1080p(1.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DRISHYAM2.jpeg">
+    <h2>DRISHAYM 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1VhoZ-tZRoVffYJ54PUh9tQ"class="btn-3d">Download 1080p(2.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AAWESHAM.jpeg">
+    <h2>AAVESHAM</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1d2S4yeTZxV96WCvvKCY6gw"class="btn-3d">Download 1080p (2.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FAMILY STAR.jpeg">
+    <h2>THE FAMILY STAR</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1loWBzgD2yZEhPVKWnSYAlw"class="btn-3d">Download 1080p (3.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/WRONG TRUN.jpeg">
+    <h2>WRONG TURN</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ANABELLA HOME.jpeg">
+    <h2>ANNABELLE COME HOME</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1ZPrHZzj_G_CMo0zmoiRIuQ"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FINAL 4.jpeg">
+    <h2>FINAL DESTINATION 4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/11FxYUwfJTtg_kuoJ8cwVEg"class="btn-3d">Download 720p (800MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/THE EXORCISM EMILY.jpeg">
+    <h2>THE EXORCISM OF EMILY..</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CONJURING DEVIL.jpeg">
+    <h2>THE CONJURING DEVIL....</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Mp3dwfjYpWMfMLqUIPfQOA"class="btn-3d">Download 720p (585MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FINAL 5.jpeg">
+    <h2>FINAL DESTINATION 5</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1CqOvBwbi1RMkPPmuWPgd-A"class="btn-3d">Download 720p (786MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/EVIL DEAD RISE.jpeg">
+    <h2>EVIL DEAD RISE</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1Kk4nrkDMyNdySsmDaPaAng"class="btn-3d">Download 720p (520MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DARK 2.jpeg">
+    <h2>DARK SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1k8QF-nFOU0K7ash3FQDDIg"class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAILWAY MAN.jpeg">
+    <h2>THE RAILWAY MAN</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1JlJRIYvURVVqU_sTBRnqkw"class="btn-3d">Download 1080p (2 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FAME GAME.jpeg">
+    <h2>THE FAME GAME</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1r9EUpbiwhnaRlT05LIjZ4g"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MONEY HI S1.jpeg">
+    <h2>MONEY HEIST SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1YbH9z_qTPp4NKSv2xjRgCw"class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHE S2.jpeg">
+    <h2>SHE SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/11bMssSrZRMR3Nwk52KO80g"class="btn-3d">Download 1080p (10.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/1889 NETFLIX.jpeg">
+    <h2>1899</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DARK 3.jpeg">
+    <h2>DARK SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1_cX5ZBP2ERGy72rKezKZjQ"class="btn-3d">Download 720p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/VIKING 2.jpeg">
+    <h2>VIKING VALHALLA  S2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/11Ac3YF7kTg0jD9BF78Zu2w"class="btn-3d">Download 1080p (2.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/VIKING 3.jpeg">
+    <h2>VIKING VALHALLA  S3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1etq-ReFs0u_1Q047dexKYA"class="btn-3d">Download 720p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MONEY HI S2.jpeg">
+    <h2>MONEY HEIST SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1eMHbUaU-0UzRQbkJyOCH6g"class="btn-3d">Download 720p (1.4GB)</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MONEY HI S3.jpeg">
+    <h2>MONEY HEIST SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/17WyoheyOkP8WORMaoIOnSA"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SECRET GAME.jpeg">
+    <h2>SACRED GAMES S1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1BiOSvaGfZ1V8a7gMQJumRg"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TYPEWRITER.jpeg">
+    <h2>TYPEWRITER</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BOARD OF BLODD.jpeg">
+    <h2>BARD OF BLOOD</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/14TeUVswP1WmhwPpEmwC9cg"class="btn-3d">Download 720p (3.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SCOOP.jpeg">
+    <h2>SCOOP SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1ZN4RgVACiPOud4Mi_C732g"class="btn-3d">Download 720p (3.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MONEY HI S4.jpeg">
+    <h2>MONEY HEIST SEASON 4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/12ssHObVoHvqW-9PQy09gSQ"class="btn-3d">Download 720p (1.6GB)</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SEX LIFE.jpeg">
+    <h2>SEX LIFE</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/STRANGER THING.jpeg">
+    <h2>STRANGER THINGS </h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/OZARK.jpeg">
+    <h2>OZARK</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/WALKING DAY.jpeg">
+    <h2>THE WALKING DEAD</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ARCENE.jpeg">
+    <h2>ARCANE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1gakRW_Lyjq7YVPAtTtTqvA"class="btn-3d">Download 720p (6.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AVTAAR THE LAST.jpeg">
+    <h2>AVATAR THE LAST</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1aMS5tY-Nn0TlQU59PmdKFg"class="btn-3d">Download 720p (3.8GB)</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HILDA.jpeg">
+    <h2>HILDA</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SENSE 8.jpeg">
+    <h2>SENSE 8 SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1jWPzcfW56gvTvpJdMJEW-w"class="btn-3d">Download 720p (3.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIG MOUTH.jpeg">
+    <h2>BIG MOUTH </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/10ebukGDSIfYnm01dtKDAuw"class="btn-3d">Download 720p (1 GB)</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MONEY HI S5.jpeg">
+    <h2>MONEY HEIST SEASON 5</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/11gEPg7QQc5NxsictN2SU6Q"class="btn-3d">Download 720p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LUST STORIES 2.jpeg">
+    <h2>LUST STORIES 2</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1dGMBlC3vW5UvQY7vATgcgg"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SACRED GAME 2.jpeg">
+    <h2>SACRED GAMES 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/10LV2GO4bjgpyAILebm7nvA"class="btn-3d">Download 720p (1.6GB)</a> 
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SENSE 2.jpeg">
+    <h2>SENSE 8 SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1W6XYT6Me9uNv-cEzUX1kGw"class="btn-3d">Download 720p (3.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CUBICLES 3.jpeg">
+    <h2>CUBICLES SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1gktRjuixTqDaTdf-6xmShw"class="btn-3d">Download 720p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SIMPLE MURDUR.jpeg">
+    <h2>SIMPLE MURDER</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1lZE4yk9XoBzMMVLrBqvpQw"class="btn-3d">Download 1080p (2.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MAHARNI.jpeg">
+    <h2>MAHARANI SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1NFbZ5rixkjRr-9bNn-5WZQ"class="btn-3d">Download 1080p (3.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MAHARNI 2.jpeg">
+    <h2>MAHARANI SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1_vSoG1hDXZUuLtVZ2kcTpw"class="btn-3d">Download 720p (1.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/JAHANBAD LOVE.jpeg">
+    <h2>JEHANABAD LOVE WAR</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1CkDc397-y54cHoIVX02nWg"class="btn-3d">Download 1080p (3.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KATMANDU CONNCETION.jpeg">
+    <h2>KATHMANDU CONNECTION 2</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BARINDA.jpeg">
+    <h2>BRINDA</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1cqoHfl1et6xwSVfc96_SRA "class="btn-3d">Download 1080p (3.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GOD BAD GIRL.jpeg">
+    <h2>GOD BAD GIRL</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SRIKANT BASHIR.jpeg">
+    <h2>SHRIKANT BASHIR </h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TANNAV.jpeg">
+    <h2>TANAAV SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1VFHTXc_JhQT8A1jc1Dsn7g"class="btn-3d">Download 720p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AGENT SONYLIV.jpeg">
+    <h2>AGENT </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Id5qpxEOeDsCUuZkJFp0WQ"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GIRL HOSTEL 2.jpeg">
+    <h2>GIRLS HOSTEL SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1AtIlV66D72wJXH2KhleMrA"class="btn-3d">Download 480p (500MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/WELCOME HOME.jpeg">
+    <h2>WELCOME HOME </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1_zUwnP-OZKvVYfhoToBXeA"class="btn-3d">Download 1080p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FREEDOM MIDNIGHT.jpeg">
+    <h2>FREEDOM AT MIDNIGHT</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GIRL HOSTEL 3.jpeg">
+    <h2>GIRLS HOSTEL SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/13aBmnBuUQV1GC_aaE-bVjw"class="btn-3d">Download 720p (500MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TURBO.jpeg">
+    <h2>TURBO </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1WcMvX6SAn6khpQvF34_D5Q"class="btn-3d">Download 1080p (3.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SECTION 375.jpeg">
+    <h2>SECTION 375</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1KFpsp-PT1AexBPJeiLFQkw"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/POR THOZHIL.jpeg">
+    <h2>POR THOZHIL</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KADAKH.jpeg">
+    <h2>KADAKH</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/UNDEKHI 2.jpeg">
+    <h2>UNDEKHI SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1kosxnAzkTe6Xo-y9-8Q_HA"class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/UNDEKHI 2.jpeg">
+    <h2>UNDEKHI SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1YTmv57UliuE8peSlFI0ECQ"class="btn-3d">Download 720p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/FAADU.jpeg">
+    <h2>FAADU</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1vk-qCWjnQ_bCtauUNWp90w"class="btn-3d">Download 720p (300MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TABBAR.jpeg">
+    <h2>TABBAR</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Wz8xR7EsTmC4YjqzYvyz3Q"class="btn-3d">Download 1080p (10.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/COLLAGE RO S1.jpeg">
+    <h2>COLLEGE ROMANCE SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1om7ZZGuD2PwCOINRaPXa1Q"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/COLLAGE RO S3.jpeg">
+    <h2>COLLEGE ROMANCE SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1nOALCR19lyrtkgtqVzJ72g "class="btn-3d">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/THE HUNTING.jpeg">
+    <h2>THE HUNTING</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LEAKED.jpeg">
+    <h2>LEAKED !</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1jS4P-OxSb-H8cAj20Tm1Bg"class="btn-3d">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HACK.jpeg">
+    <h2>HACK:CRIME ONLINE</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BATAMEEZ DIL.jpeg">
+    <h2>BADTAMEEZ DIL</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Kc1egZZjuPDG4O4gOZulxg"class="btn-3d">Download 720p (2.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SIXER.jpeg">
+    <h2>SIXER</h2>
+    <p class="bold-text">
+        <a href="https://droplink.co/cHfybKPu"class="btn-3d">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/[HY WALLAH.jpeg">
+    <h2>PHYSICS WALLAH</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TRANSISTOR.jpeg">
+    <h2>TRANSISTOR</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/1800 LIFE.jpeg">
+    <h2>1800 LIFE</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DIL LOGICSL.jpeg">
+    <h2>DIL LOGICAL</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1R0RScf7AHhELF773XweJ3w"class="btn-3d">Download 720p (2.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/WHO GYNCE.jpeg">
+    <h2>WHO YOUR GYNAC ?</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1K-QeHObtA2AI3bMAlAs7dw"class="btn-3d">Download 720p (630MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PRET BOYS.jpeg">
+    <h2>PRET BOYS</h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/1G68VYLaFSh2a9VEC6U6lBw"class="btn-3d">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MARZI.jpeg">
+    <h2>MARZI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1mkVHFXESTeTtXejvQvJd4Q"class="btn-3d">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GONE GAME S1.jpeg">
+    <h2>THE GONE GAME </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1k8k-nW_Oz8rlSiXKkv_NWA"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LONDON FILES.jpeg">
+    <h2>LONDON FILES</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">Uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GONE GAME S2.jpeg">
+    <h2>THE GONE GAME S2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1tMl3ApbyWQCK-pVhROgHpw"class="btn-3d">Download 720p (950MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MERI FAMILY.jpeg">
+    <h2>YEH MERI FAMILY S3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/14dJ4dPZ0lDg0TpkBqWLOew"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/APHARAN 2.jpeg">
+    <h2>APHARAN SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/153lVyQtq3NXfCp79-bUGWw"class="btn-3d">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MERI FAMILY.jpeg">
+    <h2>YEH MERI FAMILY S4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1VL_Vn7HBQ_ILpdlqTZfy9w"class="btn-3d">Download 1080p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GADAR2.jpeg">
+    <h2>GADAR 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1ABT-Lsde501qTV2217bw7g"class="btn-3d">Download 720p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/JATT JULIAT.jpeg">
+    <h2>JATT JULIET 3</h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/1IxJ9h7Ur0j88qbzy1iSl9A"class="btn-3d">Download 1080p (2.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BHOOL BHULAIYA.jpeg">
+    <h2>BHOOL BHULAIYAA </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1KsGTtVn3VNA9f4t2LezTTw"class="btn-3d">Download 720p (950MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MASTER 2.jpeg">
+    <h2>MASTER</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/14Iib3JAX0Z8Nabfm3t2V4A "class="btn-3d">Download 480p (500MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BLOODY DADDY.jpeg">
+    <h2>BLOODY DADDY</h2>
+    <p class="bold-text">
+        <a href="https://v2links.com/UFl7p"class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ADIPURURSH.jpeg">
+    <h2>ADIPURURSH</h2>
+    <p class="bold-text">
+        <a href=""class="btn-3d">uploaded Soon</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TIKU W SHERU.jpeg">
+    <h2>TIKU Weds SHERU</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1GHc6RWaM9jaKFjZQgl0irg"class="btn-3d">Download 720p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ZARA HATKE.jpeg">
+    <h2>ZARA HATKE ZARA BACH..</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1oZH4lEGEDDOAugtUP8j-Yg"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ROCKY AND RANI.jpeg">
+    <h2>ROCKY AND RANI KI PREM</h2>
+    <p class="bold-text">
+        <a href="https://v2links.in/cN8w"class="btn-3d">Download </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RRR.jpeg">
+    <h2>RRR</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1aafghioTG1q7rXF6PMZ9PQ"class="btn-3d">Download 720p (530MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHERSHA.jpeg">
+    <h2>SHERSHAAH</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1L_V1K2ft1jtBITqf5Qy-qw"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AFWAAH.jpeg">
+    <h2>AFWAAH</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/193y9VvWVveFHpg6uity01A"class="btn-3d">Download 1080p (2.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/STYAPREM KI.jpeg">
+    <h2>SATYAPREM KI KATHA</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1gQGjLuirZDTSUKz2zzzkhQ"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GAZI ATTACK.jpeg">
+    <h2>THE GHAZI ATTACK</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1-5gpeFYC42JiyckbK_bdZw"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HINDI MIDI.jpeg">
+    <h2>HINDI MEDIUM</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1dzMvupeksme7uCrYMiuuwA "class="btn-3d">Download 720p (700MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ENGLISH MIDI.jpeg">
+    <h2>ENGLISH MEDIUM</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1TO6rAoXLaDQ7_wVFyGUN2A"class="btn-3d">Download 720p (920MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/UDTA PUNJAB.jpeg">
+    <h2>UDTA PUNJAB</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1QOhHgIGVxcoe8AVYAAP1sQ "class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HUM DO HAMRE.jpeg">
+    <h2>HUM DO HUMARE DO</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1J8sVJaSjaIllY6ZsDLcOiw "class="btn-3d">Download 720p (920MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/COOLE NO1.jpeg">
+    <h2>COOLIE NO.1</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1p24mvl66XwLip4RrbUcgrQ"class="btn-3d">Download 1080p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KGF.jpeg">
+    <h2>KGF CHAPTER 1</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/17NmIp8Np13K3mB7O1oeHAQ"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MAJOR.jpeg">
+    <h2>MAJOR</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1Id_jH87WBp69tC2o7XqYDQ"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BACHAN PANDY.jpeg">
+    <h2>BACHCHHAN PAANDEY</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1DiJTaBFcQ62EqvsRov5lVQ"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CHAINNAI EXP.jpeg">
+    <h2>CHENNAI EXPRESS</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1-gPHLGnCwi2nqHgPimU1Dg "class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BAWAL.jpeg">
+    <h2>BAWAAL</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/12r4RhqEj9LqDbArvK0aWIQ"class="btn-3d">Download 720p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KAALKOOT.jpeg">
+    <h2>KAALKOOT</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1YyrGFmyWN5LdUlO6VyHnbA"class="btn-3d">Download 720p (1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MARRY CRISMAS.jpeg">
+    <h2>MERRY CHRISTMAS</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1DS0w_hXd4jPWPvvG0toTsA"class="btn-3d">Download 1080p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SUPER 30.jpeg">
+    <h2>SUPER 30</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1Ch7XOUJe8kC3xanynM3hcw "class="btn-3d">Download 720p (890MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ZERO.jpeg">
+    <h2>ZERO</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1jRBjOUtizkI1e88x366Buw"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HEROPANTI 2.jpeg">
+    <h2>HEROPANTI 2</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/11MoMXGxCeZupsXNgRxx6VQ"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HANUMAN.jpeg">
+    <h2>HANUMAN</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1P9DotzHB4BFw39U-vSZLVA"class="btn-3d">Download 1080p (2.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GANGUBAI.jpeg">
+    <h2>GANGUBAI KATHIAWADI</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1DO_1YEL8Egsl5ccOUIAMIA"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LOVER.jpeg">
+    <h2>LOVER</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1pJc4WWl4LB_iQ4VeyAD8Ug"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIGIL.jpeg">
+    <h2>BIGIL</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1P4CK6RRBblM9_RvE5hmChQ"class="btn-3d">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CAMMNDO.jpeg">
+    <h2>COMMANDO</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/18fKm_E2eu4QhCSg6KUdu-A"class="btn-3d">Download 720p (940MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/OMG.jpeg">
+    <h2>OMG</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1dGsnayqy1wqegrWnhz5lQg"class="btn-3d">Download 1080p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CAMMNDO 2.jpeg">
+    <h2>COMMANDO 2</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1fTmE3FQ7__0MYytJ-RKn8A"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CAMMNDO 3.jpeg">
+    <h2>COMMANDO 3</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1moubSEArBBphy41Jiw4b-w"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GHERIYA.jpeg">
+    <h2>GEHRAIYAAN</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1F1BosPvBIdZRFUg8zDc7DQ"class="btn-3d">Download 1080p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHADI MAI JARUR.jpeg">
+    <h2>SHAADI MAI ZAROOR AA...</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1-uvWFhfUPiR89UhyAXC31Q"class="btn-3d">Download 720p (1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PANIPATH.jpeg">
+    <h2>PANIPATH</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1zY0Iuyskfp8HkBA-IvEuaQ"class="btn-3d">Download 720p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/JANHIT MAI JARI.jpeg">
+    <h2>JANHIT MEIN JAARI</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/16ZxsIkdd5rRLbaJ5vN0Kvw "class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MISSION RANIGUNJ.jpeg">
+    <h2>MISSION RANIGANJ</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1ym1Ys3_SCGV_ef8ZmIF2Jw"class="btn-3d">Download 1080p (2.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/YARRIAN 2.jpeg">
+    <h2>YAARIYAN 2</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1KCOjN38kMl1Gxao6N52O-g"class="btn-3d">Download 1080p (3.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/OYE LUCKY.jpeg">
+    <h2>OYE LUCKY LUCKY OYE</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1HknQbaXkRUpC5OBYsJxpTA"class="btn-3d">Download 720p (850MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DIL HAI MUSHKIL.jpeg">
+    <h2>AE DIL HAI MUSHKIL</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1fmmjo13GKTIcXIGovTNrgA"class="btn-3d">Download 720p (990MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ANIMAL.jpeg">
+    <h2>ANIMAL </h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/12xGgG7yIVUp4GOQ0DFvyWA"class="btn-3d">Download 1080p (3.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AVTAAR 2.jpeg">
+    <h2>AVATAR 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1bWFDUy8yOso0Hv5jXfwX6w"class="btn-3d">Download 1080p (4 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RADHE.jpeg">
+    <h2>RADHE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1ESAVSMwPFo5kyrz7pd6Ieg"class="btn-3d">Download 1080p (500MB) </a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BHOOT.jpeg">
+    <h2>BHOOT</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1Lz9-ZtfRFVgsnw5C3QUJzQ"class="btn-3d">Download 720p (920MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KABIR SINGH.jpeg">
+    <h2>KABIR SINGH</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Vp9tf9XkHkcc9vauk04CCw"class="btn-3d">Download 720p (1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AVTAAR.jpeg">
+    <h2>AVATAR</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1xe3Xr8bVlQsit4_nqhQq1Q"class="btn-3d">Download 1080p (3.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ARTICLE 15.jpeg">
+    <h2>ARTICLE 15</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1G_cMHgUAhiGjoD6ykUiTWg"class="btn-3d">Download 480p (250MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAAZ 3.jpeg">
+    <h2>RAAZ 3 (2012)</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/18-ELTCOvIi6V4kc1TXg42A"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MMS 2.jpeg">
+    <h2>RAGINI MMS 2 (2014)</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1DmKWn2lpH8R-ZYp1x8C8hA"class="btn-3d">Download 720p (950MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LUDO.jpeg">
+    <h2>LUDO </h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1l_6rI802dYZEpuSLfhvQcg"class="btn-3d">Download 720p (1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KAPOOR SONS.jpeg">
+    <h2>KAPOOR AND SONS</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1EwbOFcG0PPSzRewW1iewTA "class="btn-3d">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HACKED.jpeg">
+    <h2>HACKED</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1FNUxKHkx1y-WtX2Pa8jChQ"class="btn-3d">Download 720p (850MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ROOHI.jpeg">
+    <h2>ROOHI</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1EWJDsRuRXKpKioCW-HdevA"class="btn-3d">Download 720p (780MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/JURSEY.jpeg">
+    <h2>JERSEY</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1EoyDhzmV1Fxe9S9LEMYcsg"class="btn-3d">Download 720p (1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAAZ REBOT.jpeg">
+    <h2>RAAZ REBOOT (2016)</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1ki4SHClVHWewvLp64EycMA"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MARDANI.jpeg">
+    <h2>MARDAANI (2014)</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1oRvaR-DasUIsOI91FPNDag"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MARDANI 2.jpeg">
+    <h2>MARDAANI 2 (2019)</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1R579kEd2CEKZ1Ruiy8m_GA"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BEAST.jpeg">
+    <h2>BEAST</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1LGcvYIYzuRzZ750ieIgjfA"class="btn-3d">Download 720p (560MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAAZI.jpeg">
+    <h2>RAAZI (2018)</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1vgl2U3ob5JerfiPcRjSK8w"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MIMI.jpeg">
+    <h2>MIMI</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/16Txa4wtZU44V4xRpIMf6oQ"class="btn-3d">Download 720p (830MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AKELLI.jpeg">
+    <h2>AKELLI</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1vYi_p4Q8iFXrPyQWUzsD6Q"class="btn-3d">Download 720p (710MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TANAJI.jpeg">
+    <h2>TANHA JI</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/13lNimma84e15aKKkuxovdA"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BADAHI HO.jpeg">
+    <h2>BADHAAI HO</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1ssr2b459AYn_nBehmKdkUg"class="btn-3d">Download 480p (500MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BADHAI DO.jpeg">
+    <h2>BADHAAI DO</h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1Z8KUKwLGBT91KMHHBKX1Sw"class="btn-3d">Download 720p (700MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAAZ.jpeg">
+    <h2>RAAZ (2002)</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1q3KKa8xgS9UkLkC_rJocXw"class="btn-3d">Download 720p (920MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAAZ 2.jpeg">
+    <h2>RAAZ 2 (2009)</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1wtrkkOxiIuZj_JqRXGb5Iw"class="btn-3d">Download 720p (1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MMS.jpeg">
+    <h2>RAGINI MMS (2011)</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1xgjJUcIt8M4ca3xKvN2gYw"class="btn-3d">Download 720p (560MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PATI PATNI OR WO.jpeg">
+    <h2>PATI PATNI OR WOH</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1yQsk_nCk7mq0E1neFds8WQ"class="btn-3d">Download 720p (900MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DREAM GIRL.jpeg">
+    <h2>DREAM GRIL </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1ZnNxresVwd7w6ChY4-pdzg"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/maharaj.jpeg">
+    <h2> MAHARAJA (2024) </h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/1sbrKqBauespiCgcA3UV22A"class="btn-3d">Download 1080p(2.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/sarfira.jpeg">
+    <h2>SARFIRA</h2>
+    <P class="bold-text"> 
+        <a href="https://teraboxlink.com/s/1WE2a-jl535vwwimwame--g"class="btn-3d">Download 1080p(1.7GB)</a>
+    </P>
+</div>
+<div class="card">
+    <img src="IMAGE/badnews.jpeg">
+    <h2>BAD NEWS</h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/1IVHW5Ubo12B-4vihtxJ7sw"class="btn-3d">Download 1080p(2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/dum tha.jpeg">
+    <h2> AURON ME KAHAN DUM </h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/1Ez4luIAKCm4xNNuWYQk8Cg"class="btn-3d">Download 1080p(2.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAAYAN.jpeg">
+    <h2>RAAYAN (2024)</h2>
+    <P class="bold-text"> 
+        <a href="https://teraboxlink.com/s/1Ve7Y3566J5I_ofZSP4nf8A"class="btn-3d">Download 1080p(2.7GB)</a>
+    </P>
+</div>
+<div class="card">
+    <img src="IMAGE/ulajh.jpeg">
+    <h2>ULAJH (2024)</h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/18C3Jn-hR0K60k1BkmEs-fA"class="btn-3d">Download 1080p(2.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/kill.jpeg">
+    <h2>KILL</h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/1Gecs9X5ORQH7hVsUt54m9Q"class="btn-3d">Download 1080p(2.1GB)</a> </p>
+</div>
+<div class="card">
+    <img src="IMAGE/indian2.jpeg">
+    <h2> INDIAN 2  (2024) </h2>
+    <p class="bold-text">
+        <a href="https://teraboxlink.com/s/18C3Jn-hR0K60k1BkmEs-fA"class="btn-3d">Download 1080p (1.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/chandu.jpeg">
+    <h2>CHANDU CAMPION (2024)</h2>
+    <p class="bold-text">
+        <a href="https://freeterabox.com/s/1yAX4k4-gAnEPZe6gBDs2qg"class="btn-3d">Download 1080p (2.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/crew.jpeg">
+    <h2>CREW (2024) </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1KVZ2AZHswcOc9_JeTg6BvQ"class="btn-3d">Download 1080p (2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/maidaan.jpeg">
+    <h2>MAIDAN (2024) </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1gwkNnpvGddkdU_H1oB67Ww"class="btn-3d">Download 1080p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/shrikant.jpeg">
+    <h2> SRIKANT (2024) </h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1r1zolTkbk7G-3AeULbU-vw"class="btn-3d">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/craak.jpeg">
+    <h2> CRAKK (2024) </h2>
+    <p class="bold-text">
+        <a href="https://teraboxapp.com/s/1QPiRD5e5KMdvs_QMSGWDng"class="btn-3d">Download 1080p (2.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/kalki-2898.jpeg">
+    <h2>KALKI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1GYW02i6muKRCkPfKSltt7g"class="btn-3d">Download 1080p(3.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/endgame.jpeg">
+    <h2>The Avengers Endgame (2019)</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1AThooWMMIHyKu73IND65TQ"class="btn-3d">Download Now</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ERIC.jpeg">
+    <h2>ERIC</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Of0gIEBond9eiAO2KATo6g"class="btn-3d">Download 720p (2.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DELHI CRIME.jpeg">
+    <h2>DELHI CRIME SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1g3JfTGoa7dEt2NK9NaCwpg"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DELHI CRIME 2.jpeg">
+    <h2>DELHI CRIME SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1b3gMYPCCt_cpMjNSSZCUVQ"class="btn-3d">Download 720p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GEEK GIRL.jpeg">
+    <h2>GEEK GIRL </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1EnEizbLUXyA582rFjesVhA"class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHRUTI.jpeg">
+    <h2>MY NAME IS SHRUTI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1odFjuLTH6oD9c1Kq8CA8_Q "class="btn-3d">Download 720p (2.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/UNDER PARIS.jpeg">
+    <h2>UNDER PARIS</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1eKEHRlFw06CmByyW_06uXg"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ULTRA MAN RISING.jpeg">
+    <h2>ULTRAMAN RISING</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1_O51rolO8wKeHVlv16tS8w"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOLIDATE.jpeg">
+    <h2>HOLIDATE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1mF50b5b09KRF7GdnQo-YzA"class="btn-3d">Download 1080p (2.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/YODHA.jpeg">
+    <h2>YODHA</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1F7akkhhjGT7fqjhodpbt7Q"class="btn-3d">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RED NOTICE.jpeg">
+    <h2>RED NOTICE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1rs-b4VBe9ABsL95wlP9usA"class="btn-3d">Download 720p (1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LIFT.jpeg">
+    <h2>LIFT</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1ULMyCmQkNyxYccH-aLXUBw"class="btn-3d">Download 1080p (1.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MORDEN MASTER.jpeg">
+    <h2>MODERN MASTER</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1M3W5WASnPYNu0oc5_VT7Ow"class="btn-3d">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CAMPUS DAIRES.jpeg">
+    <h2>CAMPUS DIARIES</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/19J4Dk4W9rD3HVTJlFZCxrg "class="btn-3d">Download 1080p (5.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DHARAVI BANK.jpeg">
+    <h2>DHARAVI BANK</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Pph_3Q_5BDSiUj5A9rehbg"class="btn-3d">Download 720p (2.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BHKAAL 1.jpeg">
+    <h2>BHAUKAAL SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/10pSgycsi-qISWJp9e8syPQ"class="btn-3d">Download 720p (2.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BHKAAL 2.jpeg">
+    <h2>BHAUKAAL SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1i2FXTq_nB_2647glr0KRGg"class="btn-3d">Download 1080p (4.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MATURE 1.jpeg">
+    <h2>I AM MATURE SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1YZ5jhE7nZEQVKaHkfEu2Cw"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MATURE 2.jpeg">
+    <h2>I AM MATURE SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1CB2zFpen-bA_NItZ6PnCwQ"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MATURE 3.jpeg">
+    <h2>>I AM MATURE SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1CN8Ie97GjWq2YK4TLqDSaQ"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TAROT.jpeg">
+    <h2>TAROT</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1W9Y_Fb9Xr2vTkQRKuoNKNw"class="btn-3d">Download 1080p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MAZE RUNNER.jpeg">
+    <h2>THE MAZE RUNNER</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1OVE-IEGviDdxV2BcAdj4Dw "class="btn-3d">Download 720p ( 1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GUARDIAN GALAXY.jpeg">
+    <h2>GUARDIANS OF THE GALAXY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1uQXBWPWyoEzZik8W7ygEug"class="btn-3d">Download 1080p (3.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SECRET INVASION HD.jpeg">
+    <h2>SECRET INVASION</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1b6FJpyznxb_tew-UoLSCmw "class="btn-3d">Download 1080p (3.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/OPENNHIMER.jpeg">
+    <h2>OPPENHEIMER</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1wN5jaXbYGxP3Cc9fHvqTnw"class="btn-3d">Download 1080p (3.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MY FAULT.jpeg">
+    <h2>MY FAULT</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/19OoFoufMWA6zLBc_Q_Qvcg"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HOUSE OF  DRAGON.jpeg">
+    <h2>HOUSE OF THE DRAGON SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1hCTbEaZ1DcCeuoWGO1hK_Q"class="btn-3d">Download 1080p (3 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/THE BOYS S4.jpeg">
+    <h2>THE BOYS SEASON 4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/14gpFSw3UadrhLE73_cpCCQ "class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KINGDOM OF THE PLANET.jpeg">
+    <h2>KINGDOM OF THE PLANET OF THE APES</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1TIlPxr6rH93nW2RY5_yQvg "class="btn-3d">Download 720p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ATLAS.jpeg">
+    <h2>ATLAS</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1XgED075p9NYLPGXVDoNP4A"class="btn-3d">Download 720p (1.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIONIC.jpeg">
+    <h2>BIONIC</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1gOo7uKJ9NDtPeYioWVe4FA "class="btn-3d">Download 1080p (3.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/JURASIC WORLD.jpeg">
+    <h2>JURASSIC WORLD CHAOS THEORY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1zCOIxc37S5ANyBk4sNhT_w"class="btn-3d">Download 1080p (2.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KAKUDA.jpeg">
+    <h2>KAKUDA</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/16VHuBal2cAsnBAsZ5VyTyA"class="btn-3d">Download 1080p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SUNFLOWER.jpeg">
+    <h2>SUNFLOWER SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1q54tbE5U9ZuE0nqAiG6gTQ"class="btn-3d">Download 1080p (10.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ABHAY 2.jpeg">
+    <h2>ABHAY SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1jtMEyo7i8-HJCsTjjdaiZA"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ABAHAY 2.jpeg">
+    <h2>ABHAY SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/109LHIF-TYXzzWGMSAUmKGg "class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ABHAY 3.jpeg">
+    <h2>ABHAY SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1xgC9WVAbIrOZRIEC6vQO2A"class="btn-3d">Download 1080p (4.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SIRF EK BANDA.jpeg">
+    <h2>SIRF EK BANDA KAFI HAI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1ZHJgf-S8HYTQYzQ762gXag"class="btn-3d">Download 720p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GYARAH GYRAH.jpeg">
+    <h2>GYAARAH GYAARAH</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1COiWdtWGWjRdiKDpT9iA_A"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAUTU KA RAAZ (2).jpeg">
+    <h2>RAUTU KA RAAZ</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/18cmWMr16Wd4hDItLfotxow "class="btn-3d">Download 1080p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LUV KI MARRIGE.jpeg">
+    <h2>LUV KI ARRANGE MARRIGE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1h0th-CK6HWdLOAH2-BpBlQ"class="btn-3d">Download 1080p (1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BLACK OUT (2).jpeg">
+    <h2>BLACK OUT</h2> 
+    <p class="bold-text">
+  <a href="https://1024terabox.com/s/1ac0fsQjd5Locv4nnZwD-dg"class="btn-3d">Download 720p (2.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SUNFLOWER 2.jpeg">
+    <h2>SUNFLOWER SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1IxiqYTsLkaEDFyEKmQfGbQ "class="btn-3d">Download 1080p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SILENCE.jpeg">
+    <h2>SILENCE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1AZn-MHmnwW0I1TK5mn9qGQ"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LOVE HOSTEL.jpeg">
+    <h2>LOVE HOSTEL </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1EWG2N8MwHK1Zmb6-4Jeo-Q"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KERLA STORY.jpeg">
+    <h2>THE KERALA STORY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1QhncODE5X0BVQGdKpy0YRQ "class="btn-3d">Download 720p (1.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RADHEY SHYAM.jpeg">
+    <h2>RADHE SHYAM</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1PSQCk4aRwzIcNYiHECuN_A "class="btn-3d">Download 1080p (3 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GINATAR KARAM.jpeg">
+    <h2>GUNTUR KARAM </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1f4HTTWtrX0ytLo0ISMAiNA"class="btn-3d">Download 1080p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BEKAABOO.jpeg">
+    <h2>BEKAABOO SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1WTutlxs5VOcy7pIGCML1iA"class="btn-3d">Download 1080p (2 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DEADPOOL 3.jpeg">
+    <h2>DEADPOOL WOLVERINE</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1g2XgGIeGDD8kcmiRfMxzgg "class="btn-3d">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/IMAGNIARY.jpeg">
+    <h2>IMAGNIARY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1maSJrZ664eIg11JdsiJ_zg"class="btn-3d">Download 1080p (1.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/WROST X EVER.jpeg">
+    <h2>WORST EX EVER</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Yj-seQtRTK2p1DKwedwKdQ"class="btn-3d">Download 1080p (2.3GB)</a>
+    </p></div>
+<div class="card">
+    <img src="IMAGE/BEKAABOO 2.jpeg">
+    <h2>BEKAABOO SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Cm9twoDyGOjO_yENq_hyOw"class="btn-3d">Download 1080p (5.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ST 1.jpeg">
+    <h2>STRANGER THINGS SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1pZhIoOIaj0A2HrZpAWB9qA "class="btn-3d">Download 720p (850MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ST 2.jpeg">
+    <h2>STRANGER THINGS SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1StzaX-GTRQ7s1YT5vArtXg "class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ST 3.jpeg">
+    <h2>STRANGER THINGS SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1TY8V_1PYZSW1KNorY3cycg"class="btn-3d">Download 720p (950MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ST 4.jpeg">
+    <h2>>STRANGER THINGS SEASON 4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1iYrlA4xBzIi9G-gLkDAvAQ "class="btn-3d">Download 1080p (2.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DUMBER TO.jpeg">
+    <h2>DUMB AND DUMBER TO</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1_2DDBbX38ozHCuc620q_NA"class="btn-3d">Download 1080p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/EK THI BEGAM.jpeg">
+    <h2>EK THI BEGUM</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1v9OXtNB-bj_qo7lQ06OpGA"class="btn-3d">Download 1080p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/WADDIND STORY.jpeg">
+    <h2>A WEDDING STORY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1QJM-X74LwnP54TzD9wdUmw"class="btn-3d">Download 720p (1.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MURSHID.jpeg">
+    <h2>MURSHID </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/18nJvxGQjIUwt1GMKAJidJQ"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LIGER.jpeg">
+    <h2>LIGER</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/15JH7IkHaaFA2nQTS2Jqe8g "class="btn-3d">Download 720p (1.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SURYA SATURDY.jpeg">
+    <h2>SURYA SATURDAY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1-KfXQu7nYde6kYaDGZ1rQQ "class="btn-3d">Download 1080p (3.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KUTTEY.jpeg">
+    <h2>KUTTEY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1GZyl3sZqdd7j0KKNirdK3g"class="btn-3d">Download 480p (1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/JAILER.jpeg">
+    <h2>JAILER</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/187RZUS4vFhyUJ7xnJP93-g"class="btn-3d">Download 480p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KUSHI.jpeg">
+    <h2>KUSHI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1d874aiGLeeCVQ10IvIVFsQ"class="btn-3d">Download 1080p (2.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SHOLEY.jpeg">
+    <h2>SHOLAY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1JUN5gutOt_F0e1xUEfYwTQ"class="btn-3d">Download 1080p (3.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/GULLY BOY.jpeg">
+    <h2>GULLY BOY</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1aCt6Fjeiqt5JSAzKQ3ACHQ"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/LAAL SINGH.jpeg">
+    <h2>LAAL SINGH CHADDA</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1bniRwCQY5hjhnMvOsDCHVA"class="btn-3d">Download 720p (500MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MOHANJODARO.jpeg">
+    <h2>MOHENJODARO</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1dlwvV6Sdho2mQbm4Fan0XA"class="btn-3d">Download 480p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AASHIQI 2.jpeg">
+    <h2>AASHIQUI 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/16tQBbaTX3nDycJvUQZmrjA"class="btn-3d">Download 480p (500MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SPEACIAL 26.jpeg">
+    <h2>SPECIAL 26</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1e2ilGLAxX9cGBFWMcLW-vg"class="btn-3d">Download 480p (1.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAID.jpeg">
+    <h2>RAID</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1r55guLW-BGtoZjEmpeR62A"class="btn-3d">Download 720p (1.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MR INDIA.jpeg">
+    <h2>MR INDIA</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1t5diqWBkHZ-Je59oG6giJg"class="btn-3d">Download 480p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CHAK DE INDIA.jpeg">
+    <h2>CHAK DE INDIA</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1UC78UfXuYdrAEKOGx7S-gw"class="btn-3d">Download 480p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DOUBLE SMART.jpeg">
+    <h2>DOUBLE SMART</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1VvArW0m0wzMsEVkQ5RpCVQ"class="btn-3d">Download 1080p (3.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HELLO.jpeg">
+    <h2>HELLO MINI SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1OzoqdX5Fe1VQdhFLyJb6OQ"class="btn-3d">Download 720p (1.9GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HELLO 2.jpeg">
+    <h2>HELLO MINI SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1U_cG499XKjXh26S8t0j2IQ"class="btn-3d">Download 720p(1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HELLO 3.jpeg">
+    <h2>HELLO MINI SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Dymsl5PCBM6rsEKgx2FF_w"class="btn-3d">Download 1080p (850MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MISMATCH 1.jpeg">
+    <h2>MISMATCHED SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1gtkKtzZ35xjthEvWZi694w"class="btn-3d">Download 480p (560MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MISMATCH.jpeg">
+    <h2>MISMATCHED SEASON 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1A1__vnykS2WE3UQcesIpyA"class="btn-3d">Download 480p (700MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ANGALE FALLEN.jpeg">
+    <h2>ANLGLE FALLEN</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1FrshVedFW0HDfxsj_v4DKA"class="btn-3d">Download 1080p (1.7GB)</a>
+    </p> 
+</div>
+<div class="card">
+    <img src="IMAGE/BREATHLESS.jpeg">
+    <h2>BREATHLESS SEASON 1</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1XvyE2fIAMutNJ6-niy4K4A"class="btn-3d">Download 1080p (2.4GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/CADETS.jpeg">
+    <h2>CADETS</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1NH_QNurWK1DMP5seHlD-0g"class="btn-3d">Download 720p (800MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DEADPOOL.jpeg">
+    <h2>DEADPOOL 2016</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1FCIHuPtnqgC7HVhPXk8Gmw"class="btn-3d">Download 720p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DEADPOOL 2.jpeg">
+    <h2>DEADPOOL 2 (2018)</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1_yhpqyp8nT1_nkdaEqhPYA"class="btn-3d">Download 1080p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIG MOUTH 2.jpeg">
+    <h2>BIG MOUTH SEASON 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1CKSFyamzJzgJl3zPCrUnog"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIG MOUTH 2.jpeg">
+    <h2>BIG MOUTH SEASON 4</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1yjdK9KzHmdCYaFnGtiFl4Q"class="btn-3d">Download 720p (1.1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIG MOUTH 2.jpeg">
+    <h2>BIG MOUTH SEASON 5</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1az94kGNq5G-R7eCJ0ZlTFw"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BIG MOUTH 2.jpeg">
+    <h2>BIG MOUTH SEASON 6</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1NgHvSTGbTqWsH0vtSFVnRA"class="btn-3d">Download 720p (1 GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/THE KILLER.jpeg">
+    <h2>THE KILLER</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/12Q7qTvZeEbdPcPH8th2M0Q"class="btn-3d">Download 1080p (2.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BAAGI 3.jpeg">
+    <h2>BAAGHI 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1kLPV4wD9lmm8e6x1m_6ZdQ"class="btn-3d">Download 480p (400MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BAAGI 2.jpeg">
+    <h2>BAAGHI 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/17l5V2EiyryurCKPP-v1AEw"class="btn-3d">Download 480p (400MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/BAAGI.jpeg">
+    <h2>BAAGHI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/17hm0elG0ACPfWipsfRt3Mw"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAEES.jpeg">
+    <h2>RAEES</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/133nUyG5kX3E82ZRHZSIJOA"class="btn-3d">Download 720p (850MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SAAHO.jpeg">
+    <h2>SAAHO</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1QhqwpPf3myadKLCpwZqxRw"class="btn-3d">Download 720p (1.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RETURN VILLAN.jpeg">
+    <h2>EK VILLAIN RETURN</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Ox13aySGhW4P9nfeOjuU-w"class="btn-3d">Download 480p (350MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/STYAMEV JYATE 2.jpeg">
+    <h2>SATYAMEVA JAYATE 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/12kYyJ_VDX7wu_nfuqGtG5g"class="btn-3d">Download 480p (700MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SATYAMEV JYATE.jpeg">
+    <h2>SATYAMEVA JAYATE </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/16kHcYcapMOjd1WjJKVDI6w"class="btn-3d">Download 480p (750GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DUNGLE.jpeg">
+    <h2>DANGAL </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1srsvJ00cechXTqOhWDKMxg"class="btn-3d">Download 480p (560MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/JAI BHEEM).jpeg">
+    <h2>JAI BHIM</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/11v_xGsn7eqiCi9Ujo7O2tw"class="btn-3d">Download 480p (400MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/SULTAN.jpeg">
+    <h2>SULTAN</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/11SQ89eEwAqUmjgYMvBGdSw"class="btn-3d">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAONE.jpeg">
+    <h2>RAONE </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1tENSvWtyZC2OjK_f8RO2gg"class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/MOHABBATAIN.jpeg">
+    <h2>MOHABBATAIN</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1cSjbRwfra04t-MASTRRZQw"class="btn-3d">Download 1080p (3.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/INDO KI JAWANI.jpeg">
+    <h2>INDO KI JAWANI</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1c-VDHp8-Np4eikH6T8xKZg"class="btn-3d">Download 720p (1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AHSRAM 3.jpeg">
+    <h2>AASHARAM SEASON 3 (2022)</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1e40yNuv93vh52dE2x0zElQ"class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ASHRAM.jpeg">
+    <h2>AASHARAM SEASON 2 (2020)</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1k4QMPBlqmsQWCdL7jEm4GA"class="btn-3d">Download 720p (1.6GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/ASHRAM.jpeg">
+    <h2>AASHRAM </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1jGCYXaFH_8U8WOZ4816seA"class="btn-3d">Download 1080p (3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/3 IDIOTS.jpeg">
+    <h2>3 IDIOTS</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1o_eT5opX8JgsXWN1gv2rTA"class="btn-3d">Download 720p (650MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DABANG 3.jpeg">
+    <h2>DABANGG 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1o-BF527mzmqQTZClREuxDw "class="btn-3d">Download 720p (1.8GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DABANG 2.jpeg">
+    <h2>DABANGG 2</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1o08LpPPGMnCE5zWM7RJbKg"class="btn-3d">Download 480p (900MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/DABANG.jpeg">
+    <h2>DABANGG </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1zNIF02Ip_AF5cWP4PfZhQA "class="btn-3d">Download 720p (1.5GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RACE 3.jpeg">
+    <h2>RACE 3</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1mV6x7Ct2ACXHL4CDPoAMqg "class="btn-3d">Download 480p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/HALF GIRLFRIND.jpeg">
+    <h2>HALF GIRLFRIND</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/16-nesMJSB6Vwywn4MCcPgA"class="btn-3d">Download 480p (600MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TEVAR.jpeg">
+    <h2>TEVAR (2015)</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/17Mp4AVpTxsW3hZjTCTxFKQ"class="btn-3d">Download 480p (1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RUNWAY 34.jpeg">
+    <h2>RUNWAY 34</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1PLtxrZN61NbVUwxwDMX54A"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/RAM LELLA.jpeg">
+    <h2>RAM LEELA</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/11FdYDMYJNub95Fg8h2pftg "class="btn-3d">Download 480p (1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/PADMAVAT.jpeg">
+    <h2>PADMAVAT</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1puLAzg3HUWdWJGStfU8xJQ"class="btn-3d">Download 720p (1.2GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KALANK.jpeg">
+    <h2>KALANK</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/10Dh2q4pUUqP58lMWGfVHEQ"class="btn-3d">Download 720p (1.3GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/TADAP.jpeg">
+    <h2>TADAP</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1_29HWMWr8-Wd-paDB4ueVA"class="btn-3d">Download 720p(1.1GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/QAATIL KAUN.jpeg">
+    <h2>QUATIL KAUN</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1Z-KS0z1Gbih5bd9e4zDHPQ"class="btn-3d">Download 720p (1.7GB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/KICK.jpeg">
+    <h2>KICK </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1hSCmMDi7BzwhZQlm2cU1BQ"class="btn-3d">Download 720p (500MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/EK VILAIN.jpeg">
+    <h2>EK VILLAIN </h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1764Ecccz1Ed1YJZ5m0Ub0w"class="btn-3d">Download 720p (900MB)</a>
+    </p>
+</div>
+<div class="card">
+    <img src="IMAGE/AASHIQIUI.jpeg">
+    <h2>AASHIQUI (1990)</h2>
+    <p class="bold-text">
+        <a href="https://1024terabox.com/s/1vOEpKkHPWQYhbr4LnIjaiw"class="btn-3d">Download 720p (1GB)</a>
+    </p>
+</div>
+<script>
+let debounceTimer;
+document.getElementById('searchBar').addEventListener('input', function() {
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(() => {
+        var input = this.value.toLowerCase();
+        var cards = document.getElementsByClassName('card');
+
+        for (var i = 0; i < cards.length; i++) {
+            var card = cards[i];
+            var titleElement = card.getElementsByTagName('h2')[0];
+            var descriptionElement = card.getElementsByTagName('p')[0];
+
+            // Ensure elements exist
+            if (titleElement) {
+                var title = titleElement.innerText.toLowerCase();
+                var description = descriptionElement ? descriptionElement.innerText.toLowerCase() : ""; // Check for description
+
+                // Partial match improvement
+                var titleMatch = title.includes(input);
+                var descriptionMatch = description.includes(input);
+
+                if (titleMatch || descriptionMatch || input === '') {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            }
+        }
+    }, 100); // 300ms debounce delay
+});
+</script>
+</body>
+</html>

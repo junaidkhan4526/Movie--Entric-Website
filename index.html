@@ -1,0 +1,800 @@
+  <!DOCTYPE html>
+<html>
+<head>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9803800251282166"
+     crossorigin="anonymous"></script>
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KCRQW5KD');</script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2HTD7GDXG6"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-2HTD7GDXG6');
+    </script>
+    <!-- End Google Analytics -->
+    <meta charset="UTF-8">  
+    <title>filmyvibes </title>
+    <link rel="stylesheet"href="style.css">
+    <style>
+           body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+        }
+        header {
+            background-color:black;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+        .animated-text {
+  font-size: 4rem;
+  font-weight: bold;
+  color: transparent;
+  text-transform: none;
+  position: relative;
+  display: inline-block;
+  -webkit-text-stroke: 2px #00FF00; /* Green outline */
+  animation: neon-border 0.5s linear infinite;
+}
+
+@keyframes neon-border {
+  0% {
+    -webkit-text-stroke-color: #00FF00;
+  }
+  33% {
+    -webkit-text-stroke-color: #00FFFF;
+  }
+  66% {
+    -webkit-text-stroke-color: #FFFF00;
+  }
+  100% {
+    -webkit-text-stroke-color: #00FF00;
+  }
+}
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color:white;
+        }
+        nav a {
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        nav a:hover {
+            background-color:red;
+            color: red;
+        }
+        .navigation ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            background-color: white;
+        }
+        .navigation li {
+            margin: 0 10px;
+        }
+        .navigation a {
+            color: black;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+        .navigation a:hover {
+            background-color: black;
+        }
+        .search-bar {   
+            display: flex;
+            justify-content: center;
+            margin: 10px    ;
+        }
+        .search-bar input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            justify-content: center;
+        }
+        .search-bar button {
+            padding: 10px;
+            font-size: 16px;
+            background-color: rgb(91, 100, 101);
+            color: rgb(250, 253, 254);
+            border: none;
+            border-radius: 4px;
+            margin-left: 10px;
+            cursor: pointer;
+            justify-content: center;
+        }
+        h3{
+            color: white;
+            font-style: italic;
+        }
+        .upcoming-container {
+            display: flex;
+            overflow-x: auto;
+            padding: 20px;
+            background-color: #111;
+        }
+        .upcoming-container::-webkit-scrollbar {
+            height: 8px;
+        }
+        .upcoming-container::-webkit-scrollbar-thumb {
+            background-color: rgb(30, 122, 145);
+            border-radius: 4px;
+            padding: 50px;;
+        }
+        .upcoming-card {
+            flex: 0 0 auto;
+            margin-right: 10px;
+            background-color: #222;
+            padding: 10px;
+            border-radius: 5px;
+            width: 200px;
+            justify-content: center;
+            padding: 10px;
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJF6WUTSY2GLN7847uU6ghfGSVsDYF72Uhag&s');
+        }
+        .upcoming-card img {
+            width: 100%;
+            border-radius: 5px;
+            height: 300px;
+            object-fit: cover;
+        }
+        .upcoming-card h3, .upcoming-card p {
+            color: white;
+        }
+        .upcoming-card h1 {
+            font-size: 2rem;
+            text-align: center;
+            padding: 10px;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            margin: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 10px red;
+            transition: 0.3s;
+            width: 380px;
+        }
+        .card:hover {
+            box-shadow: 0 30px 60px red;
+        }
+        .card img{
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+}
+.button-85 {
+  padding: 0.6em 2em;
+  border: none;
+  outline: none;
+  color: rgb(255, 255, 255);
+  background: #111;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button-85:before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff7300,
+    #fffb00,
+    #48ff00,
+    #00ffd5,
+    #002bff,
+    #7a00ff,
+    #ff00c8,
+    #ff0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 400%;
+  z-index: -1;
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  animation: glowing-button-85 20s linear infinite;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+@keyframes glowing-button-85 {
+  0% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 400% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.button-85:after {
+  z-index: -1;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #222;
+  left: 0;
+  top: 0;
+  border-radius: 10px;
+}
+.button-78 {
+  align-items: center;
+  appearance: none;
+  background-clip: padding-box;
+  background-color: initial;
+  background-image: none;
+  border-style: none;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block;
+  flex-direction: row;
+  flex-shrink: 0;
+  font-family: Eina01,sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  justify-content: center;
+  line-height: 24px;
+  margin: 0;
+  min-height: 64px;
+  outline: none;
+  overflow: visible;
+  padding: 19px 26px;
+  pointer-events: auto;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  text-transform: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: middle;
+  width: auto;
+  word-break: keep-all;
+  z-index: 0;
+}
+
+@media (min-width: 768px) {
+  .button-78 {
+    padding: 19px 32px;
+  }
+}
+
+.button-78:before,
+.button-78:after {
+  border-radius: 80px;
+}
+
+.button-78:before {
+  background-image: linear-gradient(92.83deg, #ff7426 0, #f93a13 100%);
+  content: "";
+  display: block;
+  height: 100%;
+  left: 0;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: -2;
+}
+
+.button-78:after {
+  background-color: initial;
+  background-image: linear-gradient(#541a0f 0, #0c0d0d 100%);
+  bottom: 4px;
+  content: "";
+  display: block;
+  left: 4px;
+  overflow: hidden;
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  transition: all 100ms ease-out;
+  z-index: -1;
+}
+
+.button-78:hover:not(:disabled):before {
+  background: linear-gradient(92.83deg, rgb(255, 116, 38) 0%, rgb(249, 58, 19) 100%);
+}
+
+.button-78:hover:not(:disabled):after {
+  bottom: 0;
+  left: 0;
+  right: 0;
+  top: 0;
+  transition-timing-function: ease-in;
+  opacity: 0;
+}
+
+.button-78:active:not(:disabled) {
+  color: #ccc;
+}
+
+.button-78:active:not(:disabled):before {
+  background-image: linear-gradient(0deg, rgba(0, 0, 0, .2), rgba(0, 0, 0, .2)), linear-gradient(92.83deg, #ff7426 0, #f93a13 100%);
+}
+
+.button-78:active:not(:disabled):after {
+  background-image: linear-gradient(#541a0f 0, #0c0d0d 100%);
+  bottom: 4px;
+  left: 4px;
+  right: 4px;
+  top: 4px;
+}
+
+.button-78:disabled {
+  cursor: default;
+  opacity: .24;
+}
+        footer {
+            background-color: #0a0b09;
+            color: white;
+            text-align: center;
+            padding:.0.1px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        section{
+            padding: 60px 20px;
+        }
+        #NetFlix{
+            background-color: red;
+        }
+        #AmazonPrime{
+            background-color: blue;
+        }
+        #ZEE5{
+            background-color: white;
+        }
+        #SonyLiv{
+            background-color: purple;
+        }
+        #Hotstar{
+            background-color: rgb(59, 59, 125);
+        }
+        @media (max-width: 600px) {
+            .navigation ul {
+                flex-direction: column;
+            }
+            .navigation li {
+                margin: 0;
+            }
+            .navigation a {
+                text-align: center;
+            }
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                flex : 1 1 calc(50%-20px);
+                width: 90%;
+                margin: 10px;
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KCRQW5KD"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header>
+        <h1 class="animated-text">FilmyVibes</h1>
+    </header>
+    <nav class="navigation">
+        <ul>
+            <li><a href="filmy.html">All</a></li>
+            <li><a href="bollywood.html">Bollywood</a></li>
+            <li><a href="hollywood.html">Hollywood</a></li>
+            <li><a href="webseries.html">Web Series</a></li>
+            <li><a href="proloader.html">Kids</a></li>
+        </ul>
+    </nav>
+    <div class="search-bar">
+        <input type="text" placeholder="Search movies..." id="searchBar">
+        <button onclick="searchMovies()">Search</button>
+    </div>
+ <section>
+    <strong>
+      <b></B>  <h3>Upcoming Movies</h3></b>
+    <div class="upcoming-container" id="upcomingMovies">
+        <div class="upcoming-card"> 
+            <img src="IMAGE/TRANFORMER ONE.jpeg" alt="Movie Poster 1">
+            <h3>TRANSFORMER ONE</h3>
+            <p> Coming Soon<br>
+        </div>  
+        <div class="upcoming-card"> 
+            <img src="IMAGE/DEVARA.jpeg" alt="Movie Poster 1">
+            <h3>DEVARA</h3>
+            <p> 27 September  2024<br>
+        </div>  
+        <div class="upcoming-card"> 
+            <img src="IMAGE/DRAMAVEER 2.jpeg" alt="Movie Poster 1">
+            <h3>DHARAMVEER 2</h3>
+            <p> 27 September  2024<br>
+        </div>  
+        <div class="upcoming-card"> 
+            <img src="IMAGE/JOKER.jpeg" alt="Movie Poster 1">
+            <h3>JOKER</h3>
+            <p> 4 October  2024<br>
+        </div>  
+        <div class="upcoming-card"> 
+            <img src="IMAGE/MARTIN.jpeg" alt="Movie Poster 1">
+            <h3>MARTIN</h3>
+            <p> 11 October  2024<br>
+        </div>  
+        <div class="upcoming-card"> 
+            <img src="IMAGE/VENOM THE LAST.jpeg" alt="Movie Poster 1">
+            <h3>VENOM THE LAST DANCE</h3>
+            <p> 25 October  2024<br>
+        </div>  
+        <div class="upcoming-card"> 
+            <img src="IMAGE/SINGAM AGAIN.jpeg" alt="Movie Poster 1">
+            <h3>SINGAM AGAIN</h3>
+            <p> 1 November 2024<br>
+        </div>  
+        <div class="upcoming-card"> 
+            <img src="IMAGE/METRO.jpeg" alt="Movie Poster 1">
+            <h3>METRO</h3>
+            <p> 29 November  2024<br>
+        </div>  
+        <div class="upcoming-card"> 
+            <img src="IMAGE/PUSHPA 2.jpeg" alt="Movie Poster 1">
+            <h3>PUSHPA 2</h3>
+            <p> 06 December  2024<br>
+        </div>  
+        <div class="upcoming-card"> 
+            <img src="IMAGE/WELCOME TO THE JUNGLE.jpeg" alt="Movie Poster 1">
+            <h3>WELCOME TO THE JUNGLE </h3>
+            <p> 20 December  2024<br>
+        </div>  
+        <div class="upcoming-card"> 
+            <img src="IMAGE/SONIC 3.jpeg" alt="Movie Poster 1">
+            <h3>SONIC 3</h3>
+            <p> 20 December  2024<br>
+        </div>  
+        <div class="upcoming-card"> 
+            <img src="IMAGE/MARVEL 2025.jpeg" alt="Movie Poster 1">
+            <h3>MARVEL</h3>
+            <p> 14 February  2025<br>
+        </div>  
+  
+        <!-- Add more upcoming movie cards as needed -->
+         
+    </div>
+    <b><h3>Watch Popular Movies</h3></b>
+    <div class="upcoming-container" id="upcomingMovies">
+        <div class="upcoming-card"> 
+            <a href="https://drive.google.com/file/d/1lzemsc5Uok2nTblPUKb8hbVpX37Q9-dY/view?usp=drivesdk">
+            <img src="IMAGE/STREE 2.jpeg" alt="Movie Poster 1"></a>
+        </div>  
+        <div class="upcoming-card"> 
+            <a href="https://1024terabox.com/s/1vGxzYGMTCos2UPH5pEYj0w">
+            <img src="IMAGE/ISHQ IN AIR.jpeg" alt="Movie Poster 1"></a>
+        </div> 
+        <div class="upcoming-card"> 
+            <a href="https://1024terabox.com/s/1_H80iFliBdKmv2qpoeCE5A">
+            <img src="IMAGE/YOUDHRA WHITE.jpeg" alt="Movie Poster 1"></a>
+        </div> 
+        <div class="upcoming-card"> 
+            <a href="https://1024terabox.com/s/1qQIsWWWBH41UE6gNZ0rE_Q">
+            <img src="IMAGE/SECTOR 36.jpeg" alt="Movie Poster 1"></a>
+        </div>  
+        <div class="upcoming-card"> 
+            <a href="https://1024terabox.com/s/1B3BsNlDrkvUi1XZGhTbcEQ">
+            <img src="IMAGE/TUMBBAD.jpeg" alt="Movie Poster 1"></a>
+        </div>  
+        <div class="upcoming-card"> 
+            <a href="https://1024terabox.com/s/1qE8SRlSwXM_5hpvXAkaTJg">
+            <img src="IMAGE/ARM.jpeg" alt="Movie Poster 1"></a>
+        </div>  
+        <div class="upcoming-card"> 
+            <a href="https://1024terabox.com/s/1deFfaKXbENZEOe-q91F-Vw">
+            <img src="IMAGE/THALAVAAN.jpeg" alt="Movie Poster 1"></a>
+        </div>  
+        <div class="upcoming-card"> 
+            <a href="https://drive.google.com/drive/folders/1UY4MK6-bgrg_zgdM5HHbPYQA0ikYzEo3">
+            <img src="IMAGE/MIRZAPUR S3.jpeg" alt="Movie Poster 1"></a>
+        </div>  
+        <div class="upcoming-card"> 
+            <a href="https://drive.google.com/file/d/1VBCTXkMTi9h21h_jRl_Pw6t8ELRQfZNP/view?usp=drivesdk">
+                <img src="IMAGE/FHIR AYI HSEEN.jpeg" alt="Movie Poster 1">
+            </a>
+        </div> 
+        <div class="upcoming-card"> 
+            <a href="https://1024terabox.com/s/1n24IfZwtAef-PYcCxGVWBQ">
+            <img src="IMAGE/THANGALAAN.jpeg" alt="Movie Poster 1"></a>
+        </div>  
+        <div class="upcoming-card"> 
+            <a href="https://1024terabox.com/s/1iju7UyRFlCVoj4-fdNDkww">
+            <img src="IMAGE/RAAYAN.jpeg" alt="Movie Poster 1"></a>
+        </div>  
+        <div class="upcoming-card">
+            <a href="https://teraboxlink.com/s/1sbrKqBauespiCgcA3UV22A"> 
+            <img src="IMAGE/maharaj.jpeg" alt="Movie Poster 1"></a>
+        </div>  
+        <div class="upcoming-card"> 
+            <a href="https://1024terabox.com/s/1qhNWLSiCcApEucTnsdwQDw">
+            <img src="IMAGE/IC814.jpeg" alt="Movie Poster 1"></a>
+        </div>  
+        <div class="upcoming-card"> 
+            <a href="https://drive.google.com/file/d/1Q1P15JxGVwmiAC8_RMHev83QbQvT5OCS/view?usp=drivesdk">
+            <img src="IMAGE/PANCHAYAT 3.jpeg" alt="Movie Poster 1"></a>
+        </div> 
+        <div class="upcoming-card"> 
+            <a href="https://1024terabox.com/s/1y0OoFz3Jo7vbKRo3A9MfhQ">
+            <img src="IMAGE/kalki-2898.jpeg" alt="Movie Poster 1"></a>
+        </div>  
+        <div class="upcoming-card"> 
+            <a href="https://1024terabox.com/s/1faHL_ArrsK88afH1E_jzwg  ">
+            <img src="IMAGE/MUNJYA.jpeg" alt="Movie Poster 1"></a>
+        </div> 
+        <div class="upcoming-card"> 
+            <a href="https://drive.google.com/file/d/1nxMNlBwVGZ9EMAhfwfQTOCOHoD8BdGGY/view?usp=drivesdk">
+            <img src="IMAGE/kill.jpeg" alt="Movie Poster 1"></a>
+        </div> 
+        <!-- Add more upcoming movie cards as needed -->
+    </div>
+</section>
+ <div class="container" id="moviesContainer">
+    <div class="card">
+        <img src="IMAGE/ISHQ IN AIR.jpeg">
+        <h2>ISHQ IN THE AIR </h2>
+        <a href="https://1024terabox.com/s/1vGxzYGMTCos2UPH5pEYj0w"class="button-85">Watch Online</a><br>
+        <a href="https://1024terabox.com/s/1vGxzYGMTCos2UPH5pEYj0w"class="button-85">Download 720p (1.5GB) </a>
+        <p class="bold-text">   
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/YUDHRA RED.jpeg">
+        <h2>YOUDHRA</h2>
+        <a href="https://1024terabox.com/s/1_H80iFliBdKmv2qpoeCE5A"class="button-85">Watch Online</a><br>
+        <a href="https://1024terabox.com/s/1_H80iFliBdKmv2qpoeCE5A"class="button-85">Download 1080p (2.2GB) </a>
+        <p class="bold-text">   
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/FHIR AYI HSEEN.jpeg">
+        <h2>PHIR AAYI HASSEEN DILLRUBA</h2>
+        <a href="https://drive.google.com/file/d/1VBCTXkMTi9h21h_jRl_Pw6t8ELRQfZNP/view?usp=drivesdk"class="button-85">Watch Online</a><br>
+        <a href="https://drive.google.com/file/d/1VBCTXkMTi9h21h_jRl_Pw6t8ELRQfZNP/view?usp=drivesdk"class="button-85">Download 720p (5.89GB)</a>
+        <p class="bold-text">   
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/SECTOR 36.jpeg">
+        <h2>SECTOR 36</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qQIsWWWBH41UE6gNZ0rE_Q"class="button-85">Watch Online</a><br>
+            <a href="https://1024terabox.com/s/1qQIsWWWBH41UE6gNZ0rE_Q"class="button-85">Download 720p (1.5GB) </a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/STREE 2.jpeg">
+        <h2>STREE 2</h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/file/d/1lzemsc5Uok2nTblPUKb8hbVpX37Q9-dY/view?usp=drivesdk"class="button-85">Watch Online</a><br>
+            <a href="https://drive.google.com/file/d/1lzemsc5Uok2nTblPUKb8hbVpX37Q9-dY/view?usp=drivesdk"class="button-85">Download 720p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/TUMBBAD.jpeg">
+        <h2>TUMBBAD</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1B3BsNlDrkvUi1XZGhTbcEQ"class="button-85">Watch Online</a><br>
+            <a href="https://1024terabox.com/s/1B3BsNlDrkvUi1XZGhTbcEQ"class="button-85">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ARM.jpeg">
+        <h2>ARM</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qE8SRlSwXM_5hpvXAkaTJg"class="button-85">Watch Online</a><br>
+            <a href="https://1024terabox.com/s/1qE8SRlSwXM_5hpvXAkaTJg"class="button-85">Download 1080o (2.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/IC814.jpeg">
+        <h2>IC 814</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1qhNWLSiCcApEucTnsdwQDw"class="button-85">Watch Online</a><br>
+            <a href="https://1024terabox.com/s/1qhNWLSiCcApEucTnsdwQDw"class="button-85">Download 1080p (2.8GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/VEDAA.jpeg">
+        <h2>VEDAA </h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/file/d/1qCe0XUUcIYnfZGHRGQwvbPrF43Emtiux/view?usp=drivesdk"class="button-85">Watch Online</a><br>
+            <a href="https://drive.google.com/file/d/1qCe0XUUcIYnfZGHRGQwvbPrF43Emtiux/view?usp=drivesdk"class="button-85">Download 1080p (2.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/KHEL KHEL MAI.jpeg">
+        <h2>KHEL KHEL MAIN</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1o5COh2u-8rCSPFgGjVN1xQ"class="button-85">Watch Online</a><br>
+            <a href="https://1024terabox.com/s/1o5COh2u-8rCSPFgGjVN1xQ"class="button-85">Download 720p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/QAATIL KAUN.jpeg">
+        <h2> QAATIL KAUN</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1Z-KS0z1Gbih5bd9e4zDHPQ"class="button-85">Watch Online</a><br>
+            <a href="https://1024terabox.com/s/1Z-KS0z1Gbih5bd9e4zDHPQ"class="button-85">Download 1080p (1.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/maharaj.jpeg">
+        <h2> MAHARAJA (2024) </h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/1sbrKqBauespiCgcA3UV22A"class="button-85">Watch Online</a><br>
+            <a href="https://teraboxlink.com/s/1sbrKqBauespiCgcA3UV22A"class="button-85">Download 1080p(2.9GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/sarfira.jpeg">
+        <h2>SARFIRA</h2>
+        <P class="bold-text"> 
+            <a href="https://teraboxlink.com/s/1WE2a-jl535vwwimwame--g"class="button-85">Watch Online</a><br>
+            <a href="https://teraboxlink.com/s/1WE2a-jl535vwwimwame--g"class="button-85">Download 1080p(1.7GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/badnews.jpeg">
+        <h2>BAD NEWS</h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/1IVHW5Ubo12B-4vihtxJ7sw"class="button-85">Watch Online</a><br>
+            <a href="https://teraboxlink.com/s/1IVHW5Ubo12B-4vihtxJ7sw"class="button-85">Download 1080p(2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/dum tha.jpeg">
+        <h2> AURON ME KAHAN DUM </h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/1Ez4luIAKCm4xNNuWYQk8Cg"class="button-85">Watch Online</a><br>
+            <a href="https://teraboxlink.com/s/1Ez4luIAKCm4xNNuWYQk8Cg"class="button-85">Download 1080p(2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/RAAYAN.jpeg">
+        <h2>RAAYAN (2024)</h2>
+        <P class="bold-text">
+            <a href="https://1024terabox.com/s/1iju7UyRFlCVoj4-fdNDkww"class="button-85">Watch Online</a> <br>
+            <a href="https://1024terabox.com/s/1iju7UyRFlCVoj4-fdNDkww"class="button-85">Download 1080p(2.5GB)</a>
+        </P>
+    </div>
+    <div class="card">
+        <img src="IMAGE/ulajh.jpeg">
+        <h2>ULAJH (2024)</h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/18C3Jn-hR0K60k1BkmEs-fA"class="button-85">Watch Online</a><br>
+            <a href="https://teraboxlink.com/s/18C3Jn-hR0K60k1BkmEs-fA"class="button-85">Download 1080p(2.1GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/kill.jpeg">
+        <h2>KILL</h2>
+        <p class="bold-text">
+            <a href="https://drive.google.com/file/d/1nxMNlBwVGZ9EMAhfwfQTOCOHoD8BdGGY/view?usp=drivesdk"class="button-85">Watch Online</a> <br>
+            <a href="https://drive.google.com/file/d/1nxMNlBwVGZ9EMAhfwfQTOCOHoD8BdGGY/view?usp=drivesdk"class="button-85">Download 1080p(2.1GB)</a> </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/indian2.jpeg">
+        <h2> INDIAN 2  (2024) </h2>
+        <p class="bold-text">
+            <a href="https://teraboxlink.com/s/18C3Jn-hR0K60k1BkmEs-fA"class="button-85">Watch Online</a><br>
+            <a href="https://teraboxlink.com/s/18C3Jn-hR0K60k1BkmEs-fA"class="button-85">Download 1080p (1.7GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/chandu.jpeg">
+        <h2>CHANDU CAMPION (2024)</h2>
+        <p class="bold-text">
+            <a href="https://freeterabox.com/s/1yAX4k4-gAnEPZe6gBDs2qg"class="button-85">Watch Online</a><br>
+            <a href="https://freeterabox.com/s/1yAX4k4-gAnEPZe6gBDs2qg"class="button-85">Download 1080p (2.3GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/crew.jpeg">
+        <h2>CREW (2024) </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1KVZ2AZHswcOc9_JeTg6BvQ"class="button-85">Watch Online</a><br>
+            <a href="https://1024terabox.com/s/1KVZ2AZHswcOc9_JeTg6BvQ"class="button-85">Download 1080p (2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/maidaan.jpeg">
+        <h2>MAIDAN (2024) </h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1gwkNnpvGddkdU_H1oB67Ww"class="button-85">Watch Online</a><br>
+            <a href="https://1024terabox.com/s/1gwkNnpvGddkdU_H1oB67Ww"class="button-85">Download 1080p (1.5GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/shrikant.jpeg">
+        <h2> SRIKANT (2024) </h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1r1zolTkbk7G-3AeULbU-vw"class="button-85">Watch Online</a><br>
+            <a href="https://teraboxapp.com/s/1r1zolTkbk7G-3AeULbU-vw"class="button-85">Download 1080p (2.2GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/craak.jpeg">
+        <h2> CRAKK (2024) </h2>
+        <p class="bold-text">
+            <a href="https://teraboxapp.com/s/1QPiRD5e5KMdvs_QMSGWDng"class="button-85">Watch Online</a><br>
+            <a href="https://teraboxapp.com/s/1QPiRD5e5KMdvs_QMSGWDng"class="button-85">Download 1080p (2.6GB)</a>
+        </p>
+    </div>
+    <div class="card">
+        <img src="IMAGE/kalki-2898.jpeg">
+        <h2>KALKI</h2>
+        <p class="bold-text">
+            <a href="https://1024terabox.com/s/1y0OoFz3Jo7vbKRo3A9MfhQ"class="button-85">Watch Online</a><br>
+            <a href="https://1024terabox.com/s/1y0OoFz3Jo7vbKRo3A9MfhQ"class="button-85">Download 1080p(3.2GB)</a>
+        </p>
+    </div>
+<footer>
+    <button type="button" id="needMovieBtn">
+        <a href="chat.html" class="button-78">Customer Suppport</a>
+        </button>
+</footer>
+<script>
+    document.getElementById('searchBar').addEventListener('input', function() {
+        var input = this.value.toLowerCase();
+        var cards = document.getElementsByClassName('card');
+        for (var i = 0; i < cards.length; i++) {
+            var card = cards[i];
+            var title = card.getElementsByTagName('h2')[0].innerText.toLowerCase();
+            if (title.indexOf(input) > -1 || input === '') {
+                card.style.display = '';
+            } else {
+                card.style.display = 'none';
+            }
+        }
+    });
+</script>
+</body>
+</html>
